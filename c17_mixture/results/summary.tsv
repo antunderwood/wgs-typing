@@ -1,0 +1,36 @@
+profile	species	minor_fraction	targets	delta_d_min	delta_d_max	pairs_shift_ge2	d_to_minor	d_high_minus_d_major_min	d_high_minus_d_major_max
+r7	tb	0.05	3	-1	-1	0	19 (unmixed 28)	2	7
+r7	tb	0.10	3	-3	-3	3	10 (unmixed 28)	1	5
+r7	tb	0.20	3	-5	-4	3	1 (unmixed 28)	0	5
+r7	tb	0.40	3	-4	-4	3	0 (unmixed 28)	4	8
+r7	saur	0.05	4	-1	0	0	18 (unmixed 22)	0	1
+r7	saur	0.10	4	-5	-1	1	11 (unmixed 22)	0	1
+r7	saur	0.20	4	-12	-2	4	0 (unmixed 22)	0	1
+r7	saur	0.40	4	-13	-3	4	0 (unmixed 22)	-4	4
+r7	kleb	0.05	5	-1	0	0	28 (unmixed 31)	0	2
+r7	kleb	0.10	5	-3	0	3	20 (unmixed 31)	-1	1
+r7	kleb	0.20	5	-8	-2	5	2 (unmixed 31)	-1	1
+r7	kleb	0.40	5	-8	-2	5	0 (unmixed 31)	-2	1
+masked	tb	0.05	3	-1	-1	0	19 (unmixed 28)	2	7
+masked	tb	0.10	3	-3	-3	3	10 (unmixed 28)	1	5
+masked	tb	0.20	3	-5	-4	3	1 (unmixed 28)	0	5
+masked	tb	0.40	3	-4	-4	3	0 (unmixed 28)	4	8
+masked	saur	0.05	4	-1	0	0	18 (unmixed 22)	-1	1
+masked	saur	0.10	4	-5	-1	2	11 (unmixed 22)	-1	1
+masked	saur	0.20	4	-12	-2	4	0 (unmixed 22)	-1	2
+masked	saur	0.40	4	-13	-2	4	0 (unmixed 22)	-4	4
+masked	kleb	0.05	5	-3	0	1	28 (unmixed 32)	0	2
+masked	kleb	0.10	5	-5	0	3	20 (unmixed 32)	-1	0
+masked	kleb	0.20	5	-8	-2	5	2 (unmixed 32)	0	1
+masked	kleb	0.40	5	-8	-2	5	0 (unmixed 32)	-2	1
+
+profile	species	unmixed_pairs_d_le_50	n_compat_minor_median	n_compat_minor_max	n_incompatible_max
+r7	tb	10	3.0	9	0
+r7	saur	15	0	3	0
+r7	kleb	21	0	2	0
+masked	tb	10	2.5	9	0
+masked	saur	15	0	3	0
+masked	kleb	21	0	2	0
+
+detection_mask	mixtures_flagged	0/12	unmixed_flagged	2/30	tb_control_GCA_000660285.1,saur_minor_GCA_027189545.1
+detection_pileup	mixtures_flagged	0/12	unmixed_flagged	2/30	tb_control_GCA_000660285.1,saur_minor_GCA_027189545.1
