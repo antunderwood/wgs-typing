@@ -178,12 +178,14 @@ recombinant pairs to 20 or fewer.
 - The rule `50:0` and others were chosen by looking at these same pairs. No rule
   was tuned on a separate set; with the result negative, this matters less.
 
-## 6. Open question that this does not settle
+## 6. Status relative to the pairwise-intrinsic requirement
 
-Whether a frozen, hashed table satisfies the requirement that `d` depend only on
-the two genomes and the specification is a judgement for the project, not a
-technical result. It becomes worth deciding only if some table-based rule first
-works. This study found none in *C. jejuni*.
+Decided 2026-12-12, after section 7: a table-based value is **reported as a
+second number only**. `d` stays the pairwise value of CAST SPEC 3 and the only
+input to names and clusters. `d_guided` (section 7), with its `n` and the table
+hash, may be reported beside it. It never drives a label. The reason is the
+evidence: 46 recombinant pairs, with settings tuned on 41 of them. Revisit when
+an independent recombinant set exists.
 
 ## 7. Follow-up: the table as evidence for a pairwise import mask
 
@@ -266,8 +268,7 @@ with 0 of 5. Full grid: `results/*_score_tg.tsv`; per pair:
   local site density.
 - Only one mostly clonal species was run (*S. aureus*, section 8); TB and
   *Salmonella* were not.
-- The pairwise-intrinsic question in section 6 now matters, because this rule
-  needs the table to work.
+- Under the decision in section 6 this value is reported, not used for names.
 
 ## 8. Clonal-species check: *Staphylococcus aureus*
 
