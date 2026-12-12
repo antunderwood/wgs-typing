@@ -250,6 +250,8 @@ with 0 of 5. Full grid: `results/*_score_tg.tsv`; per pair:
    Each is a pair that NCBI puts above 5 SNPs and this rule puts at 5 or fewer.
 4. Panel lineage coverage again made little difference (A, B and As within 2
    pairs of each other in *C. jejuni*).
+5. In *S. aureus* (section 8) the mask costs slightly more genuine SNPs than
+   F1 (98.4% kept against 99.5%) and gives the same or slightly better t5 calls.
 
 **Limits specific to this rule**
 
@@ -262,7 +264,33 @@ with 0 of 5. Full grid: `results/*_score_tg.tsv`; per pair:
   on polymorphic sites would be masked; no such pairs were in the test.
 - Margin and gap are in shared sites, so a region's length in bases depends on
   local site density.
-- No clonal species (TB, *Salmonella*, *S. aureus*) was run. The rule should
-  rarely fire there because few sites are polymorphic, but that is untested.
+- Only one mostly clonal species was run (*S. aureus*, section 8); TB and
+  *Salmonella* were not.
 - The pairwise-intrinsic question in section 6 now matters, because this rule
   needs the table to work.
+
+## 8. Clonal-species check: *Staphylococcus aureus*
+
+Same design: a 400-genome panel (NCBI release PDG000000073.1352, seed
+20261212) with no genome in an NCBI SNP cluster with any of the 279 test-set
+genomes, scored on the 538 NCBI pairs of the discordance study (171 genomes,
+raw assemblies). Settings fixed from section 7, not tuned here. Control: 397
+pairs with NCBI 20 or fewer and unfiltered CAST at most NCBI + 3 (1,986 SNPs).
+
+| method | control SNPs kept | t5 both | new t5 | lost t5 |
+|---|---|---|---|---|
+| unfiltered CAST | 100.0% | 276 | 1 | 34 |
+| F1 filter | 99.5% | 286 | 2 | 24 |
+| site rule 0:0 | 80.7% | 295 | 11 | 15 |
+| tg:1:3000:2:2000 | 98.4% | 290 | 2 | 20 |
+| tg:1:10000:2:2000 | 98.4% | 290 | 2 | 20 |
+| tg:1:30000:2:2000 | 98.0% | 290 | 2 | 20 |
+
+Meaning for outbreak calls: the mask is not harmless in a mostly clonal
+species. It changes `d` for 104 of 538 pairs at `tg:1:10000:2:2000` and masks
+1.6% of control SNPs (F1: 0.5%). It does not add false t5 links (2, as F1) and
+recovers 4 more NCBI t5 links than F1. Whether the masked control SNPs are
+genuine clonal SNPs or small imports that both NCBI and unfiltered CAST count
+is not known. Values: `results/saur_score_tg.tsv` (`clonal_retained`,
+`clonal_retained_filtered`, `t5_*`); the unfiltered and F1 t5 rows count pairs
+from `results/saur_study_tg.tsv` with `d` or `d_filtered` at most 5.

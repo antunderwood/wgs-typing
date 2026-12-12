@@ -1,0 +1,401 @@
+asm_acc	pds_acc	scientific_name	collection_date	geo_loc_name
+GCA_000308915.1	-	Staphylococcus aureus NN54	NULL	NULL
+GCA_000541235.1	PDS000068470	Staphylococcus aureus OCMM6066	NULL	USA: Irvine, CA
+GCA_000541675.1	-	Staphylococcus aureus KINW6033	NULL	USA: Irvine, CA
+GCA_000542675.1	PDS000068492	Staphylococcus aureus OCMM6124	NULL	USA: Irvine, CA
+GCA_000579895.1	-	Staphylococcus aureus T32070	2012-08-28	USA: Irvine, CA
+GCA_000605645.1	PDS000068146	Staphylococcus aureus T52642	2012-10-09	USA: Irvine, CA
+GCA_000608385.1	-	Staphylococcus aureus DAR3842	2001	USA: MS
+GCA_000739205.1	-	Staphylococcus aureus	2013	United Kingdom: Edinburgh, Royal Infirmary Edinburgh, Neonatal unit
+GCA_001018845.2	-	Staphylococcus aureus	NULL	NULL
+GCA_001046585.1	PDS000127195	Staphylococcus aureus	2009	USA: Massachussets
+GCA_001210285.1	PDS000069292	Staphylococcus aureus	2010-05-01	USA: New York, Inwood
+GCA_001971545.1	PDS000128188	Staphylococcus aureus M1057	2008-11-05	Denmark: Copenhagen
+GCA_002267665.1	-	Staphylococcus aureus	2012	Brazil: Porto Alegre
+GCA_002905235.1	PDS000068899	Staphylococcus aureus	2015-05-11	Ghana: Korle Bu
+GCA_003017415.1	-	Staphylococcus aureus	2002-02-06	NULL
+GCA_003239075.1	-	Staphylococcus aureus	2013-02	Italy: Florence
+GCA_003240005.1	-	Staphylococcus aureus	2015-07	Italy: Florence
+GCA_003720295.1	-	Staphylococcus aureus	2017-04-05	USA: Atlanta, GA
+GCA_005860995.1	-	Staphylococcus aureus	2014-09-15	China:Yunnan
+GCA_008936395.1	-	Staphylococcus aureus	2015	USA:New York City
+GCA_009457585.1	-	Staphylococcus aureus	2016-01-06	USA: New York, NY
+GCA_009459345.1	-	Staphylococcus aureus	2016-01-06	USA: Baltimore, MD
+GCA_009754275.1	PDS000085442	Staphylococcus aureus	2017-12	USA
+GCA_010364985.1	-	Staphylococcus aureus	2014	USA: Texas
+GCA_010602735.1	-	Staphylococcus aureus	2015-09-28	USA
+GCA_011022705.1	-	Staphylococcus aureus	2012	Chile: Santiago
+GCA_011027925.1	PDS000069718	Staphylococcus aureus	2011	Colombia: Bogota
+GCA_012652595.1	-	Staphylococcus aureus	1997	Cape Verde: Mindelo
+GCA_014061405.1	-	Staphylococcus aureus	NULL	USA: Pennsylvania
+GCA_014181655.1	-	Staphylococcus aureus	2018-06	Germany: Heidelberg
+GCA_014726375.1	-	Staphylococcus aureus	2016	USA:New York City
+GCA_015570055.1	-	Staphylococcus aureus	2010	USA: Southeast Michigan
+GCA_015575115.1	-	Staphylococcus aureus	NULL	NULL
+GCA_015579035.1	-	Staphylococcus aureus	NULL	NULL
+GCA_015581395.1	-	Staphylococcus aureus	NULL	NULL
+GCA_015606065.1	-	Staphylococcus aureus	NULL	NULL
+GCA_015608105.1	-	Staphylococcus aureus	NULL	NULL
+GCA_015617605.2	PDS000133619	Staphylococcus aureus	missing	NULL
+GCA_015618745.2	-	Staphylococcus aureus	2015	USA:Boston
+GCA_015713265.1	-	Staphylococcus aureus	2013-10	USA: New York City
+GCA_015717125.1	PDS000076922	Staphylococcus aureus	2017	USA: Pittsburgh, Pennsylvania
+GCA_015729185.1	PDS000076891	Staphylococcus aureus	2017	USA: Pittsburgh, Pennsylvania
+GCA_016838245.1	-	Staphylococcus aureus	2004	Taiwan
+GCA_017101015.1	PDS000082326	Staphylococcus aureus	2018	Australia
+GCA_017663435.1	-	Staphylococcus aureus	2018	Australia
+GCA_017670925.1	-	Staphylococcus aureus	2018	Australia
+GCA_017697835.1	-	Staphylococcus aureus	2014	USA
+GCA_018168595.1	-	Staphylococcus aureus	2018	Denmark
+GCA_018586705.1	-	Staphylococcus aureus	2018	Australia
+GCA_018914685.1	-	Staphylococcus aureus	2019-05-28	USA: St. Louis
+GCA_018918755.1	-	Staphylococcus aureus	2019-01-31	USA: St. Louis
+GCA_018996415.1	-	Staphylococcus aureus	2015	USA: Minesota
+GCA_019075725.1	-	Staphylococcus aureus	2019	Malaysia
+GCA_019103465.1	-	Staphylococcus aureus	2014-05-16	China
+GCA_019426185.1	-	Staphylococcus aureus	2017	Canada
+GCA_020667765.1	-	Staphylococcus aureus	2017-10	USA: St. Louis
+GCA_021008675.1	-	Staphylococcus aureus	2014-08-06	Brazil:Rio de Janeiro
+GCA_021010035.1	-	Staphylococcus aureus	2016-03-04	Brazil:Rio de Janeiro
+GCA_021474975.1	-	Staphylococcus aureus	2015	China
+GCA_021477845.1	PDS000102916	Staphylococcus aureus	2015	China
+GCA_021477895.1	PDS000102909	Staphylococcus aureus	2015	China
+GCA_022369595.1	-	Staphylococcus aureus	NULL	NULL
+GCA_023581485.1	PDS000110275	Staphylococcus aureus	2019-03-14	Australia:Queensland
+GCA_023655185.1	-	Staphylococcus aureus	2019	China:Sichuan
+GCA_023850245.1	-	Staphylococcus aureus	2017	China:Hubei
+GCA_024897245.1	-	Staphylococcus aureus	2016-03-11	Italy: Pavia
+GCA_024899735.1	-	Staphylococcus aureus	2017-11-15	Italy: Pavia
+GCA_026300215.1	-	Staphylococcus aureus	2020-06-10	Norway
+GCA_026334015.1	-	Staphylococcus aureus	2020-04-14	Nigeria
+GCA_026353235.1	-	Staphylococcus aureus	2020-11-26	Paraguay
+GCA_026425085.1	-	Staphylococcus aureus	2017-01-14	Denmark:Copenhagen
+GCA_026437935.1	PDS000128928	Staphylococcus aureus	2017-02-23	Denmark:Copenhagen
+GCA_026441055.1	-	Staphylococcus aureus	2018-03-23	Denmark:Copenhagen
+GCA_026445605.1	PDS000125222	Staphylococcus aureus	2012-10-16	United Kingdom: Brighton
+GCA_026498385.1	-	Staphylococcus aureus	2015	USA: GA
+GCA_026501565.1	-	Staphylococcus aureus	2015	USA: GA
+GCA_026515145.1	-	Staphylococcus aureus	2015	China
+GCA_026607475.1	-	Staphylococcus aureus	NULL	USA: San Diego, CA
+GCA_026630375.1	-	Staphylococcus aureus	2012-02-03	United Kingdom
+GCA_026655345.1	-	Staphylococcus aureus	2012	Cambodia: Siem Reap
+GCA_026661055.1	-	Staphylococcus aureus	2011	Cambodia: Siem Reap
+GCA_026661335.1	-	Staphylococcus aureus	2007	Cambodia: Siem Reap
+GCA_026745595.1	PDS000127169	Staphylococcus aureus	2018-05-14	Australia: Queensland
+GCA_026747515.1	-	Staphylococcus aureus	2009	USA: FL
+GCA_026748595.1	-	Staphylococcus aureus	2010	USA: CA
+GCA_026751275.1	-	Staphylococcus aureus	2011	USA: PA
+GCA_026751615.1	-	Staphylococcus aureus	2009	USA: OH
+GCA_026755935.1	-	Staphylococcus aureus	NULL	France: Franche comte
+GCA_026759335.1	-	Staphylococcus aureus	2020-02-13	France: Franche comte
+GCA_026823415.1	PDS000134831	Staphylococcus aureus	2010-10-05	United Kingdom: Oxford
+GCA_026830065.1	-	Staphylococcus aureus	2010-05-06	United Kingdom: Oxford
+GCA_026840455.1	PDS000127372	Staphylococcus aureus	2009-11-27	United Kingdom: Plymouth
+GCA_026859215.1	-	Staphylococcus aureus	2014-02	Germany
+GCA_026899685.1	PDS000127396	Staphylococcus aureus	2011-06-08	United Kingdom: Oxford
+GCA_026911265.1	-	Staphylococcus aureus	missing	Ireland
+GCA_026919395.1	-	Staphylococcus aureus	2015	USA: Georgia
+GCA_026951845.1	-	Staphylococcus aureus	NULL	Denmark
+GCA_026956305.1	PDS000130361	Staphylococcus aureus	NULL	Gabon
+GCA_026957715.1	-	Staphylococcus aureus	NULL	Germany
+GCA_027030195.1	-	Staphylococcus aureus	2019-05-27	Denmark:Copenhagen
+GCA_027042985.1	PDS000128715	Staphylococcus aureus	2019-10-29	Denmark:Copenhagen
+GCA_027079585.1	-	Staphylococcus aureus	2019-04-01	Denmark:Copenhagen
+GCA_027080285.1	PDS000128816	Staphylococcus aureus	2019-04-11	Denmark:Copenhagen
+GCA_027089525.1	-	Staphylococcus aureus	2019-08-02	Denmark:Copenhagen
+GCA_027091435.1	PDS000125524	Staphylococcus aureus	2019-10-03	Denmark:Copenhagen
+GCA_027104775.1	-	Staphylococcus aureus	2007	Australia
+GCA_027105775.1	-	Staphylococcus aureus	2007	Australia
+GCA_027107615.1	-	Staphylococcus aureus	2008	Australia
+GCA_027122815.1	-	Staphylococcus aureus	2009	USA
+GCA_027143545.1	-	Staphylococcus aureus	2008	USA
+GCA_027150305.1	-	Staphylococcus aureus	2016	USA: Midwest
+GCA_027157955.1	-	Staphylococcus aureus	2016	USA: Midwest
+GCA_027163925.1	PDS000129209	Staphylococcus aureus	2013	United Kingdom
+GCA_027168425.1	-	Staphylococcus aureus	2015	Japan:Hiroshima
+GCA_027181515.1	PDS000128285	Staphylococcus aureus	NULL	NULL
+GCA_027199265.1	-	Staphylococcus aureus	NULL	NULL
+GCA_027201685.1	-	Staphylococcus aureus	NULL	NULL
+GCA_027203305.1	PDS000129352	Staphylococcus aureus	NULL	NULL
+GCA_027245325.1	-	Staphylococcus aureus	NULL	NULL
+GCA_027287885.1	-	Staphylococcus aureus	NULL	NULL
+GCA_027361545.1	-	Staphylococcus aureus	NULL	NULL
+GCA_027461315.1	-	Staphylococcus aureus	NULL	NULL
+GCA_027463805.1	PDS000130031	Staphylococcus aureus	NULL	NULL
+GCA_027468065.1	-	Staphylococcus aureus	NULL	NULL
+GCA_027538425.1	-	Staphylococcus aureus	2016	USA:Boston MA
+GCA_027539265.1	-	Staphylococcus aureus	2016	USA:Boston MA
+GCA_027541085.1	-	Staphylococcus aureus	2012	USA
+GCA_027546145.1	PDS000137786	Staphylococcus aureus	NULL	NULL
+GCA_027548965.1	PDS000130590	Staphylococcus aureus	NULL	NULL
+GCA_027606835.1	PDS000130942	Staphylococcus aureus	2013-12-09	Australia
+GCA_027629865.1	-	Staphylococcus aureus	2019-07-09	Netherlands
+GCA_027704365.1	PDS000282512	Staphylococcus aureus	2017-02-21	Netherlands
+GCA_027707485.1	-	Staphylococcus aureus	2017-05-26	Netherlands
+GCA_027733005.1	-	Staphylococcus aureus	2018-06-05	Netherlands
+GCA_027735905.1	-	Staphylococcus aureus	2018-07-20	Netherlands
+GCA_027750435.1	-	Staphylococcus aureus	2018-09-25	Netherlands
+GCA_027755725.1	-	Staphylococcus aureus	2021-01-08	Netherlands
+GCA_027763765.1	PDS000131903	Staphylococcus aureus	2020-12-14	Netherlands
+GCA_027766405.1	-	Staphylococcus aureus	2021-04-02	Netherlands
+GCA_027774805.1	PDS000132137	Staphylococcus aureus	2012-02-29	United Kingdom: Oxford
+GCA_027793055.1	-	Staphylococcus aureus	2020-10-23	Netherlands
+GCA_027799495.1	PDS000175133	Staphylococcus aureus	2017-09-06	Netherlands
+GCA_027811635.1	-	Staphylococcus aureus	2017-11-24	Netherlands
+GCA_027815415.1	-	Staphylococcus aureus	2018-01-11	Netherlands
+GCA_027823195.1	-	Staphylococcus aureus	2018-04-24	Netherlands
+GCA_027875805.1	-	Staphylococcus aureus	2016-11-10	Netherlands
+GCA_027877985.1	-	Staphylococcus aureus	2016-11-11	Netherlands
+GCA_027883025.1	-	Staphylococcus aureus	2021-01-20	Netherlands
+GCA_027884325.1	PDS000132189	Staphylococcus aureus	2011-05-09	United Kingdom: Oxford
+GCA_027967025.1	-	Staphylococcus aureus	2017-03-14	Denmark:Copenhagen
+GCA_027978545.1	-	Staphylococcus aureus	2018	Samoa
+GCA_027990805.1	-	Staphylococcus aureus	2018	Samoa
+GCA_028000225.1	-	Staphylococcus aureus	2015-01-29	Belgium: East Flanders
+GCA_028003865.1	PDS000133247	Staphylococcus aureus	1998	Denmark
+GCA_028082205.1	-	Staphylococcus aureus	2017	Germany
+GCA_028085635.1	PDS000133862	Staphylococcus aureus	2017	Germany
+GCA_028087315.1	-	Staphylococcus aureus	2013	United Kingdom
+GCA_028186705.1	PDS000217301	Staphylococcus aureus	2015-01-01/2015-12-31	China: Shanghai
+GCA_028194605.1	-	Staphylococcus aureus	NULL	Denmark: Copenhagen
+GCA_028349225.1	-	Staphylococcus aureus	2005-11-18	Gambia
+GCA_028394485.1	PDS000135350	Staphylococcus aureus	2011	USA: NC
+GCA_028467725.1	-	Staphylococcus aureus	2012	Italy
+GCA_028468805.1	PDS000135837	Staphylococcus aureus	2019	France
+GCA_028766715.1	-	Staphylococcus aureus	2019	China
+GCA_028903945.1	PDS000137746	Staphylococcus aureus	2020-06	USA: Pennsylvania
+GCA_028910195.1	-	Staphylococcus aureus	NULL	NULL
+GCA_028980985.1	PDS000137726	Staphylococcus aureus	2019-12	USA: Pennsylvania
+GCA_029003675.1	-	Staphylococcus aureus	2012	Belgium
+GCA_029005655.1	PDS000150235	Staphylococcus aureus	2011-09-07	Australia: Adelaide
+GCA_029045285.1	PDS000137865	Staphylococcus aureus	2020-10	USA: Pennsylvania
+GCA_029385395.1	-	Staphylococcus aureus	NULL	Japan:Hiroshima
+GCA_029385415.1	-	Staphylococcus aureus	NULL	Japan:Hiroshima
+GCA_029666605.1	PDS000184015	Staphylococcus aureus	2022	Ghana
+GCA_029930555.1	PDS000144652	Staphylococcus aureus	2019-04-16	Italy
+GCA_029950925.1	PDS000154147	Staphylococcus aureus	2018-09-17	Saudi Arabia
+GCA_030220785.1	-	Staphylococcus aureus	2017	Australia
+GCA_030245285.1	PDS000148880	Staphylococcus aureus	2019	Denmark: Hvidovre, Copenhagen
+GCA_030342465.2	-	Staphylococcus aureus	2018-07-24	USA: Detroit, MI
+GCA_030897605.1	-	Staphylococcus aureus	NULL	China: Chengdu, Sichuan
+GCA_031248155.1	-	Staphylococcus aureus	2015-12-10	Switzerland
+GCA_031571415.1	-	Staphylococcus aureus	2009	USA
+GCA_032002605.1	PDS000161541	Staphylococcus aureus	2015-01-01	Sweden
+GCA_032105845.1	-	Staphylococcus aureus	2017	Australia
+GCA_032139385.1	-	Staphylococcus aureus	2023-01-21	Gambia
+GCA_032140485.1	-	Staphylococcus aureus	2023-01-21	Gambia
+GCA_032163385.1	-	Staphylococcus aureus	2013	New Zealand
+GCA_032219645.1	-	Staphylococcus aureus	NULL	NULL
+GCA_032383215.1	PDS000160653	Staphylococcus aureus	2016-01-01	Sweden
+GCA_032393715.1	-	Staphylococcus aureus	2014	France
+GCA_032397785.1	-	Staphylococcus aureus	2020-09-20	Poland
+GCA_032398745.1	-	Staphylococcus aureus	2021-03-03	Poland
+GCA_032459495.1	-	Staphylococcus aureus	2022	Taiwan
+GCA_032909005.1	PDS000163714	Staphylococcus aureus	2019	Denmark: Odense
+GCA_033015395.2	-	Staphylococcus aureus	2023	USA
+GCA_033516455.1	-	Staphylococcus aureus	2019	Switzerland
+GCA_033517175.1	-	Staphylococcus aureus	2017-07-19	Switzerland
+GCA_033535735.1	-	Staphylococcus aureus	2021-10-05	Switzerland
+GCA_033654665.1	-	Staphylococcus aureus	2014/2017	China
+GCA_033656465.1	-	Staphylococcus aureus	2014/2017	China
+GCA_033771415.1	-	Staphylococcus aureus	NULL	NULL
+GCA_033824445.1	-	Staphylococcus aureus	NULL	NULL
+GCA_033827925.1	-	Staphylococcus aureus	NULL	NULL
+GCA_033846225.1	PDS000144541	Staphylococcus aureus	NULL	NULL
+GCA_033846765.1	-	Staphylococcus aureus	NULL	NULL
+GCA_033910385.1	-	Staphylococcus aureus	2023	USA: Pittsburgh, Pennsylvania
+GCA_033911765.1	-	Staphylococcus aureus	2021	USA: Pittsburgh, Pennsylvania
+GCA_033918045.1	-	Staphylococcus aureus	2023	USA: Pittsburgh, Pennsylvania
+GCA_033919645.1	-	Staphylococcus aureus	2022	USA: Pittsburgh, Pennsylvania
+GCA_033920485.1	PDS000167833	Staphylococcus aureus	2022	USA: Pittsburgh, Pennsylvania
+GCA_033956445.1	-	Staphylococcus aureus	2018-09-13	USA:Pensylvannia, Philadelphia
+GCA_033994265.1	-	Staphylococcus aureus	2021-04	USA: Northern New England
+GCA_033998045.1	-	Staphylococcus aureus	2021-08	USA: Northern New England
+GCA_034019535.1	-	Staphylococcus aureus	2021-03	USA: Northern New England
+GCA_034674285.1	PDS000143579	Staphylococcus aureus	2016-10-17	Switzerland
+GCA_037169455.1	-	Staphylococcus aureus	2022-08-11	China: Xi'an
+GCA_039204365.1	-	Staphylococcus aureus	2021-08-06	France: Limoges
+GCA_039210575.1	-	Staphylococcus aureus	2020-09-27	France: Limoges
+GCA_039737455.1	-	Staphylococcus aureus	2018-11-28	Russia: Novosibirsk
+GCA_040361795.1	-	Staphylococcus aureus	2021-04-30	China:Beijing
+GCA_042790915.1	PDS000172588	Staphylococcus aureus	NULL	NULL
+GCA_042791335.1	-	Staphylococcus aureus	2005	Japan:Tokyo
+GCA_042843375.1	-	Staphylococcus aureus	2021-12-15	Slovenia
+GCA_042858385.1	-	Staphylococcus aureus	2018-08-03	Slovenia
+GCA_042861815.1	-	Staphylococcus aureus	2019-04-25	Netherlands
+GCA_042865875.1	-	Staphylococcus aureus	2019-01-24	Netherlands
+GCA_042889765.1	-	Staphylococcus aureus	2019-04-23	Netherlands
+GCA_042894395.1	-	Staphylococcus aureus	2019-05-24	Netherlands
+GCA_042903395.1	-	Staphylococcus aureus	2019-04-11	Netherlands
+GCA_042936055.1	-	Staphylococcus aureus	2019-04-05	Netherlands
+GCA_042953665.1	-	Staphylococcus aureus	2022	Norway
+GCA_043006895.1	-	Staphylococcus aureus	2002/2007	USA:New York
+GCA_043072715.1	-	Staphylococcus aureus	2022	New Zealand
+GCA_043217755.1	-	Staphylococcus aureus	2020-08-14	USA: New York City
+GCA_043335835.1	-	Staphylococcus aureus	2018	Japan
+GCA_043556705.1	-	Staphylococcus aureus	2022-09-20	New Zealand: Nelson/Marlborough
+GCA_043567745.1	-	Staphylococcus aureus	2022-07-02	New Zealand: Waikato/Lakes/BOP
+GCA_043951315.1	-	Staphylococcus aureus	2024-06-01	Saudi Arabia
+GCA_043952405.1	-	Staphylococcus aureus	2023-07-19	Saudi Arabia
+GCA_043952935.1	-	Staphylococcus aureus	2023-01-10	Saudi Arabia
+GCA_043953975.1	-	Staphylococcus aureus	2022-05-24	Saudi Arabia
+GCA_044076115.1	-	Staphylococcus aureus	2021	Spain: Sabadell, Barcelona
+GCA_044085755.1	-	Staphylococcus aureus	2015	Spain: Sabadell, Barcelona
+GCA_044412745.1	-	Staphylococcus aureus	2022-04-21	USA: Iowa City, IA
+GCA_044561105.1	-	Staphylococcus aureus	2018	USA
+GCA_044651905.1	-	Staphylococcus aureus	2020	USA
+GCA_044656645.1	-	Staphylococcus aureus	2020	USA
+GCA_044661585.1	-	Staphylococcus aureus	2020	USA
+GCA_044900065.1	-	Staphylococcus aureus	2018	China
+GCA_044975945.1	PDS000175072	Staphylococcus aureus	2010	China:Shanghai
+GCA_045244375.1	-	Staphylococcus aureus	2019	USA
+GCA_045254235.1	-	Staphylococcus aureus	2019	USA
+GCA_045726165.1	-	Staphylococcus aureus	2023	USA: Pittsburgh, Pennsylvania
+GCA_045943105.1	-	Staphylococcus aureus	2024	USA: Pittsburgh, Pennsylvania
+GCA_046169725.1	-	Staphylococcus aureus	2012	South Korea
+GCA_047263985.1	-	Staphylococcus aureus	2023	Sierra Leone: Masanga
+GCA_047264155.1	-	Staphylococcus aureus	2023	Sierra Leone: Masanga
+GCA_047524345.1	-	Staphylococcus aureus	2019	Germany
+GCA_048008115.1	-	Staphylococcus aureus	2022-10-16	Fiji: Suva
+GCA_048011425.1	PDS000219484	Staphylococcus aureus	2020-10-26	Fiji: Suva
+GCA_048084295.1	PDS000220675	Staphylococcus aureus	2019	USA
+GCA_048703715.1	-	Staphylococcus aureus	2013-01-01	USA: Illinois
+GCA_048704155.1	-	Staphylococcus aureus	2013-04-01	USA: Illinois
+GCA_048716375.1	-	Staphylococcus aureus	2011-06-01	USA: Illinois
+GCA_048725475.1	-	Staphylococcus aureus	2009-03-02	Japan
+GCA_048729115.1	-	Staphylococcus aureus	2005-06-17	Japan
+GCA_048738015.1	-	Staphylococcus aureus	1998-04-16	Japan
+GCA_048740275.1	PDS000222366	Staphylococcus aureus	1996-07-06	Japan
+GCA_048749395.1	-	Staphylococcus aureus	2019-04-22	Japan:Fukuoka
+GCA_048754685.1	-	Staphylococcus aureus	2019-10-19	Japan:Ishikawa
+GCA_048762355.1	-	Staphylococcus aureus	2021	New Zealand
+GCA_048762815.1	-	Staphylococcus aureus	2020	New Zealand
+GCA_048800485.1	PDS000223096	Staphylococcus aureus	2011-01-01	China:Suzhou
+GCA_048805605.1	-	Staphylococcus aureus	2014-01-01	China:Suzhou
+GCA_048807325.1	-	Staphylococcus aureus	2014-01-01	China:Suzhou
+GCA_048862465.1	-	Staphylococcus aureus	2019-01-01	China:Suzhou
+GCA_048864525.1	PDS000223078	Staphylococcus aureus	2013-01-01	China:Suzhou
+GCA_048900635.1	-	Staphylococcus aureus	2007-08-01	USA: Illinois
+GCA_048904525.1	-	Staphylococcus aureus	2009-10-01	USA: Illinois
+GCA_048915575.1	-	Staphylococcus aureus	2006-05-01	USA: Illinois
+GCA_048916175.1	-	Staphylococcus aureus	2005-02-01	USA: Illinois
+GCA_048919575.1	-	Staphylococcus aureus	2005-10-01	USA: Illinois
+GCA_048925635.1	-	Staphylococcus aureus	2009-08-01	USA: Illinois
+GCA_049072205.1	-	Staphylococcus aureus	2020/2021	China: Shanghai
+GCA_049074145.1	-	Staphylococcus aureus	2020-01-22	France
+GCA_049074305.1	-	Staphylococcus aureus	2020-03-03	France
+GCA_049146685.1	-	Staphylococcus aureus	2021-02-22	USA: Pennsylvania
+GCA_049269185.1	PDS000222265	Staphylococcus aureus	2021	New Zealand
+GCA_049381245.1	-	Staphylococcus aureus	2020-03	China:Guangzhou
+GCA_049847745.1	-	Staphylococcus aureus	2017	China
+GCA_049921035.1	PDS000227579	Staphylococcus aureus	2022-10-03	USA: Pennsylvania
+GCA_050779945.1	PDS000233233	Staphylococcus aureus	2022	Gabon: Lambarene
+GCA_050814145.1	PDS000233264	Staphylococcus aureus	2016-11-17	Japan:Hiroshima
+GCA_050831795.1	-	Staphylococcus aureus	2021-11-21	Japan:Oita
+GCA_050832935.1	PDS000233216	Staphylococcus aureus	2020-09-12	Japan:Miyagi
+GCA_051406355.1	-	Staphylococcus aureus	2019	Portugal
+GCA_051474185.1	PDS000235807	Staphylococcus aureus	2012	Germany
+GCA_051474225.1	PDS000235808	Staphylococcus aureus	2011	Germany
+GCA_051474945.1	-	Staphylococcus aureus	2019	Germany
+GCA_052545255.1	-	Staphylococcus aureus	2025-01-24	Kazakhstan: Pavlodar
+GCA_052762045.1	-	Staphylococcus aureus	NULL	NULL
+GCA_052783685.1	-	Staphylococcus aureus	NULL	NULL
+GCA_053107715.1	PDS000244814	Staphylococcus aureus	2025	Czechia: Brno
+GCA_053172355.1	PDS000245367	Staphylococcus aureus	2015	Chile:Santiago
+GCA_053934355.1	PDS000249506	Staphylococcus aureus	2023	Australia: Melbourne
+GCA_053934685.1	-	Staphylococcus aureus	2022	Australia: Melbourne
+GCA_053957635.1	PDS000249559	Staphylococcus aureus	2020	Australia: Melbourne
+GCA_054761925.1	-	Staphylococcus aureus	2010-08-09	Canada: Calgary
+GCA_054770655.1	-	Staphylococcus aureus	2018-09	Japan
+GCA_054835855.1	-	Staphylococcus aureus	NULL	USA
+GCA_054836315.1	-	Staphylococcus aureus	NULL	USA
+GCA_055373765.1	PDS000251478	Staphylococcus aureus	2023-02-14	USA: Philadelphia, PA
+GCA_055375625.1	-	Staphylococcus aureus	2023-11-21	USA: Philadelphia, PA
+GCA_055999545.1	-	Staphylococcus aureus	2023-03-17	USA:Florida, Miami
+GCA_056621795.1	PDS000260879	Staphylococcus aureus	2022-01-04	Japan:Hiroshima
+GCA_057177185.1	-	Staphylococcus aureus	2010	France: Nimes
+GCA_057224705.1	-	Staphylococcus aureus	2022-09-18	Australia:Victoria
+GCA_057369155.1	-	Staphylococcus aureus	2026-03-19	USA: California
+GCA_057523185.1	-	Staphylococcus aureus	2021-11-17	China: Jiangsu Province, Huai'an City
+GCA_057524005.1	-	Staphylococcus aureus	2021-03-02	China: Jiangsu Province, Huai'an City
+GCA_058213055.1	PDS000265976	Staphylococcus aureus	2025-11	China:Jiangsu,Nanjing, Lemoba Huacai Tiandi Store
+GCA_058441525.1	-	Staphylococcus aureus	2023	China: Shanghai
+GCA_058604425.1	-	Staphylococcus aureus	2015-11-13	France
+GCA_058669855.1	-	Staphylococcus aureus	2025	China: Chongqing
+GCA_058682015.1	-	Staphylococcus aureus	2025-04-10	Uganda: Lwero, General Military Hospital-Bombo
+GCA_058870485.1	-	Staphylococcus aureus	NULL	USA
+GCA_058979625.1	-	Staphylococcus aureus	2023	Australia: Melbourne
+GCA_058979885.1	-	Staphylococcus aureus	2023	Australia: Melbourne
+GCA_059099645.1	PDS000242722	Staphylococcus aureus	NULL	NULL
+GCA_059190355.1	-	Staphylococcus aureus	2019	Bangladesh
+GCA_059194175.1	-	Staphylococcus aureus	2019	Bangladesh
+GCA_059221395.1	PDS000233270	Staphylococcus aureus	2016-12-13	Japan:Hiroshima
+GCA_059272125.1	-	Staphylococcus aureus	2023-06-16	China:shanghai
+GCA_059276765.1	-	Staphylococcus aureus	2023-05-23	China:shanghai
+GCA_059384075.1	-	Staphylococcus aureus	2020-11-27	Nigeria
+GCA_059566075.1	PDS000252568	Staphylococcus aureus	2021-10-13	USA: Philadelphia, PA
+GCA_059964645.1	-	Staphylococcus aureus	2003	Australia: Perth
+GCA_059976975.1	-	Staphylococcus aureus	2022-10-07	Switzerland: Zurich
+GCA_060345795.1	-	Staphylococcus aureus	2026-01-18	China: Xinjiang, Shihezi
+GCA_060736775.1	-	Staphylococcus aureus	2021-10-05	Argentina: Buenos Aires
+GCA_060752665.1	-	Staphylococcus aureus	2021-12-28	Bolivia: Cochabamba
+GCA_061545765.1	-	Staphylococcus aureus	2023-10-10	Czechia
+GCA_062001187.1	-	Staphylococcus aureus	2019	Viet Nam
+GCA_062003401.1	PDS000276806	Staphylococcus aureus	2020	Canada: Ottawa
+GCA_062003534.1	PDS000276979	Staphylococcus aureus	2020	Canada: Ottawa
+GCA_062004774.1	PDS000276990	Staphylococcus aureus	2020	Canada: Ottawa
+GCA_062005701.1	-	Staphylococcus aureus	2018	Canada: Ottawa
+GCA_062006225.1	-	Staphylococcus aureus	2018	Canada: Ottawa
+GCA_062006264.1	-	Staphylococcus aureus	2019	Canada: Ottawa
+GCA_062006880.1	-	Staphylococcus aureus	2018	Canada: Ottawa
+GCA_062007060.1	-	Staphylococcus aureus	2018	Canada: Ottawa
+GCA_062028075.1	-	Staphylococcus aureus	2022	Denmark
+GCA_062040360.1	PDS000279292	Staphylococcus aureus	2020-06-25	Netherlands
+GCA_062054603.1	-	Staphylococcus aureus	2013	Denmark
+GCA_062056833.1	PDS000280769	Staphylococcus aureus	2025-03-30	Italy: Milan
+GCA_062059043.1	-	Staphylococcus aureus	2016	Japan
+GCA_062059605.1	-	Staphylococcus aureus	2013-01-01	USA
+GCA_062060373.1	PDS000069605	Staphylococcus aureus	2014-04-23	USA
+GCA_062061991.1	-	Staphylococcus aureus	2014-05-26	France
+GCA_062062328.1	-	Staphylococcus aureus	2013-02-20	Italy
+GCA_062065767.1	PDS000280746	Staphylococcus aureus	NULL	NULL
+GCA_062066030.1	PDS000280763	Staphylococcus aureus	NULL	NULL
+GCA_062067614.1	-	Staphylococcus aureus	2013-05	Netherlands
+GCA_062067679.1	-	Staphylococcus aureus	2013-10	Netherlands
+GCA_062068335.1	-	Staphylococcus aureus	2016-11	Netherlands
+GCA_062083470.1	PDS000282034	Staphylococcus aureus	2022-07-29	Netherlands
+GCA_062086142.1	-	Staphylococcus aureus	2023-09-18	Netherlands
+GCA_062086259.1	PDS000282314	Staphylococcus aureus	2023-08-31	Netherlands
+GCA_062086323.1	-	Staphylococcus aureus	2023-05-16	Netherlands
+GCA_062086544.1	-	Staphylococcus aureus	2023-02-02	Netherlands
+GCA_062087045.1	PDS000282476	Staphylococcus aureus	2024-06-04	Netherlands
+GCA_062087504.1	-	Staphylococcus aureus	2024-07-05	Netherlands
+GCA_062088131.1	-	Staphylococcus aureus	2025-09-10	Netherlands
+GCA_062088150.1	-	Staphylococcus aureus	2025-08-11	Netherlands
+GCA_062088434.1	-	Staphylococcus aureus	2025-05-23	Netherlands
+GCA_062089153.1	-	Staphylococcus aureus	2025-07-19	Netherlands
+GCA_062104097.1	-	Staphylococcus aureus	2021	USA
+GCA_062104431.1	-	Staphylococcus aureus	2021	USA
+GCA_062107187.1	-	Staphylococcus aureus	2023	Germany: Bavaria
+GCA_062111262.1	-	Staphylococcus aureus	2022	USA
+GCA_062111316.1	-	Staphylococcus aureus	2022	USA
+GCA_900018695.1	-	Staphylococcus aureus	2002	United Kingdom: Wales
+GCA_900045755.1	-	Staphylococcus aureus	2002	United Kingdom: England
+GCA_900098195.1	-	Staphylococcus aureus	2012	United Kingdom
+GCA_902714255.1	-	Staphylococcus aureus	2008	Thailand
+GCA_903800855.1	PDS000068929	Staphylococcus aureus	NULL	France
+GCA_903803675.1	-	Staphylococcus aureus	NULL	NULL
+GCA_903804765.1	-	Staphylococcus aureus	NULL	United Kingdom of Great Britain and Northern Ireland
+GCA_903804825.1	-	Staphylococcus aureus	NULL	United Kingdom of Great Britain and Northern Ireland
+GCA_903805635.1	PDS000069385	Staphylococcus aureus	NULL	United Kingdom of Great Britain and Northern Ireland
+GCA_903808855.1	-	Staphylococcus aureus	2009-10-12	France
+GCA_903809275.1	-	Staphylococcus aureus	2009-01-20	France
+GCA_903810925.1	-	Staphylococcus aureus	2009-06-25	Spain
+GCA_903811675.1	PDS000069488	Staphylococcus aureus	2009-06-16	Israel
+GCA_903812245.1	PDS000069477	Staphylococcus aureus	2009-11-12	Israel
+GCA_964301895.1	PDS000210425	Staphylococcus aureus	2019	Germany
+GCA_982384735.1	-	Staphylococcus aureus	2020	Norway
+GCA_982384845.1	-	Staphylococcus aureus	2020	Norway
+GCA_982385955.1	-	Staphylococcus aureus	2021	Norway
+GCA_982392225.1	-	Staphylococcus aureus	2011	Norway
+GCA_990208796.1	-	Staphylococcus aureus	2017-11-26	Germany
