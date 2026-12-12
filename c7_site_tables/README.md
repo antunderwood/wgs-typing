@@ -1,9 +1,16 @@
 # C7: versioned, hashed per-species site property tables
 
-Status: implemented and tested once on held-out public data. **Result: negative
-for the use C7 was proposed for.** In *Campylobacter jejuni*, no rule tested
-brings the recombinant outbreak pairs into the outbreak range without also
-discarding more than half of the genuine SNPs. Do not adopt as specified.
+Status: implemented and tested twice on held-out public data.
+
+- **Site rules (sections 1 to 6): negative.** Dropping sites that a panel shows
+  as polymorphic or rare cannot bring the *Campylobacter jejuni* recombinant
+  pairs into the outbreak range without discarding more than half of the
+  genuine SNPs. Do not adopt.
+- **Table-guided import mask (section 7): promising, not yet a spec
+  candidate.** The same table, used to find runs of differences at polymorphic
+  sites in the pair's own contig order, brings 28 to 32 of 41 *C. jejuni* and 5
+  of 5 pneumococcus recombinant pairs to 20 SNPs or fewer while keeping 93% to
+  100% of genuine SNPs. Its settings were chosen on the *C. jejuni* pairs.
 
 - Date: 2026-12-12.
 - Candidate: C7 in `typing-proposals/stable-outbreak-typing-candidates.md`.
@@ -12,7 +19,8 @@ discarding more than half of the genuine SNPs. Do not adopt as specified.
   `9c69617`, pinned in `Cargo.toml`) for profiles, `d`, `n` and the F1
   recombination filter. CAST itself is not changed.
 - Reproduce: `CAST_REPO=/path/to/cast analysis/run.sh WORK_DIR 4` (about
-  40 minutes on 4 cores and 60 GB of free disk, most of it profiles).
+  2.5 hours on 4 cores and 60 GB of free disk; the table-guided grid is most
+  of the time).
 
 ## 1. What this means for outbreak calls
 
@@ -176,3 +184,85 @@ Whether a frozen, hashed table satisfies the requirement that `d` depend only on
 the two genomes and the specification is a judgement for the project, not a
 technical result. It becomes worth deciding only if some table-based rule first
 works. This study found none in *C. jejuni*.
+
+## 7. Follow-up: the table as evidence for a pairwise import mask
+
+Sections 1 to 6 show that a single-site property cannot separate import SNPs
+from clonal ones: both fall on panel-polymorphic sites. They differ in
+arrangement. An import puts many differences at polymorphic sites close
+together; a clonal SNP is alone. So the table is used to label each difference
+of a pair, and the pair's own contig order to find runs.
+
+**Rule** `tg:MINMINOR:GAP:MINRUN:MARGIN` (`GuideParams` in
+`src/site_table.rs`). A difference is *poly* when the table holds its site with
+at least MINMINOR panel genomes carrying a non-majority allele. In A's contig
+order, poly differences at most GAP shared sites apart chain into a run; a run
+of at least MINRUN poly differences, widened by MARGIN shared sites each side,
+is an import region. Same in B's order. Every shared site in a region of either
+order is removed from `d` and `n`. Differences at monomorphic sites never start
+a region, so an isolated SNP is kept wherever it falls, and a new allele inside
+an import goes with it.
+
+**How it differs from the known dead end.** The pairwise window-density test
+(F1) asks whether a window holds more differences than the pair's own average.
+This rule needs no density estimate from the pair: what makes a difference
+suspect is that the panel already shows that site varying. That information
+comes from the frozen table, not from the two genomes.
+
+**Selection.** 16 settings were run on *C. jejuni* arm A (in sample). Three
+settings were then fixed and run unchanged on the lineage-disjoint (B) and
+size-matched (As) *C. jejuni* panels and on all three pneumococcus panels (out
+of sample for the settings, though the pairs are the same ones as above).
+
+| species | panel | rule | recomb <= 20 | median | max | genuine SNPs kept | min n (kb) | t5 both | new t5 | lost t5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| C. jejuni | A | tg:1:1000:2:0 | 14 of 41 | 24 | 44 | 100.0% | 1242 | 79 | 4 | 18 |
+| C. jejuni | A | tg:1:3000:2:500 | 23 of 41 | 20 | 29 | 100.0% | 1173 | 82 | 5 | 15 |
+| C. jejuni | A | tg:1:3000:2:2000 | 29 of 41 | 18 | 28 | 100.0% | 1108 | 82 | 5 | 15 |
+| C. jejuni | A | tg:1:10000:2:2000 | 30 of 41 | 16 | 28 | 100.0% | 1093 | 82 | 7 | 15 |
+| C. jejuni | A | tg:1:30000:2:2000 | 32 of 41 | 15 | 24 | 98.6% | 985 | 82 | 8 | 15 |
+| C. jejuni | B | tg:1:10000:2:2000 | 28 of 41 | 17 | 28 | 100.0% | 1093 | 81 | 6 | 16 |
+| C. jejuni | B | tg:1:30000:2:2000 | 31 of 41 | 15 | 24 | 98.6% | 985 | 81 | 8 | 16 |
+| C. jejuni | As | tg:1:10000:2:2000 | 29 of 41 | 16 | 30 | 100.0% | 1093 | 81 | 7 | 16 |
+| pneumococcus | A | tg:1:3000:2:2000 | 5 of 5 | 11 | 20 | 95.4% | 1650 | 36 | 5 | 24 |
+| pneumococcus | A | tg:1:10000:2:2000 | 5 of 5 | 11 | 20 | 94.2% | 1636 | 36 | 5 | 24 |
+| pneumococcus | A | tg:1:30000:2:2000 | 5 of 5 | 9 | 18 | 93.1% | 1536 | 38 | 7 | 22 |
+| pneumococcus | B | tg:1:10000:2:2000 | 5 of 5 | 13 | 20 | 97.9% | 1638 | 30 | 4 | 30 |
+| pneumococcus | As | tg:1:10000:2:2000 | 5 of 5 | 11 | 20 | 96.7% | 1636 | 32 | 5 | 28 |
+
+Baselines on the same pairs (both / new / lost at t5): F1 *C. jejuni* 73 / 3 /
+24 with 0 of 41 recombinant pairs at 20 or fewer; F1 pneumococcus 26 / 4 / 34
+with 0 of 5. Full grid: `results/*_score_tg.tsv`; per pair:
+`results/*_study_tg.tsv`.
+
+**What this means for outbreak calls**
+
+1. In *C. jejuni*, setting `tg:1:10000:2:2000` brings 28 to 30 of the 41
+   recombinant pairs to 20 SNPs or fewer across the three panels (68% to 73%),
+   against 0 for F1, and keeps every SNP in the 121 non-recombinant control
+   pairs. The brief's 80% target is narrowly missed; the widest setting reaches
+   31 to 32 (76% to 78%) at a cost of 1.4% of genuine SNPs.
+2. In pneumococcus, settings fixed from *C. jejuni* bring all 5 recombinant
+   pairs to 20 or fewer on every panel. Genuine SNPs kept are 93.1% to 97.9%,
+   so 1 to 7 of every 100 genuine SNPs are masked. The upper end exceeds the
+   "a few percent" abandonment criterion in the cast repo's VALIDATION.md.
+3. The cost in new t5 links is small but real: 4 to 8, against 3 to 4 for F1.
+   Each is a pair that NCBI puts above 5 SNPs and this rule puts at 5 or fewer.
+4. Panel lineage coverage again made little difference (A, B and As within 2
+   pairs of each other in *C. jejuni*).
+
+**Limits specific to this rule**
+
+- The settings were chosen on the *C. jejuni* pairs they are scored on. Only
+  the pneumococcus and arm B and As runs are free of that selection, and the
+  pneumococcus set has 5 recombinant pairs.
+- The non-recombinant control is small (121 and 54 pairs, 865 and 480 SNPs)
+  and comes from the same 12 clusters per species. Clonal SNPs that are
+  clustered for biological reasons (selection on one gene, a mutator) and fall
+  on polymorphic sites would be masked; no such pairs were in the test.
+- Margin and gap are in shared sites, so a region's length in bases depends on
+  local site density.
+- No clonal species (TB, *Salmonella*, *S. aureus*) was run. The rule should
+  rarely fire there because few sites are polymorphic, but that is untested.
+- The pairwise-intrinsic question in section 6 now matters, because this rule
+  needs the table to work.

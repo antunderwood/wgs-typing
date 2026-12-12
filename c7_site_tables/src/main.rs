@@ -56,7 +56,9 @@ enum Command {
     /// Study only: d_stable and n_stable under a grid of rules for listed pairs.
     ///
     /// PAIRS is a TSV with header and columns pair_id, profile_a, profile_b.
-    /// Rules are PCT:MINOR[:keep] (for example 50:0,50:4,10:2:keep). Output, long form:
+    /// Rules are PCT:MINOR[:keep] (for example 50:0,50:4,10:2:keep), or
+    /// tg:MINMINOR:GAP:MINRUN:MARGIN for the table-guided import mask
+    /// (`GuideParams`); its d and n go in the d_stable and n_stable columns. Output, long form:
     /// pair_id, table, rule, d, n, d_filtered, n_filtered, d_stable, n_stable.
     Study {
         #[arg(long, required = true, num_args = 1..)]
@@ -68,6 +70,28 @@ enum Command {
         #[arg(long, default_value_t = 4)]
         threads: usize,
     },
+}
+
+enum Rule {
+    Stable(StableRule),
+    Guided(sitetab::site_table::GuideParams),
+}
+
+/// `tg:MINMINOR:GAP:MINRUN:MARGIN` for the table-guided mask, else a stable rule.
+fn parse_any(s: &str, panel: usize) -> Result<Rule> {
+    if let Some(r) = s.strip_prefix("tg:") {
+        let f: Vec<&str> = r.split(':').collect();
+        if f.len() != 4 {
+            bail!("guided rule must be tg:MINMINOR:GAP:MINRUN:MARGIN");
+        }
+        return Ok(Rule::Guided(sitetab::site_table::GuideParams {
+            min_minor: f[0].parse()?,
+            gap: f[1].parse()?,
+            min_run: f[2].parse()?,
+            margin: f[3].parse()?,
+        }));
+    }
+    Ok(Rule::Stable(parse_rule(s, panel)?))
 }
 
 fn parse_rule(s: &str, panel: usize) -> Result<StableRule> {
@@ -196,7 +220,7 @@ fn main() -> Result<()> {
             let mut grid = Vec::new();
             for (t, label) in &tables {
                 for r in &rules {
-                    grid.push((t, label.clone(), r.clone(), parse_rule(r, t.panel.len())?));
+                    grid.push((t, label.clone(), r.clone(), parse_any(r, t.panel.len())?));
                 }
             }
             let text = std::fs::read_to_string(&pairs)?;
@@ -225,7 +249,13 @@ fn main() -> Result<()> {
                                     let f = cast::filtered_distance(&a, &b, &fp)?;
                                     let mut o = String::new();
                                     for (t, label, rs, rule) in grid {
-                                        let st = t.stable_distance(&a, &b, rule)?;
+                                        let st = match rule {
+                                            Rule::Stable(r) => t.stable_distance(&a, &b, r)?,
+                                            Rule::Guided(g) => {
+                                                let x = t.guided_distance(&a, &b, g)?;
+                                                sitetab::StableComparison { d: x.d, n: x.n }
+                                            }
+                                        };
                                         o.push_str(&format!(
                                             "{}\t{label}\t{rs}\t{}\t{}\t{}\t{}\t{}\t{}\n",
                                             r[0],

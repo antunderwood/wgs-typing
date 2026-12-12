@@ -61,4 +61,15 @@ for sp in campy pneu; do
   cat $sp\_study_a.tsv <(tail -n+2 $sp\_study_a_keep.tsv) <(tail -n+2 $sp\_study_b_as.tsv) | awk -F'\t' '!seen[$1"\t"$2"\t"$3]++' > $sp\_study_all.tsv
   # 6. score
   python3 -I "$here/score.py" $sp\_study_all.tsv $D/species_ncbi_vs_cast_pairs.tsv $D/recomb_pairs.tsv ${ORG[$sp]} $sp\_score.tsv
+  # 7. table-guided import mask (section 7 of the README). The grid was run on
+  #    C. jejuni arm A only; three settings fixed from it run on every other arm.
+  fixed=tg:1:3000:2:2000,tg:1:10000:2:2000,tg:1:30000:2:2000
+  if [[ $sp == campy ]]; then
+    $S study --table $sp\_a.cassite --pairs $sp\_pairs.tsv --threads "$threads" \
+      --rules tg:1:300:2:0,tg:1:300:3:0,tg:1:1000:2:0,tg:1:1000:3:0,tg:1:3000:2:0,tg:1:3000:3:0,tg:1:1000:2:500,tg:1:3000:2:500,tg:2:1000:2:0,tg:2:3000:2:0,$fixed,tg:1:10000:2:500,tg:1:10000:3:2000,tg:1:30000:3:2000 > $sp\_study_tg.tsv
+    $S study --table $sp\_b.cassite $sp\_as.cassite --pairs $sp\_pairs.tsv --threads "$threads" --rules $fixed | tail -n+2 >> $sp\_study_tg.tsv
+  else
+    $S study --table $sp\_a.cassite $sp\_b.cassite $sp\_as.cassite --pairs $sp\_pairs.tsv --threads "$threads" --rules $fixed > $sp\_study_tg.tsv
+  fi
+  python3 -I "$here/score.py" $sp\_study_tg.tsv $D/species_ncbi_vs_cast_pairs.tsv $D/recomb_pairs.tsv ${ORG[$sp]} $sp\_score_tg.tsv
 done

@@ -1,6 +1,7 @@
 //! Invariants of site tables and d_stable.
 use cast::Profile;
 use proptest::prelude::*;
+use sitetab::site_table::GuideParams;
 use sitetab::{SiteTable, StableRule, TableBuilder};
 
 fn profile(seq: &[u8], k: usize) -> Profile {
@@ -97,6 +98,21 @@ proptest! {
             let all = StableRule { min_presence: u16::MAX, max_minor: 0, keep_unseen: true };
             let s = t.stable_distance(&x, p, &all).unwrap();
             prop_assert_eq!((s.d, s.n), (plain.d, plain.n));
+            // Table-guided mask: symmetric, never above d and n, and with
+            // min_run above any possible run it equals plain d and n.
+            for g in [
+                GuideParams { min_minor: 1, gap: 50, min_run: 2, margin: 0 },
+                GuideParams { min_minor: 1, gap: 300, min_run: 2, margin: 20 },
+            ] {
+                let ab = t.guided_distance(&x, p, &g).unwrap();
+                let ba = t.guided_distance(p, &x, &g).unwrap();
+                prop_assert_eq!((ab.d, ab.n), (ba.d, ba.n));
+                prop_assert!(ab.d <= plain.d && ab.n <= plain.n);
+                prop_assert_eq!(t.guided_distance(p, p, &g).unwrap().d, 0);
+                let never = GuideParams { min_run: u32::MAX, ..g };
+                let z = t.guided_distance(&x, p, &never).unwrap();
+                prop_assert_eq!((z.d, z.n), (plain.d, plain.n));
+            }
         }
     }
 }
@@ -155,4 +171,42 @@ fn polymorphic_site_is_dropped() {
         ..t.rule
     };
     assert_eq!(t.stable_distance(&panel[0], &panel[1], &lax).unwrap().d, 1);
+}
+
+#[test]
+fn guided_keeps_isolated_and_masks_runs() {
+    let mut x: u64 = 7;
+    let s: Vec<u8> = (0..3000)
+        .map(|_| {
+            x = x
+                .wrapping_mul(6364136223846793005)
+                .wrapping_add(1442695040888963407);
+            b"ACGT"[(x >> 62) as usize]
+        })
+        .collect();
+    let flip = |v: &mut Vec<u8>, i: usize| v[i] = if v[i] == b'A' { b'C' } else { b'A' };
+    // Panel: the base, plus a donor that differs at 4 close positions (an
+    // "import" region, making those sites polymorphic) and at one far position.
+    let mut donor = s.clone();
+    for i in [1000, 1100, 1200, 1300, 2500] {
+        flip(&mut donor, i);
+    }
+    let panel = [profile(&s, 31), profile(&donor, 31)];
+    let t = build(&panel, 50, 0, false);
+    // Query: the base with the 4-site import and one isolated change at 2500.
+    let mut q = s.clone();
+    for i in [1000, 1100, 1200, 1300, 2500] {
+        flip(&mut q, i);
+    }
+    let plain = cast::distance(&panel[0], &profile(&q, 31)).unwrap();
+    assert_eq!(plain.d, 5);
+    let g = GuideParams {
+        min_minor: 1,
+        gap: 150,
+        min_run: 2,
+        margin: 0,
+    };
+    let r = t.guided_distance(&panel[0], &profile(&q, 31), &g).unwrap();
+    assert_eq!(r.d, 1, "the isolated difference stays, the run is masked");
+    assert_eq!(r.regions, 2, "one region in each order");
 }
