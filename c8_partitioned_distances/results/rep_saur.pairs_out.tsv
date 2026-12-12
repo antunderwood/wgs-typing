@@ -1,0 +1,6 @@
+# spec_version	cast:1-dev.1
+# min_run	100
+a	b	d	n	d_f1	n_f1	d_chrom	n_chrom	d_chrom_f1	n_chrom_f1	d_plas	n_plas	acc_a_chrom	acc_a_plas	acc_b_chrom	acc_b_plas	a_only_sites	b_only_sites	runs_a	runs_b
+GCA_001049635.1	GCA_001049675.1	0	2805379	0	2805379	0	2777731	0	2777731	0	27648	0	0	0	0	0	0	0	0
+GCA_001049655.1	GCA_001049695.1	0	2815469	0	2815469	0	2785650	0	2785650	0	29819	0	0	0	0	0	0	0	0
+GCA_001049715.1	GCA_002900905.1	0	2812937	0	2812937	0	2812937	0	2812937	0	0	0	0	0	0	0	0	0	0

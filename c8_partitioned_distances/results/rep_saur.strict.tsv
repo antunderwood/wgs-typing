@@ -1,0 +1,7 @@
+# spec_version	cast:1-dev.1
+# min_run	100
+# presence	whole assembly, any copy number
+a	b	acc_a_chrom	acc_a_plas	acc_b_chrom	acc_b_plas	a_only_sites	b_only_sites	runs_a	runs_b
+GCA_001049635.1	GCA_001049675.1	0	0	0	0	0	0	0	0
+GCA_001049655.1	GCA_001049695.1	0	0	0	0	0	0	0	0
+GCA_001049715.1	GCA_002900905.1	0	0	0	0	0	0	0	0

@@ -1,0 +1,7 @@
+spec_version	cast:1-dev.1
+k	31
+label	kleb-enterobacteriaceae-plsdb2024-c8
+source	PLSDB 2024_05_31_v2 figshare 10.6084/m9.figshare.27252609.v2 sequences.fasta.bz2 md5 11e4e64f972e61f3183fd0af26163f2a; family Enterobacteriaceae minus test and holdout BioSamples; minus kleb-chromosomes-c8 976df10432eede0a2ced5793c7f22f3061ba9bf38948a68f45f8390f78f0dec3
+sequences	35368
+sites	106307637
+table_hash	07f93854ec15443feb3ec35d100e2100ef64b5b51ec2b60a81f6f6c31df8ed63
