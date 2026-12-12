@@ -475,3 +475,121 @@ impl SiteTable {
 fn hex(bytes: &[u8]) -> String {
     bytes.iter().map(|x| format!("{x:02x}")).collect()
 }
+
+/// Parameters of the table-guided import mask (C7 follow-up, study only).
+///
+/// A difference is **poly** when the table holds its site with at least
+/// `min_minor` panel profiles carrying a non-majority allele, else **mono**.
+/// Shared sites are ordered by A's contigs and offsets. Inside one contig, poly
+/// differences no more than `gap` shared sites apart chain into a run; a run
+/// of at least `min_run` poly differences is an import region, from its first
+/// to its last poly difference, widened by `margin` shared sites on each side
+/// (clipped to the contig). The same is done in B's order. Every shared site in
+/// a region of either order is removed from `d` and `n`. So an isolated SNP is
+/// kept even on a polymorphic site, and a new (mono) allele inside an import
+/// is removed with it.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct GuideParams {
+    pub min_minor: u16,
+    pub gap: u64,
+    pub min_run: u32,
+    pub margin: u64,
+}
+
+/// One shared site: (A contig, offset), (B contig, offset), differs, poly.
+type SharedSite = ((u32, u32), (u32, u32), bool, bool);
+
+/// Result of the table-guided mask.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct GuidedComparison {
+    pub d: u64,
+    pub n: u64,
+    /// Import regions found (in both orders, before the union).
+    pub regions: u64,
+}
+
+impl SiteTable {
+    pub fn guided_distance(
+        &self,
+        a: &Profile,
+        b: &Profile,
+        g: &GuideParams,
+    ) -> Result<GuidedComparison, SiteTableError> {
+        self.check(a)?;
+        self.check(b)?;
+        let (sa, sb, t) = (a.sites(), b.sites(), &self.records);
+        let (pa, pb) = (a.positions(), b.positions());
+        // shared sites: (A position, B position, differs, poly)
+        let mut shared: Vec<SharedSite> = Vec::new();
+        let (mut i, mut j, mut x) = (0, 0, 0);
+        while i < sa.len() && j < sb.len() {
+            match sa[i].id.cmp(&sb[j].id) {
+                std::cmp::Ordering::Less => i += 1,
+                std::cmp::Ordering::Greater => j += 1,
+                std::cmp::Ordering::Equal => {
+                    let id = sa[i].id;
+                    while x < t.len() && t[x].id < id {
+                        x += 1;
+                    }
+                    let poly = x < t.len() && t[x].id == id && t[x].minor() >= g.min_minor;
+                    shared.push((
+                        (pa[i].contig, pa[i].offset),
+                        (pb[j].contig, pb[j].offset),
+                        sa[i].allele != sb[j].allele,
+                        poly,
+                    ));
+                    i += 1;
+                    j += 1;
+                }
+            }
+        }
+        let mut masked = vec![false; shared.len()];
+        let mut regions = 0u64;
+        for side in 0..2 {
+            let key = |s: &SharedSite| if side == 0 { s.0 } else { s.1 };
+            let mut order: Vec<usize> = (0..shared.len()).collect();
+            order.sort_by_key(|&k| key(&shared[k]));
+            // walk contig by contig
+            let mut start = 0;
+            while start < order.len() {
+                let contig = key(&shared[order[start]]).0;
+                let mut end = start;
+                while end < order.len() && key(&shared[order[end]]).0 == contig {
+                    end += 1;
+                }
+                let poly_idx: Vec<usize> = (start..end)
+                    .filter(|&r| {
+                        let s = &shared[order[r]];
+                        s.2 && s.3
+                    })
+                    .collect();
+                let mut p = 0;
+                while p < poly_idx.len() {
+                    let mut q = p;
+                    while q + 1 < poly_idx.len() && (poly_idx[q + 1] - poly_idx[q]) as u64 <= g.gap
+                    {
+                        q += 1;
+                    }
+                    if (q - p + 1) as u32 >= g.min_run {
+                        regions += 1;
+                        let lo = poly_idx[p].saturating_sub(g.margin as usize).max(start);
+                        let hi = (poly_idx[q] + g.margin as usize).min(end - 1);
+                        for r in lo..=hi {
+                            masked[order[r]] = true;
+                        }
+                    }
+                    p = q + 1;
+                }
+                start = end;
+            }
+        }
+        let (mut d, mut n) = (0u64, 0u64);
+        for (k, s) in shared.iter().enumerate() {
+            if !masked[k] {
+                n += 1;
+                d += s.2 as u64;
+            }
+        }
+        Ok(GuidedComparison { d, n, regions })
+    }
+}

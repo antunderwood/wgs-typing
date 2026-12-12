@@ -15,7 +15,8 @@ Pair groups (NCBI is the comparator, not truth):
 Columns per table and rule:
 - recomb_pairs, recomb_le20 (pairs with d_stable <= 20), recomb_median_d_stable,
   recomb_max_d_stable, recomb_le20_filtered (F1 filter, for comparison)
-- clonal_pairs, clonal_snps (sum d), clonal_retained (sum d_stable / sum d)
+- clonal_pairs, clonal_snps (sum d), clonal_retained (sum d_stable / sum d),
+  clonal_retained_filtered (the same for the F1-filtered d)
 - recomb_le20_scaled: recombinant pairs with d_stable / clonal_retained <= 20,
   that is, after correcting d_stable for the genuine SNPs the rule drops
 - median_n_stable_kb over all pairs, min_n_stable_kb
@@ -40,7 +41,7 @@ def main(study, ncbi, recomb, org, out=None):
         rows.setdefault((r["table"], r["rule"]), []).append(r)
     cols = ["table", "rule", "recomb_pairs", "recomb_le20", "recomb_le20_filtered",
             "recomb_median_d_stable", "recomb_max_d_stable", "recomb_le20_scaled", "clonal_pairs", "clonal_snps",
-            "clonal_retained", "median_n_stable_kb", "min_n_stable_kb",
+            "clonal_retained", "clonal_retained_filtered", "median_n_stable_kb", "min_n_stable_kb",
             "t5_both", "t5_stable_only", "t5_ncbi_only"]
     w = open(out, "w") if out else sys.stdout
     w.write("\t".join(cols) + "\n")
@@ -60,6 +61,7 @@ def main(study, ncbi, recomb, org, out=None):
                 sum(d * csum <= 20 * ret for d in ds) if (ret := sum(int(r["d_stable"]) for r in C)) else "NA",
                 len(C), csum,
                 f"{sum(int(r['d_stable']) for r in C) / csum:.3f}" if csum else "NA",
+                f"{sum(int(r['d_filtered']) for r in C) / csum:.3f}" if csum else "NA",
                 f"{statistics.median(ns):.0f}", f"{min(ns):.0f}", both, so, no]
         w.write("\t".join(map(str, vals)) + "\n")
 
