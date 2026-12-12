@@ -1,6 +1,6 @@
 # Mutation set object: serialisation, size, exact distances, derived alleles (candidates C1 and C10)
 
-Date: 2026-12-12. Brief: thread 5 of the wave briefs (wave 1). Builds on CAST
+Date: 2026-12-12. Builds on CAST
 (`antunderwood/cast` at commit 9c69617), read only.
 
 ## Verdict
@@ -43,7 +43,7 @@ Any object under 1 MB has to drop exactness on `n`, which is what candidate C3
   species, 1,400 in all, every one downloaded and MD5-checked
   (`results/<sp>.downloads.tsv`, `results/<sp>.genomes.tsv`).
 - *S. enterica* is the whole species, not one serovar. *E. coli* excludes *Shigella*.
-- **Assemblies only, no per-base read mask** (Margus, 2026-12-12: assemblies now,
+- **Assemblies only, no per-base read mask** (design choice, 2026-12-12: assemblies now,
   masked profiles later). The mask removes sites, so these sizes are an upper
   bound on masked objects; the reduction cannot approach the factor of 30 needed.
   For the masked rerun, note that `cast profile` at 9c69617 counts copies on the
