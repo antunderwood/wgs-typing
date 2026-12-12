@@ -1,0 +1,28 @@
+[package]
+name = "c3-syndrome"
+version = "0.1.0"
+edition = "2021"
+description = "Study code for candidate C3 (revised): blockwise syndrome objects over CAST profiles"
+publish = false
+
+[lib]
+name = "c3_syndrome"
+path = "src/lib.rs"
+
+[[bin]]
+name = "c3-syndrome"
+path = "src/main.rs"
+
+[dependencies]
+# CAST profiles, site hash and profile hash, pinned to the commit this study used.
+cast = { git = "https://github.com/antunderwood/cast", rev = "9c69617c26087e7976c8870f55f610e441fec200" }
+anyhow = "1.0"
+clap = { version = "4.6", features = ["derive"] }
+sha2 = "0.11"
+thiserror = "2.0"
+
+[dev-dependencies]
+proptest = "1.12"
+
+[profile.release]
+debug = false
