@@ -1,0 +1,6 @@
+a	b	contigs_a	contigs_b	d	d_f1	acc_profile	acc_strict
+GCA_001049635.1	GCA_001049675.1	73	73	0	0	0	0
+GCA_001049655.1	GCA_001049695.1	75	75	0	0	0	0
+GCA_001049715.1	GCA_002900905.1	21	21	0	0	0	0
+# profile	pairs 3	median 0	ge_20kb 0
+# strict	pairs 3	median 0	ge_20kb 0

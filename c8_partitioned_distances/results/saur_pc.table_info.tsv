@@ -1,0 +1,7 @@
+spec_version	cast:1-dev.1
+k	31
+label	saur-staphylococcus-plsdb2024-c8
+source	PLSDB 2024_05_31_v2 figshare 10.6084/m9.figshare.27252609.v2 sequences.fasta.bz2 md5 11e4e64f972e61f3183fd0af26163f2a; genus Staphylococcus minus test and holdout BioSamples; minus saur-chromosomes-c8 16a364175631d983aec18de1a4b587bd8b3bf273e9c49d68e202559d300e0f42
+sequences	3166
+sites	7912878
+table_hash	cbe430630a8736a5fc1fdc049daf3b267d9e07535756c9a74f59be3ee03b68ae

@@ -1,0 +1,27 @@
+[package]
+name = "partdist"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Candidate C8: CAST distances partitioned into chromosomal and plasmid sites, with pairwise accessory content (proposal, not in force)"
+publish = false
+
+[lib]
+name = "partdist"
+path = "src/lib.rs"
+
+[[bin]]
+name = "partdist"
+path = "src/main.rs"
+
+[dependencies]
+# CAST profiles, distance and the F1 recombination filter, pinned to one commit
+# (the same commit as c7_site_tables).
+cast = { git = "https://github.com/antunderwood/cast", rev = "9c69617c26087e7976c8870f55f610e441fec200" }
+anyhow = "1.0"
+clap = { version = "4.6", features = ["derive"] }
+sha2 = "0.11"
+flate2 = "1.1"
+
+[dev-dependencies]
+proptest = "1.12"

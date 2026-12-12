@@ -1,0 +1,37 @@
+# pairs scored	2139
+# accessory threshold bp	20000
+# accessory presence	whole assembly, any copy (kleb.close10.strict.tsv)
+
+## prevalence
+t	pairs_within_t	genomes	components	acc_ge_thr	share	ci95_low	ci95_high	plas_acc_ge_thr	chrom_acc_ge_thr	median_acc_bp
+2	21	23	9	2	0.095	0.027	0.289	2	0	2647
+5	54	45	16	12	0.222	0.132	0.349	11	4	3233
+10	99	82	28	40	0.404	0.313	0.503	27	22	4725
+
+## calls changed
+t	within_d_f1	within_d_chrom_f1	new_by_chrom	lost_by_chrom	within_d_f1_and_acc_lt_thr	excluded_by_acc	pairs_with_plasmid_snps_within_t_chrom
+2	21	24	3	0	19	2	0
+5	54	64	10	0	42	12	14
+10	99	120	21	0	59	40	49
+
+## metadata proxy (not truth)
+t	class	pairs	acc_ge_thr	share
+5	implausible	0	0	nan
+5	plausible	49	11	0.224
+5	unknown	5	1	0.200
+10	implausible	0	0	nan
+10	plausible	90	36	0.400
+10	unknown	9	4	0.444
+
+## agreement with NCBI (pairs in an NCBI SNP cluster, NCBI d <= 20)
+measure	pairs	exact	within_1	mean_abs_diff
+d	208	25	62	18.55
+d_f1	208	36	88	2.55
+d_chrom	208	33	76	14.12
+d_chrom_f1	208	44	106	1.86
+
+## plasmid sites in pairs with d_chrom_f1 <= 10
+pairs	120
+with_d_plas_gt_0	49
+median_n_plas	209121
+max_d_plas	65

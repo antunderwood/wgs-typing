@@ -1,0 +1,7 @@
+spec_version	cast:1-dev.1
+k	31
+label	saur-chromosomes-c8
+source	chromosome records (header without 'plasmid') of the 200 GenBank assemblies in saur_chrom_panel.tsv
+sequences	200
+sites	13090951
+table_hash	16a364175631d983aec18de1a4b587bd8b3bf273e9c49d68e202559d300e0f42
