@@ -1,0 +1,178 @@
+# C7: versioned, hashed per-species site property tables
+
+Status: implemented and tested once on held-out public data. **Result: negative
+for the use C7 was proposed for.** In *Campylobacter jejuni*, no rule tested
+brings the recombinant outbreak pairs into the outbreak range without also
+discarding more than half of the genuine SNPs. Do not adopt as specified.
+
+- Date: 2026-12-12.
+- Candidate: C7 in `typing-proposals/stable-outbreak-typing-candidates.md`.
+- Code: a Rust crate (`sitetab`) that depends on CAST
+  ([antunderwood/cast](https://github.com/antunderwood/cast) at commit
+  `9c69617`, pinned in `Cargo.toml`) for profiles, `d`, `n` and the F1
+  recombination filter. CAST itself is not changed.
+- Reproduce: `CAST_REPO=/path/to/cast analysis/run.sh WORK_DIR 4` (about
+  40 minutes on 4 cores and 60 GB of free disk, most of it profiles).
+
+## 1. What this means for outbreak calls
+
+1. **The falsifiable claim is met only in a way that does not help.** The claim
+   was: for *C. jejuni* and pneumococcus pairs that NCBI places at 6 to 20 SNPs
+   but CAST places far higher (the 46 pairs of the discordance study), `d_stable`
+   is 20 or fewer for at least 80%. With a table that keeps only sites present in
+   at least half of 400 panel genomes and monomorphic in all of them (rule
+   `50:0`), 39 of 41 *C. jejuni* pairs and 5 of 5 pneumococcus pairs reach 20 or
+   fewer. But that rule also drops 62.1% of the SNPs that NCBI and CAST agree on
+   in non-recombinant *C. jejuni* pairs (37.9% kept), and it creates 88 new
+   within-5-SNP links that NCBI does not make (against 3 for the current F1
+   filter). Any rule that throws away most sites will pass the claim as written.
+2. **After correcting for the lost resolution, the recombinant pairs stay out of
+   range.** Dividing `d_stable` by the fraction of genuine SNPs kept, at most 23 of
+   41 *C. jejuni* pairs come to 20 or fewer under any rule (rule `90:0`, which
+   keeps 13.6% of genuine SNPs and makes 317 new t5 links). The import
+   differences are removed at about the same rate as the clonal ones, so the
+   table does not separate them.
+3. **There is no usable middle.** The rules that keep at least 79% of genuine
+   SNPs (minor allele count 1 or more allowed, or no presence floor) bring 5 or
+   fewer of the 41 *C. jejuni* pairs to 20 or fewer.
+4. **Pneumococcus is mixed and too small to judge.** The 400-genome table with
+   rule `0:0` brings 4 of 5 recombinant pairs to 20 or fewer while keeping 77.7%
+   of genuine SNPs. With 186-genome panels it brings 0 of 5. At t5 the same rule
+   does agree with NCBI more often than F1 does (pairs within 5 by both: 51
+   against 26 for F1; new links 7 against 4). Five recombinant pairs from a few
+   clusters cannot support a decision.
+5. **Portability was not the problem.** A panel with every genome within a 0.2%
+   sketch mismatch rate of any test genome removed (arm B) behaved like a random
+   panel of the same size (arm As) in both species. The failure is the trade-off
+   in point 2, not lineage coverage.
+6. **The mechanism is the one the candidates document warned about, but
+   earlier than expected.** In *C. jejuni*, a genuine clonal SNP lands on a
+   site that is polymorphic somewhere in a diverse 400-genome panel about 30% of
+   the time (70.5% kept under `0:0`). Requiring presence in half of the panel removes
+   a further 32.6% of them (37.9% kept under `50:0`). Split k-mer sites need 30 identical
+   flank bases, so in a diverse species much of the genome is not a common site
+   at all. `n_stable` did not fall below 100 kb (the smallest was 334 kb), so the
+   failure is not a collapse of `n`; it is that the sites removed carry the
+   outbreak's own SNPs.
+
+## 2. What was built
+
+`sitetab build` counts, over a frozen panel of CAST profiles of one species, how
+many profiles carry each site and how many carry each allele (sites seen in at
+least 2 profiles). The header pins the spec version, `k`, species, a version
+label, the stable rule and the sorted profile hashes of the panel. The **table
+hash** is the SHA-256 of the whole file. Panel order does not change the file
+(property test, and checked on a real 186-genome panel built in both orders).
+
+A **stable rule** `PCT:MINOR[:keep]`: a site is stable when it is present in at
+least `PCT`% of the panel (rounded up, at least 2) and at most `MINOR` panel
+profiles carry a non-majority allele. Sites the table cannot judge (absent, or
+under the presence floor) are dropped by default, kept with `:keep`. Keeping
+them changed little (rows `:keep` in `results/*_score.tsv`), because almost
+every site shared by a close pair is in a 400-genome panel.
+
+`sitetab dist --table T A B ...` reports `d`, `n`, F1-filtered `d` and `n`, and
+`d_stable`, `n_stable` under the table's rule, with the table hash on every
+row. A profile of another spec version or `k` is refused. The table does not
+check the species; profiles do not record it.
+
+`sitetab study` evaluates a grid of rules on listed pairs (analysis only).
+
+Tests: `cargo test --release` (order invariance, write and read round trip,
+symmetry, zero self-distance, `d_stable <= d` and `n_stable <= n`, a keep-all
+rule equals plain `d` and `n`, refusal of other `k` and of a duplicate panel
+profile, a known polymorphic site dropped).
+
+## 3. Design of the test
+
+- **Test pairs.** All NCBI Pathogen Detection pairs of the CAST discordance study
+  (`analysis/discordance/results/species_ncbi_vs_cast_pairs.tsv` in the cast
+  repo): 548 *C. jejuni* and 298 pneumococcus pairs, from 184 and 97 genomes,
+  raw assemblies (no read mask). Recombinant: the 41 + 5 pairs of
+  `recomb_pairs.tsv` (NCBI 6 to 20; unfiltered CAST 154 to 1,556 in
+  *C. jejuni*, 352 to 854 in pneumococcus). Genuine-SNP control: pairs with NCBI
+  `d` 20 or fewer and unfiltered CAST `d` at most NCBI + 3 (121 *C. jejuni*
+  pairs, 865 SNPs; 54 pneumococcus pairs, 480 SNPs). The unfiltered and F1
+  values computed here equal the discordance study's for all 46 recombinant
+  pairs.
+- **Panels.** `analysis/select_panel.py`, seed 20261212, from NCBI Pathogen
+  Detection releases PDG000000003.2972 and PDG000000074.792. No panel genome is a
+  test genome or in an NCBI SNP cluster with any of the 279 and 143 genomes of
+  the test sets; one genome per SNP cluster. 400 per species (arm A). Arm B
+  drops panel genomes whose CAST sketch mismatch rate to any genome of a scored
+  pair is under 0.002, leaving 206 and 186. Arm As is a random subset of A of the
+  same size as B, to separate lineage from panel size.
+- **NCBI is the comparator, not the truth.** "New t5 links" are pairs within 5
+  SNPs by `d_stable` but not by NCBI; some may be NCBI's error. The genuine-SNP
+  control assumes that SNPs both a read-based reference pipeline and CAST count
+  are real; some may be small imports that both miss.
+
+## 4. Results
+
+Columns: recombinant pairs with `d_stable` 20 or fewer; the same after dividing
+`d_stable` by the share of genuine SNPs kept; median `d_stable` of the
+recombinant pairs; genuine SNPs kept (sum `d_stable` / sum `d` over the control
+pairs); median `n_stable` over all scored pairs; pair calls at t5 against NCBI.
+Full grid: `results/campy_score.tsv`, `results/pneu_score.tsv`. Per-pair values:
+`results/*_study_all.tsv`. Table hashes: `results/tables.tsv`.
+
+Baselines on the same pairs, t5 calls against NCBI (both / new / lost):
+unfiltered CAST *C. jejuni* 60 / 3 / 37, pneumococcus 19 / 3 / 41; F1 filter
+*C. jejuni* 73 / 3 / 24, pneumococcus 26 / 4 / 34. F1 brings 0 of the 46
+recombinant pairs to 20 or fewer.
+
+### *Campylobacter jejuni* (41 recombinant pairs)
+
+| table | rule | recomb <= 20 | after scaling | median d_stable | genuine SNPs kept | median n_stable (kb) | new t5 links | lost t5 links |
+|---|---|---|---|---|---|---|---|---|
+| A (400) | 0:0 | 11 | 2 | 26 | 70.5% | 1441 | 28 | 8 |
+| A (400) | 0:1 | 5 | 2 | 41 | 79.0% | 1484 | 15 | 10 |
+| A (400) | 0:4 | 0 | 0 | 65 | 83.0% | 1510 | 7 | 24 |
+| A (400) | 50:0 | 39 | 11 | 10 | 37.9% | 980 | 88 | 1 |
+| A (400) | 50:1 | 34 | 7 | 15 | 43.5% | 1015 | 75 | 1 |
+| A (400) | 90:0 | 41 | 23 | 2 | 13.6% | 430 | 317 | 1 |
+| B (206) | 0:0 | 5 | 1 | 39 | 70.6% | 1438 | 25 | 12 |
+| B (206) | 50:0 | 34 | 6 | 14 | 37.1% | 962 | 82 | 2 |
+| B (206) | 90:0 | 40 | 10 | 4 | 11.6% | 366 | 325 | 1 |
+| As (206) | 0:0 | 5 | 1 | 36 | 74.5% | 1463 | 19 | 9 |
+| As (206) | 50:0 | 36 | 9 | 16 | 41.0% | 1004 | 79 | 1 |
+| As (206) | 90:0 | 40 | 13 | 3 | 14.5% | 441 | 267 | 1 |
+
+### *Streptococcus pneumoniae* (5 recombinant pairs)
+
+| table | rule | recomb <= 20 | after scaling | median d_stable | genuine SNPs kept | median n_stable (kb) | new t5 links | lost t5 links |
+|---|---|---|---|---|---|---|---|---|
+| A (400) | 0:0 | 4 | 3 | 15 | 77.7% | 1873 | 7 | 9 |
+| A (400) | 0:1 | 0 | 0 | 26 | 83.3% | 1914 | 6 | 9 |
+| A (400) | 50:0 | 5 | 3 | 10 | 54.2% | 1444 | 10 | 1 |
+| A (400) | 90:0 | 5 | 2 | 8 | 36.5% | 982 | 30 | 0 |
+| B (186) | 0:0 | 0 | 0 | 39 | 83.8% | 1877 | 5 | 11 |
+| B (186) | 50:0 | 0 | 0 | 33 | 56.7% | 1466 | 10 | 1 |
+| As (186) | 0:0 | 0 | 0 | 34 | 83.3% | 1890 | 7 | 10 |
+| As (186) | 50:0 | 0 | 0 | 24 | 57.7% | 1470 | 10 | 1 |
+
+## 5. Limits
+
+- Raw public assemblies, no read mask, for panel and test genomes alike. Assembly
+  errors in the panel make sites look polymorphic; a masked panel would drop
+  fewer sites. My guess, not tested: this moves the genuine-SNP numbers by a few points and
+  does not close a gap of 62%.
+- The test pairs come from 12 NCBI SNP clusters per species. The 41 *C. jejuni*
+  recombinant pairs are not 41 independent imports, and the 5 pneumococcus pairs
+  are fewer still.
+- Only one family of site property was tested: presence and allele counts.
+  Homoplasy on a tree, linkage between neighbouring sites and a per-site
+  recombination rate were not. Those need a site order, which a split k-mer
+  table does not carry, so they would need positions from a coordinate genome at
+  build time.
+- The scaling correction assumes clonal SNPs fall on stable sites at the same
+  rate in recombinant and non-recombinant pairs.
+- The rule `50:0` and others were chosen by looking at these same pairs. No rule
+  was tuned on a separate set; with the result negative, this matters less.
+
+## 6. Open question that this does not settle
+
+Whether a frozen, hashed table satisfies the requirement that `d` depend only on
+the two genomes and the specification is a judgement for the project, not a
+technical result. It becomes worth deciding only if some table-based rule first
+works. This study found none in *C. jejuni*.
