@@ -1,0 +1,16 @@
+[package]
+name = "c1_mutation_set"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Mutation set object study (candidates C1 and C10): serialisation, size, exact d and n, derived alleles, carrier counts"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+anyhow = "1.0"
+sha2 = "0.11"
+thiserror = "2.0"
+# CAST profiles and distances (prior work, read only), pinned.
+cast = { git = "https://github.com/antunderwood/cast", rev = "9c69617" }
