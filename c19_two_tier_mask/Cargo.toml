@@ -1,0 +1,27 @@
+[package]
+name = "c19-two-tier"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Candidate C19: two-tier per-base mask (strict on the middle base, permissive on the flanks) for CAST profiles (proposal, not in force)"
+publish = false
+
+[lib]
+name = "c19_two_tier"
+path = "src/lib.rs"
+
+[[bin]]
+name = "c19"
+path = "src/main.rs"
+
+[dependencies]
+# CAST profiles, pinned to the same commit as the other wgs-typing studies.
+cast = { git = "https://github.com/antunderwood/cast", rev = "9c69617c26087e7976c8870f55f610e441fec200" }
+anyhow = "1.0"
+clap = { version = "4.6", features = ["derive"] }
+
+[dev-dependencies]
+proptest = "1.12"
+
+[profile.release]
+debug = false
