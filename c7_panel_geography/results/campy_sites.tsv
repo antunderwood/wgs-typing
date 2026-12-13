@@ -1,0 +1,13 @@
+x	y	shared_sites	poly_x	poly_y	poly_x_mono_y	share_of_poly_x_mono_in_y	poly_x_absent_y
+campy_north.cassite	campy_north2.cassite	8482172	276592	259824	80648	0.2916	8099
+campy_north.cassite	campy_world.cassite	8222025	274840	266457	86010	0.3129	9851
+campy_north.cassite	campy_south.cassite	7531814	269534	249982	97128	0.3604	15157
+campy_north2.cassite	campy_north.cassite	8482172	259824	276592	63880	0.2459	6063
+campy_north2.cassite	campy_world.cassite	8184554	257920	266163	71293	0.2764	7967
+campy_north2.cassite	campy_south.cassite	7533897	253450	249901	81020	0.3197	12437
+campy_world.cassite	campy_north.cassite	8222025	266457	274840	77627	0.2913	8276
+campy_world.cassite	campy_north2.cassite	8184554	266163	257920	79536	0.2988	8570
+campy_world.cassite	campy_south.cassite	8522750	266629	254110	58440	0.2192	8104
+campy_south.cassite	campy_north.cassite	7531814	249982	269534	77576	0.3103	7581
+campy_south.cassite	campy_north2.cassite	7533897	249901	253450	77471	0.3100	7662
+campy_south.cassite	campy_world.cassite	8522750	254110	266629	45921	0.1807	3453
