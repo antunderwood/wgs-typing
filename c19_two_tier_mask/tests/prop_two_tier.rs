@@ -94,3 +94,34 @@ fn lift_classes() {
     let l = Lift::from_paf(paf, &["q".to_string()], &[40]).unwrap();
     assert_eq!(l.name_class(0, 20), 2);
 }
+
+#[test]
+fn wildcard_guard_drops_paralog_named_site() {
+    use c19_two_tier::*;
+    // Random 400 bp contig; copy 61 bp (window around offset 100) to offset 300 with one
+    // flank base changed. The site at 100 is single copy as spelled, but its tier 1 flank
+    // base makes it match the copy, so guard W must drop it. A control site with a tier 1
+    // flank base and no copy must stay.
+    let mut x: u64 = 7;
+    let mut seq: Vec<u8> = (0..400)
+        .map(|_| {
+            x = x.wrapping_mul(6364136223846793005).wrapping_add(1442695040888963407);
+            b"ACGT"[(x >> 33) as usize % 4]
+        })
+        .collect();
+    let block: Vec<u8> = seq[70..131].to_vec();
+    seq[270..331].copy_from_slice(&block);
+    let alt = |b: u8| if b == b'A' { b'C' } else { b'A' };
+    seq[305] = alt(seq[305]); // differs from offset 105 (a flank base of the site at 100)
+    let raw = vec![seq];
+    let mut tiers = vec![vec![0u8; 400]];
+    tiers[0][105] = 1; // paralog-differing flank base is tier 1
+    tiers[0][205] = 1; // control
+    let idx = WindowIndex::new(&raw);
+    let sites = vec![
+        SiteRec { id: 1, allele: raw[0][100], contig: 0, offset: 100 },
+        SiteRec { id: 2, allele: raw[0][200], contig: 0, offset: 200 },
+    ];
+    let kept = wildcard_guard(&sites, &raw, &tiers, &idx);
+    assert_eq!(kept.iter().map(|s| s.offset).collect::<Vec<_>>(), vec![200]);
+}

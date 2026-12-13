@@ -42,17 +42,32 @@ enum Cmd {
     },
 }
 
-/// Flank rules: label, use the substitution-strict tiers (tiers_sub.fa), largest flank tier kept.
+/// Flank rules: label, tier set, largest flank tier kept, wildcard copy guard.
+/// Tier sets: 0 tiers.fa, 1 tiers_sub.fa, 2/3/4 tiers_c2/c3/c4.fa (guard C at that
+/// cluster threshold, scripts/tiers_guard.py).
 /// "0" is the current rule, "1" the pre-registered majority rule, "2" no flank mask,
-/// "1s" the post-hoc substitution-strict majority rule.
-const FLANKS: [(&str, bool, u8); 4] = [("0", false, 0), ("1", false, 1), ("2", false, 2), ("1s", true, 1)];
+/// "1s" the post-hoc substitution-strict majority rule. The guard rules ("1c", "1w",
+/// "1g", "1g2", "1g4") are defined in guard/PREREG.md; "1g" is the primary one.
+const FLANKS: [(&str, usize, u8, bool); 9] = [
+    ("0", 0, 0, false),
+    ("1", 0, 1, false),
+    ("2", 0, 2, false),
+    ("1s", 1, 1, false),
+    ("1c", 3, 1, false),
+    ("1w", 0, 1, true),
+    ("1g", 3, 1, true),
+    ("1g2", 2, 1, true),
+    ("1g4", 4, 1, true),
+];
+const TIER_FILES: [&str; 5] = ["tiers", "tiers_sub", "tiers_c2", "tiers_c3", "tiers_c4"];
 const ORDERS: [(Order, &str); 2] = [(Order::R0007, "r0007"), (Order::Masked, "masked")];
 
 struct Arm {
     name: &'static str,
     raw: Vec<Vec<u8>>,
     tiers: Vec<Vec<u8>>,
-    tiers_sub: Vec<Vec<u8>>,
+    tsets: Vec<Vec<Vec<u8>>>,
+    idx: WindowIndex,
     lift: Lift,
 }
 
@@ -75,13 +90,23 @@ fn load_arm(dir: &Path, name: &'static str) -> Result<Option<Arm>> {
     let digits = |t: Vec<cast::io::Contig>| -> Vec<Vec<u8>> {
         t.into_iter().map(|c| c.seq.iter().map(|&x| x - b'0').collect()).collect()
     };
-    let tiers_sub = digits(read_assembly(&dir.join(format!("{name}.tiers_sub.fa")))?);
-    let tiers = digits(tiers);
+    let mut tsets = vec![digits(tiers)];
+    for f in &TIER_FILES[1..] {
+        let t = read_assembly(&dir.join(format!("{name}.{f}.fa")))?;
+        anyhow::ensure!(
+            contigs.iter().zip(&t).all(|(a, b)| a.name == b.name && a.seq.len() == b.seq.len()),
+            "{name}.{f}: contigs do not match the assembly"
+        );
+        tsets.push(digits(t));
+    }
+    let raw: Vec<Vec<u8>> = contigs.into_iter().map(|c| c.seq).collect();
+    let idx = WindowIndex::new(&raw);
     Ok(Some(Arm {
         name,
-        raw: contigs.into_iter().map(|c| c.seq).collect(),
-        tiers,
-        tiers_sub,
+        raw,
+        tiers: tsets[0].clone(),
+        tsets,
+        idx,
         lift,
     }))
 }
@@ -120,7 +145,11 @@ fn main() -> Result<()> {
             .map(|a| {
                 FLANKS
                     .iter()
-                    .map(|&(_, sub, m)| two_tier_profile(&a.raw, if sub { &a.tiers_sub } else { &a.tiers }, m, order))
+                    .map(|&(_, ts, m, w)| {
+                        let t = &a.tsets[ts];
+                        let p = two_tier_profile(&a.raw, t, m, order)?;
+                        Ok(if w { wildcard_guard(&p, &a.raw, t, &a.idx) } else { p })
+                    })
                     .collect::<Result<_>>()
             })
             .collect::<Result<_>>()?;
@@ -135,7 +164,7 @@ fn main() -> Result<()> {
             let strict = &profiles[ai][0];
             let strict_ids: HashSet<u64> = strict.iter().map(|s| s.id).collect();
             let strict_disc: HashSet<u64> = discordant(strict, &truth).into_iter().collect();
-            for (fi, &(f, _, _)) in FLANKS.iter().enumerate() {
+            for (fi, &(f, _, _, _)) in FLANKS.iter().enumerate() {
                 let p = &profiles[ai][fi];
                 let other = arms
                     .iter()
@@ -227,7 +256,7 @@ fn main() -> Result<()> {
         if arms.len() == 2 {
             let base = compare(&profiles[0][0], &profiles[1][0]);
             let base_disc: HashSet<u64> = discordant(&profiles[0][0], &profiles[1][0]).into_iter().collect();
-            for (fi, &(f, _, _)) in FLANKS.iter().enumerate() {
+            for (fi, &(f, _, _, _)) in FLANKS.iter().enumerate() {
                 let (o, i) = (&profiles[0][fi], &profiles[1][fi]);
                 let c = compare(o, i);
                 let joint = truth
