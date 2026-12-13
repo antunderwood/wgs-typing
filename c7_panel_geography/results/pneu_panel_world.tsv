@@ -1,0 +1,401 @@
+asm_acc	pds_acc	region	scientific_name	collection_date	geo_loc_name
+GCA_001084785.2	PDS000184769	NAM	Streptococcus pneumoniae	2007	USA: Massachesetts
+GCA_001095485.2	-	NAM	Streptococcus pneumoniae	2001	USA: Massachesetts
+GCA_001122685.2	-	NAM	Streptococcus pneumoniae	2004	USA: Massachesetts
+GCA_001160405.1	PDS000086946	EAS	Streptococcus pneumoniae	2009-10-06	Thailand: Maela
+GCA_001925185.1	-	EAS	Streptococcus pneumoniae	2008	South Korea
+GCA_002081295.1	-	EAS	Streptococcus pneumoniae	2012	China
+GCA_007787135.1	-	SSA	Streptococcus pneumoniae	2011	South Africa: Mpumalanga
+GCA_009720645.1	-	MENA	Streptococcus pneumoniae	NULL	Israel
+GCA_009721285.1	PDS000224880	MENA	Streptococcus pneumoniae	NULL	Israel
+GCA_015839775.1	-	MENA	Streptococcus pneumoniae	2019-04-19	Lebanon: Beirut
+GCA_019915285.1	PDS000095659	CAS	Streptococcus pneumoniae	2021-05-18	Kazakhstan: Almaty
+GCA_029786775.1	-	EAS	Streptococcus pneumoniae	NULL	China
+GCA_029788515.1	-	EAS	Streptococcus pneumoniae	NULL	China
+GCA_029790525.1	-	EAS	Streptococcus pneumoniae	NULL	China
+GCA_029793645.1	-	EAS	Streptococcus pneumoniae	NULL	China
+GCA_029794695.1	-	EAS	Streptococcus pneumoniae	NULL	China
+GCA_029794765.1	-	EAS	Streptococcus pneumoniae	NULL	China
+GCA_029802765.1	-	EAS	Streptococcus pneumoniae	NULL	China
+GCA_029806305.1	-	EAS	Streptococcus pneumoniae	NULL	China
+GCA_029808515.1	-	EAS	Streptococcus pneumoniae	NULL	China
+GCA_031721395.1	-	SSA	Streptococcus pneumoniae	2016-02-17	Malawi:Blantyre
+GCA_031809275.1	PDS000159289	SSA	Streptococcus pneumoniae	2018-02-08	Malawi:Blantyre
+GCA_031820035.1	-	SSA	Streptococcus pneumoniae	2018-10-22	Malawi:Blantyre
+GCA_032167915.1	PDS000159530	SSA	Streptococcus pneumoniae	2017-05-23	Malawi:Blantyre
+GCA_033155335.1	-	EUR	Streptococcus pneumoniae	2018-12-05	United Kingdom: England, Derby
+GCA_033161415.1	-	EUR	Streptococcus pneumoniae	2017-12-20	United Kingdom: Wales, Cardiff
+GCA_033164595.1	-	EUR	Streptococcus pneumoniae	2017-11-08	United Kingdom: England, Liverpool
+GCA_033169335.1	PDS000165237	EUR	Streptococcus pneumoniae	2018-12-20	United Kingdom: England, Southampton
+GCA_035322065.1	-	LAM	Streptococcus pneumoniae	2006	Peru
+GCA_035322475.1	PDS000170452	LAM	Streptococcus pneumoniae	2008	Peru
+GCA_035322705.1	-	LAM	Streptococcus pneumoniae	2015	Peru
+GCA_035322905.1	-	LAM	Streptococcus pneumoniae	2019	Peru
+GCA_035479085.1	-	NAM	Streptococcus pneumoniae	2014	USA
+GCA_035747105.1	-	SAS	Streptococcus pneumoniae	2019	India
+GCA_035747145.1	-	SAS	Streptococcus pneumoniae	2017	India
+GCA_035750385.1	PDS000173260	SAS	Streptococcus pneumoniae	2020	India
+GCA_035753805.1	PDS000173418	SAS	Streptococcus pneumoniae	1993	India
+GCA_035754745.1	PDS000173226	SAS	Streptococcus pneumoniae	2019	India
+GCA_035754825.1	PDS000173332	SAS	Streptococcus pneumoniae	1995	India
+GCA_035776415.1	-	NAM	Streptococcus pneumoniae	2019	USA: Pennsylvania
+GCA_035850925.1	PDS000087509	NAM	Streptococcus pneumoniae	2018	Canada
+GCA_035854675.1	PDS000145225	OCE	Streptococcus pneumoniae	2018	Australia: Victoria
+GCA_035854875.1	-	OCE	Streptococcus pneumoniae	2003	Australia: Victoria
+GCA_035855035.1	-	OCE	Streptococcus pneumoniae	2008	Australia: Victoria
+GCA_035855455.1	PDS000145191	OCE	Streptococcus pneumoniae	2018	Australia: Victoria
+GCA_035860165.1	PDS000145084	OCE	Streptococcus pneumoniae	2019	Australia: Victoria
+GCA_035861485.1	-	OCE	Streptococcus pneumoniae	2021	Australia:Victoria
+GCA_035862425.1	PDS000215687	OCE	Streptococcus pneumoniae	2021	Australia:Victoria
+GCA_035864335.1	-	OCE	Streptococcus pneumoniae	2022	Australia:Victoria
+GCA_035866585.1	-	OCE	Streptococcus pneumoniae	2020	Australia:Victoria
+GCA_035867205.1	-	OCE	Streptococcus pneumoniae	2020	Australia:Victoria
+GCA_035870155.1	-	OCE	Streptococcus pneumoniae	2019	Australia:Victoria
+GCA_035870935.1	-	OCE	Streptococcus pneumoniae	2021	Australia:Victoria
+GCA_035874235.1	-	OCE	Streptococcus pneumoniae	2020	Australia:Victoria
+GCA_035874675.1	-	OCE	Streptococcus pneumoniae	2018	Australia:Victoria
+GCA_035876675.1	-	OCE	Streptococcus pneumoniae	2018	Australia:Victoria
+GCA_035879635.1	PDS000145165	OCE	Streptococcus pneumoniae	2021	Australia:Victoria
+GCA_035881775.1	-	OCE	Streptococcus pneumoniae	2022	Australia:Victoria
+GCA_035882695.1	PDS000145194	OCE	Streptococcus pneumoniae	2018	Australia:Victoria
+GCA_035919145.1	-	OCE	Streptococcus pneumoniae	2018	Australia:Victoria
+GCA_035928325.1	-	OCE	Streptococcus pneumoniae	2020	Australia:Victoria
+GCA_035929125.1	-	OCE	Streptococcus pneumoniae	2022	Australia:Victoria
+GCA_035929525.1	-	OCE	Streptococcus pneumoniae	2022	Australia:Victoria
+GCA_035930905.1	PDS000184688	OCE	Streptococcus pneumoniae	2019	Australia:Victoria
+GCA_035934175.1	-	OCE	Streptococcus pneumoniae	2019	Australia:Victoria
+GCA_035935135.1	-	OCE	Streptococcus pneumoniae	2022	Australia:Victoria
+GCA_035938535.1	PDS000156479	EUR	Streptococcus pneumoniae	2013-05-06	Belgium
+GCA_035948835.1	-	OCE	Streptococcus pneumoniae	2014	Australia
+GCA_035950215.1	-	OCE	Streptococcus pneumoniae	2014	Australia
+GCA_035957495.1	-	LAM	Streptococcus pneumoniae	2019	Peru
+GCA_035958495.1	-	LAM	Streptococcus pneumoniae	2018	Peru
+GCA_035959355.1	PDS000143575	LAM	Streptococcus pneumoniae	2018	Peru
+GCA_035961135.1	-	LAM	Streptococcus pneumoniae	2017	Peru
+GCA_035961495.1	-	LAM	Streptococcus pneumoniae	2018	Peru
+GCA_035961795.1	-	LAM	Streptococcus pneumoniae	2017	Peru
+GCA_036006405.1	PDS000142188	NAM	Streptococcus pneumoniae	2017	Canada: Calgary
+GCA_036031115.1	-	NAM	Streptococcus pneumoniae	2019	USA
+GCA_036036365.1	PDS000184747	NAM	Streptococcus pneumoniae	2019	USA
+GCA_036062215.1	-	NAM	Streptococcus pneumoniae	2019	USA
+GCA_036063255.1	PDS000089648	NAM	Streptococcus pneumoniae	2019	USA
+GCA_036063355.1	PDS000184743	NAM	Streptococcus pneumoniae	2019	USA
+GCA_036066375.1	-	NAM	Streptococcus pneumoniae	2019	USA
+GCA_036087775.1	-	NAM	Streptococcus pneumoniae	2016	USA
+GCA_036101415.1	-	NAM	Streptococcus pneumoniae	2019	USA
+GCA_036103695.1	-	NAM	Streptococcus pneumoniae	2019	USA
+GCA_036106955.1	PDS000210784	NAM	Streptococcus pneumoniae	2019	USA
+GCA_036121785.1	-	NAM	Streptococcus pneumoniae	2015	USA
+GCA_036200625.1	-	NAM	Streptococcus pneumoniae	2018	USA
+GCA_036202085.1	-	NAM	Streptococcus pneumoniae	2018	USA
+GCA_036204675.1	-	NAM	Streptococcus pneumoniae	2018	USA
+GCA_036365665.1	PDS000173433	SAS	Streptococcus pneumoniae	1998	India
+GCA_036365755.1	PDS000087884	SAS	Streptococcus pneumoniae	2012	India
+GCA_036365885.1	PDS000173272	SAS	Streptococcus pneumoniae	2013	India
+GCA_036366145.1	PDS000161446	SAS	Streptococcus pneumoniae	2019	India
+GCA_036366485.1	PDS000173375	SAS	Streptococcus pneumoniae	1992	India
+GCA_036369625.1	PDS000173295	SAS	Streptococcus pneumoniae	2018	India
+GCA_036370505.1	PDS000173228	SAS	Streptococcus pneumoniae	2018	India
+GCA_036370525.1	PDS000173435	SAS	Streptococcus pneumoniae	2018	India
+GCA_036370705.1	PDS000173257	SAS	Streptococcus pneumoniae	2019	India
+GCA_036370745.1	PDS000230112	SAS	Streptococcus pneumoniae	2020	India
+GCA_036373245.1	PDS000173292	SAS	Streptococcus pneumoniae	1999	India
+GCA_039562325.1	-	EAS	Streptococcus pneumoniae	2018	China: Hebei
+GCA_043063085.1	-	OCE	Streptococcus pneumoniae	2023	New Zealand
+GCA_043063445.1	PDS000226972	OCE	Streptococcus pneumoniae	2023	New Zealand
+GCA_043068435.1	-	OCE	Streptococcus pneumoniae	2023	New Zealand
+GCA_043070655.1	-	OCE	Streptococcus pneumoniae	2023	New Zealand
+GCA_043514145.1	-	SAS	Streptococcus pneumoniae	2022	India
+GCA_043514295.1	-	SAS	Streptococcus pneumoniae	2022	India
+GCA_043514925.1	-	SAS	Streptococcus pneumoniae	2023	India
+GCA_043514945.1	-	SAS	Streptococcus pneumoniae	2023	India
+GCA_043521165.1	PDS000194459	SAS	Streptococcus pneumoniae	2022	India
+GCA_043524065.1	-	SAS	Streptococcus pneumoniae	2023	India
+GCA_043545985.1	PDS000194778	OCE	Streptococcus pneumoniae	2023	Australia
+GCA_043548245.1	-	OCE	Streptococcus pneumoniae	2023	Australia
+GCA_043704125.1	PDS000137439	EUR	Streptococcus pneumoniae	2023	Ireland
+GCA_044036155.1	-	EUR	Streptococcus pneumoniae	2014-01-01	Spain
+GCA_044122045.1	-	EUR	Streptococcus pneumoniae	2019	Portugal
+GCA_044125055.1	-	EUR	Streptococcus pneumoniae	2017	Portugal
+GCA_044130465.1	PDS000202877	EUR	Streptococcus pneumoniae	2012	Portugal
+GCA_044400605.1	-	EUR	Streptococcus pneumoniae	2012-01-01	Spain
+GCA_044935445.1	-	OCE	Streptococcus pneumoniae	2023	New Zealand
+GCA_044935905.1	PDS000145127	OCE	Streptococcus pneumoniae	2023	New Zealand
+GCA_044936645.1	PDS000182415	OCE	Streptococcus pneumoniae	2023	New Zealand
+GCA_045316775.1	PDS000185186	NAM	Streptococcus pneumoniae	2019	USA
+GCA_045317125.1	-	NAM	Streptococcus pneumoniae	2015	USA
+GCA_045362215.1	PDS000184890	NAM	Streptococcus pneumoniae	2022	USA
+GCA_045410645.1	-	NAM	Streptococcus pneumoniae	2021	USA
+GCA_045414155.1	-	NAM	Streptococcus pneumoniae	2021	USA
+GCA_045418335.1	-	NAM	Streptococcus pneumoniae	2021	USA
+GCA_045445145.1	-	NAM	Streptococcus pneumoniae	2020	USA
+GCA_045454655.1	-	NAM	Streptococcus pneumoniae	2022	USA
+GCA_045459455.1	-	NAM	Streptococcus pneumoniae	2022	USA
+GCA_045462915.1	-	NAM	Streptococcus pneumoniae	2022	USA
+GCA_045477695.1	PDS000247505	NAM	Streptococcus pneumoniae	2020	USA
+GCA_045671305.1	-	NAM	Streptococcus pneumoniae	2023	USA
+GCA_045674375.1	PDS000210794	NAM	Streptococcus pneumoniae	2023	USA
+GCA_045675125.1	-	NAM	Streptococcus pneumoniae	2023	USA
+GCA_045679355.1	PDS000184816	NAM	Streptococcus pneumoniae	2023	USA
+GCA_045708155.1	-	NAM	Streptococcus pneumoniae	2023	USA
+GCA_045765845.1	-	NAM	Streptococcus pneumoniae	2023	USA
+GCA_045765915.1	-	NAM	Streptococcus pneumoniae	2023	USA
+GCA_046811555.1	PDS000215488	EUR	Streptococcus pneumoniae	2019	United Kingdom
+GCA_046816815.1	-	EUR	Streptococcus pneumoniae	2019	United Kingdom
+GCA_046818515.1	-	EUR	Streptococcus pneumoniae	2019	United Kingdom
+GCA_046829395.1	PDS000215746	EUR	Streptococcus pneumoniae	2019	United Kingdom
+GCA_046837535.1	-	EUR	Streptococcus pneumoniae	2019	United Kingdom
+GCA_046843655.1	-	EUR	Streptococcus pneumoniae	2019	United Kingdom
+GCA_046919215.1	-	EUR	Streptococcus pneumoniae	2019	United Kingdom
+GCA_046919795.1	-	EUR	Streptococcus pneumoniae	2019	United Kingdom
+GCA_046933675.1	-	EUR	Streptococcus pneumoniae	2019	United Kingdom
+GCA_046941655.1	-	EUR	Streptococcus pneumoniae	2018	United Kingdom
+GCA_046954575.1	-	EUR	Streptococcus pneumoniae	2018	United Kingdom
+GCA_047001445.1	PDS000216358	EAS	Streptococcus pneumoniae	2015/2021	China
+GCA_047047675.1	PDS000215322	EUR	Streptococcus pneumoniae	2018	United Kingdom
+GCA_047062595.1	PDS000215520	EUR	Streptococcus pneumoniae	2018	United Kingdom
+GCA_047084425.1	-	EUR	Streptococcus pneumoniae	2018	United Kingdom
+GCA_047097935.1	PDS000215304	EUR	Streptococcus pneumoniae	2018	United Kingdom
+GCA_047128195.1	-	EUR	Streptococcus pneumoniae	2018	United Kingdom
+GCA_047151365.1	PDS000215842	EUR	Streptococcus pneumoniae	2017	United Kingdom
+GCA_047161505.1	PDS000166931	EUR	Streptococcus pneumoniae	2017	United Kingdom
+GCA_047167765.1	-	EUR	Streptococcus pneumoniae	2017	United Kingdom
+GCA_047170805.1	-	EUR	Streptococcus pneumoniae	2017	United Kingdom
+GCA_047172685.1	-	EUR	Streptococcus pneumoniae	2017	United Kingdom
+GCA_047263625.1	-	EAS	Streptococcus pneumoniae	2019	China
+GCA_047472615.1	-	SSA	Streptococcus pneumoniae	2017-05-31	Malawi
+GCA_047472975.1	-	SSA	Streptococcus pneumoniae	2017-05-31	Malawi
+GCA_047474055.1	-	SSA	Streptococcus pneumoniae	2021-04-19	Malawi
+GCA_047474655.1	-	SSA	Streptococcus pneumoniae	2021-04-13	Malawi
+GCA_047477335.1	PDS000218018	SSA	Streptococcus pneumoniae	2021-04-23	Malawi
+GCA_048647105.1	-	EAS	Streptococcus pneumoniae	2020	Japan
+GCA_048647725.1	-	MENA	Streptococcus pneumoniae	2021-03-26	Tunisia
+GCA_048647845.1	-	MENA	Streptococcus pneumoniae	2020-02-17	Tunisia
+GCA_048647905.1	-	MENA	Streptococcus pneumoniae	2018-02-06	Tunisia
+GCA_048828405.1	-	SAS	Streptococcus pneumoniae	2018	India
+GCA_048828825.1	-	SAS	Streptococcus pneumoniae	2018	India
+GCA_048828905.1	-	SAS	Streptococcus pneumoniae	2018	India
+GCA_048829605.1	PDS000223404	SAS	Streptococcus pneumoniae	2018	India
+GCA_048830065.1	-	SAS	Streptococcus pneumoniae	2018	India
+GCA_048830365.1	-	SAS	Streptococcus pneumoniae	2018	India
+GCA_048832025.1	-	SAS	Streptococcus pneumoniae	2022	India
+GCA_048832265.1	PDS000223449	SAS	Streptococcus pneumoniae	2020	India
+GCA_049213605.1	PDS000224280	EUR	Streptococcus pneumoniae	2019-05-01	Spain
+GCA_049216615.1	PDS000224260	EAS	Streptococcus pneumoniae	2022	Indonesia: Jakarta
+GCA_049265955.1	-	EUR	Streptococcus pneumoniae	2019-01-01	Spain
+GCA_049684435.1	PDS000090038	EUR	Streptococcus pneumoniae	2017-04-12	Spain
+GCA_049904285.1	-	EUR	Streptococcus pneumoniae	2018-05-15	Spain
+GCA_049955335.1	-	EAS	Streptococcus pneumoniae	2021	China:Shenzhen
+GCA_050039225.1	PDS000228566	EAS	Streptococcus pneumoniae	2014	South Korea
+GCA_050039765.1	PDS000228565	EAS	Streptococcus pneumoniae	2022	South Korea
+GCA_050234955.1	-	MENA	Streptococcus pneumoniae	2023	Lebanon
+GCA_050335775.1	PDS000215237	OCE	Streptococcus pneumoniae	2021-02-18	Australia: Queensland
+GCA_050340115.1	-	OCE	Streptococcus pneumoniae	2022-09-23	Australia: Queensland
+GCA_050341415.1	-	OCE	Streptococcus pneumoniae	2022-11-10	Australia: Queensland
+GCA_050344075.1	-	OCE	Streptococcus pneumoniae	2021-04-12	Australia: Queensland
+GCA_050346215.1	-	OCE	Streptococcus pneumoniae	2021-06-16	Australia: Queensland
+GCA_050347815.1	PDS000086213	OCE	Streptococcus pneumoniae	2023-11-27	Australia: Queensland
+GCA_050348055.1	PDS000230330	OCE	Streptococcus pneumoniae	2023-12-08	Australia: Queensland
+GCA_050349715.1	PDS000230359	OCE	Streptococcus pneumoniae	2023-07-01	Australia: Queensland
+GCA_050351275.1	-	OCE	Streptococcus pneumoniae	2023-12-27	Australia: Queensland
+GCA_050353655.1	PDS000230381	OCE	Streptococcus pneumoniae	2023-02-19	Australia: Queensland
+GCA_050354175.1	-	OCE	Streptococcus pneumoniae	2024-07-14	Australia: Queensland
+GCA_050750285.1	-	MENA	Streptococcus pneumoniae	2019-10-11	Tunisia
+GCA_050750545.1	-	MENA	Streptococcus pneumoniae	2012-12-31	Tunisia
+GCA_050750825.1	-	MENA	Streptococcus pneumoniae	2020-11-24	Tunisia
+GCA_050750965.1	-	MENA	Streptococcus pneumoniae	2017-08-23	Tunisia
+GCA_050751065.1	-	MENA	Streptococcus pneumoniae	2015-11-23	Tunisia
+GCA_050752145.1	-	MENA	Streptococcus pneumoniae	2021-01-22	Tunisia
+GCA_050752425.1	-	MENA	Streptococcus pneumoniae	2019-05-14	Tunisia
+GCA_050752545.1	-	MENA	Streptococcus pneumoniae	2020-10-09	Tunisia
+GCA_050752885.1	-	MENA	Streptococcus pneumoniae	2021-12-22	Tunisia
+GCA_050752905.1	-	MENA	Streptococcus pneumoniae	2018-03-05	Tunisia
+GCA_051453345.1	-	SAS	Streptococcus pneumoniae	2023-01-24	India:Hyderabad
+GCA_051733745.1	PDS000238150	OCE	Streptococcus pneumoniae	2018	New Zealand
+GCA_051734205.1	-	OCE	Streptococcus pneumoniae	2012	New Zealand
+GCA_052126815.1	-	EAS	Streptococcus pneumoniae	2023	China:Hainan
+GCA_052128735.1	-	EAS	Streptococcus pneumoniae	2023	China:Hainan
+GCA_052154385.1	-	EAS	Streptococcus pneumoniae	2024	China:Hainan
+GCA_052155675.1	-	EAS	Streptococcus pneumoniae	2024	China:Hainan
+GCA_052157035.1	-	EAS	Streptococcus pneumoniae	2024	China:Hainan
+GCA_052157215.1	-	EAS	Streptococcus pneumoniae	2024	China:Hainan
+GCA_052157855.1	-	EAS	Streptococcus pneumoniae	2024	China:Hainan
+GCA_052746935.1	-	EUR	Streptococcus pneumoniae	2025-05	Russia: Nizhniy Novgorod
+GCA_052876975.1	-	EAS	Streptococcus pneumoniae	2023-05-03	China:Shanghai
+GCA_052943455.1	-	EAS	Streptococcus pneumoniae	2024-12-23	China:Shanghai
+GCA_053399295.1	PDS000228580	EAS	Streptococcus pneumoniae	2015-01-03	South Korea
+GCA_053415195.1	-	EAS	Streptococcus pneumoniae	2023	China: Sichuan, Luzhou
+GCA_053416275.1	-	EAS	Streptococcus pneumoniae	2023	China: Sichuan, Mianyang
+GCA_054983455.1	-	EAS	Streptococcus pneumoniae	2022	China: Hangzhou
+GCA_055356625.1	-	LAM	Streptococcus pneumoniae	2019-03-05	Brazil: Curitiba
+GCA_055357505.1	-	LAM	Streptococcus pneumoniae	2017-10-04	Brazil: Curitiba
+GCA_055357525.1	-	LAM	Streptococcus pneumoniae	2022-11-21	Brazil: Curitiba
+GCA_055617245.1	PDS000162364	EUR	Streptococcus pneumoniae	2024-08-28	Norway
+GCA_055617715.1	PDS000257128	EUR	Streptococcus pneumoniae	2024-07-15	Norway
+GCA_055622505.1	-	EUR	Streptococcus pneumoniae	2023-12-19	Norway
+GCA_056407575.1	-	EAS	Streptococcus pneumoniae	2021	China:Hangzhou
+GCA_058704205.1	PDS000166959	EUR	Streptococcus pneumoniae	2018-05-23	Norway
+GCA_059109705.1	-	SSA	Streptococcus pneumoniae	2009	Kenya
+GCA_059183485.1	-	OCE	Streptococcus pneumoniae	2011	New Zealand
+GCA_059255805.1	-	SSA	Streptococcus pneumoniae	2023	Burkina Faso
+GCA_059293525.1	-	NAM	Streptococcus pneumoniae	2026-06-05	USA: California
+GCA_060338185.1	-	EUR	Streptococcus pneumoniae	2023-11-15	Sweden
+GCA_060340585.1	-	EUR	Streptococcus pneumoniae	2022-03-23	Sweden
+GCA_060621355.1	-	EAS	Streptococcus pneumoniae	2021-01-05	China
+GCA_061408345.1	-	SAS	Streptococcus pneumoniae	2024	Pakistan
+GCA_061408445.1	-	SAS	Streptococcus pneumoniae	2024	Pakistan
+GCA_061409015.1	-	SAS	Streptococcus pneumoniae	2024	Pakistan
+GCA_061411075.1	-	SAS	Streptococcus pneumoniae	2024	Pakistan
+GCA_061411885.1	-	SAS	Streptococcus pneumoniae	2023	Pakistan
+GCA_062026897.1	PDS000156474	LAM	Streptococcus pneumoniae	2018	Colombia
+GCA_062027047.1	-	LAM	Streptococcus pneumoniae	2022	Colombia
+GCA_062041373.1	-	EAS	Streptococcus pneumoniae	2024	Thailand: Bangkok
+GCA_062062659.1	-	EAS	Streptococcus pneumoniae	2023-04-07	China: Shandong, Zaozhuang
+GCA_062062666.1	-	EAS	Streptococcus pneumoniae	2025-03-25	China: Shandong, Zaozhuang
+GCA_062062728.1	-	EAS	Streptococcus pneumoniae	2024-10-10	China: Shandong, Weihai
+GCA_062062801.1	-	EAS	Streptococcus pneumoniae	2025-02-10	China: Shandong, Zibo
+GCA_062062976.1	-	EAS	Streptococcus pneumoniae	2025-04-16	China: Shandong, Linyi
+GCA_062062978.1	-	EAS	Streptococcus pneumoniae	2023-11-21	China: Shandong, Weihai
+GCA_062063056.1	-	EAS	Streptococcus pneumoniae	2023-04-29	China: Shandong, Zaozhuang
+GCA_062063093.1	-	EAS	Streptococcus pneumoniae	2022-04-03	China: Shandong, Jinan
+GCA_062063110.1	-	EAS	Streptococcus pneumoniae	2023-01-06	China: Shandong, Liaocheng
+GCA_062078810.1	-	NAM	Streptococcus pneumoniae	NULL	Canada: Toronto
+GCA_062079035.1	-	NAM	Streptococcus pneumoniae	NULL	Canada: Calgary
+GCA_062079126.1	PDS000281688	NAM	Streptococcus pneumoniae	NULL	Canada: Calgary
+GCA_062079549.1	-	NAM	Streptococcus pneumoniae	NULL	Canada: Calgary
+GCA_900017955.1	-	NAM	Streptococcus pneumoniae	2009	USA
+GCA_900019595.1	PDS000202819	EUR	Streptococcus pneumoniae	2006/2012	Netherlands
+GCA_900028605.1	PDS000086089	EUR	Streptococcus pneumoniae	2006/2012	Netherlands
+GCA_900060255.1	-	NAM	Streptococcus pneumoniae	2009	USA
+GCA_900190525.1	-	EUR	Streptococcus pneumoniae	2008-02-12	United Kingdom
+GCA_901214295.1	PDS000085977	LAM	Streptococcus pneumoniae	2007	Peru
+GCA_901214975.1	-	LAM	Streptococcus pneumoniae	2009	Peru
+GCA_901215525.1	-	SSA	Streptococcus pneumoniae	2005	South Africa
+GCA_901216905.1	-	LAM	Streptococcus pneumoniae	2008	Peru
+GCA_901218515.1	-	SSA	Streptococcus pneumoniae	2005	South Africa
+GCA_901218745.1	-	SAS	Streptococcus pneumoniae	2013-05	Nepal
+GCA_901218755.1	-	LAM	Streptococcus pneumoniae	2009	Peru
+GCA_901218875.1	-	LAM	Streptococcus pneumoniae	2009	Peru
+GCA_901218885.1	-	LAM	Streptococcus pneumoniae	2008	Peru
+GCA_901218955.1	-	LAM	Streptococcus pneumoniae	2009	Peru
+GCA_901219785.1	-	SAS	Streptococcus pneumoniae	2014-07	Nepal
+GCA_901219855.1	PDS000224028	LAM	Streptococcus pneumoniae	2009	Peru
+GCA_901220875.1	PDS000088998	NAM	Streptococcus pneumoniae	2012	USA
+GCA_901221575.1	-	SSA	Streptococcus pneumoniae	2014-06	Malawi
+GCA_901223225.1	-	SSA	Streptococcus pneumoniae	2009	Mozambique
+GCA_901225085.1	-	SSA	Streptococcus pneumoniae	2008	South Africa
+GCA_901233555.1	PDS000088072	SSA	Streptococcus pneumoniae	2008-12	Gambia
+GCA_901234845.1	-	SAS	Streptococcus pneumoniae	2014-06	Nepal
+GCA_901235175.1	-	SSA	Streptococcus pneumoniae	2006	South Africa
+GCA_901235205.1	-	SSA	Streptococcus pneumoniae	2008	South Africa
+GCA_901235945.1	-	SSA	Streptococcus pneumoniae	2013	South Africa
+GCA_901235995.1	-	SSA	Streptococcus pneumoniae	2011	South Africa
+GCA_901236615.1	-	SSA	Streptococcus pneumoniae	2013-10	South Africa
+GCA_901239805.1	PDS000087090	SSA	Streptococcus pneumoniae	2011-10	South Africa
+GCA_901241425.1	-	LAM	Streptococcus pneumoniae	1997-07	Trinidad and Tobago
+GCA_901245135.1	-	LAM	Streptococcus pneumoniae	2013	Trinidad and Tobago
+GCA_901246295.1	PDS000087171	SSA	Streptococcus pneumoniae	2013-07	South Africa
+GCA_901246845.1	-	SSA	Streptococcus pneumoniae	2012	South Africa
+GCA_901247165.1	-	SSA	Streptococcus pneumoniae	2009-06	Gambia
+GCA_901252015.1	-	SSA	Streptococcus pneumoniae	2014-07	Malawi
+GCA_901252405.1	PDS000086576	SAS	Streptococcus pneumoniae	2007-12	Nepal
+GCA_901254435.1	-	SSA	Streptococcus pneumoniae	2014	South Africa
+GCA_901256825.1	PDS000162661	SSA	Streptococcus pneumoniae	2011-09	South Africa
+GCA_901257695.1	PDS000086101	SAS	Streptococcus pneumoniae	2009-04	Nepal
+GCA_901259755.1	-	SSA	Streptococcus pneumoniae	2014	South Africa
+GCA_901261365.1	-	LAM	Streptococcus pneumoniae	2008	Peru
+GCA_901261415.1	-	SAS	Streptococcus pneumoniae	2009-04	Nepal
+GCA_901265195.1	-	SSA	Streptococcus pneumoniae	2013-06	South Africa
+GCA_901265225.1	-	NAM	Streptococcus pneumoniae	1998	USA
+GCA_901265335.1	-	SAS	Streptococcus pneumoniae	2014-06	Nepal
+GCA_901265405.1	-	MENA	Streptococcus pneumoniae	2008	Morocco
+GCA_901273225.1	-	SSA	Streptococcus pneumoniae	2010	South Africa
+GCA_901273825.1	PDS000167455	SSA	Streptococcus pneumoniae	2012-09	South Africa
+GCA_901274135.1	-	LAM	Streptococcus pneumoniae	2007	Peru
+GCA_901275275.1	-	SSA	Streptococcus pneumoniae	2009	South Africa
+GCA_901275715.1	-	SAS	Streptococcus pneumoniae	2007	India
+GCA_901279905.1	-	SSA	Streptococcus pneumoniae	2006	South Africa
+GCA_901281185.1	-	SSA	Streptococcus pneumoniae	2010	Ghana
+GCA_901281865.1	-	SSA	Streptococcus pneumoniae	2007	South Africa
+GCA_901284945.1	PDS000087997	MENA	Streptococcus pneumoniae	2006	Israel
+GCA_901284975.1	-	MENA	Streptococcus pneumoniae	2010	Qatar
+GCA_901285445.1	-	EAS	Streptococcus pneumoniae	2000	China
+GCA_901286075.1	-	EAS	Streptococcus pneumoniae	2000	China
+GCA_901286385.1	PDS000087986	MENA	Streptococcus pneumoniae	2010	Israel
+GCA_901287535.1	PDS000215270	MENA	Streptococcus pneumoniae	2011	Israel
+GCA_901287565.1	-	MENA	Streptococcus pneumoniae	2012	Israel
+GCA_901288405.1	PDS000087057	SSA	Streptococcus pneumoniae	2013	Malawi
+GCA_901288695.1	PDS000224497	MENA	Streptococcus pneumoniae	2009	Israel
+GCA_901289145.1	-	MENA	Streptococcus pneumoniae	2013	Qatar
+GCA_901289185.1	-	MENA	Streptococcus pneumoniae	2013	Qatar
+GCA_901289525.1	-	MENA	Streptococcus pneumoniae	2009	Israel
+GCA_901290525.1	PDS000087898	MENA	Streptococcus pneumoniae	2014	Qatar
+GCA_901290685.1	-	LAM	Streptococcus pneumoniae	2009	Peru
+GCA_901290715.1	-	MENA	Streptococcus pneumoniae	2009	Morocco
+GCA_901291465.1	-	LAM	Streptococcus pneumoniae	2009	Peru
+GCA_901291555.1	-	MENA	Streptococcus pneumoniae	2008	Morocco
+GCA_901291855.1	PDS000087683	MENA	Streptococcus pneumoniae	2009	Israel
+GCA_901292175.1	PDS000087921	LAM	Streptococcus pneumoniae	2009	Brazil
+GCA_901292195.1	-	LAM	Streptococcus pneumoniae	2007	Peru
+GCA_901292825.1	PDS000215563	MENA	Streptococcus pneumoniae	2009	Israel
+GCA_901293515.1	-	LAM	Streptococcus pneumoniae	2011	Peru
+GCA_901293875.1	-	SAS	Streptococcus pneumoniae	2009-03	India
+GCA_901294365.1	-	MENA	Streptococcus pneumoniae	2010	Israel
+GCA_901294415.1	-	LAM	Streptococcus pneumoniae	2012	Brazil
+GCA_901294555.1	-	MENA	Streptococcus pneumoniae	2010	Israel
+GCA_901295015.1	-	SAS	Streptococcus pneumoniae	2014-05	India
+GCA_901295325.1	PDS000087887	SAS	Streptococcus pneumoniae	2009-04	India
+GCA_901296595.1	-	LAM	Streptococcus pneumoniae	2013	Brazil
+GCA_901297415.1	-	LAM	Streptococcus pneumoniae	2013	Brazil
+GCA_901297455.1	-	LAM	Streptococcus pneumoniae	2013	Brazil
+GCA_901298605.1	-	LAM	Streptococcus pneumoniae	2013	Brazil
+GCA_901300005.1	-	EUR	Streptococcus pneumoniae	2014	Russia
+GCA_901301225.1	PDS000087817	SSA	Streptococcus pneumoniae	2010-10	South Africa
+GCA_901305325.1	PDS000087835	SSA	Streptococcus pneumoniae	2009-09	Gambia
+GCA_901306175.1	-	MENA	Streptococcus pneumoniae	2014	Israel
+GCA_901306475.1	PDS000087747	MENA	Streptococcus pneumoniae	2014	Israel
+GCA_901311035.1	-	MENA	Streptococcus pneumoniae	2010	Israel
+GCA_901311045.1	-	MENA	Streptococcus pneumoniae	1999	Egypt
+GCA_901311265.1	-	MENA	Streptococcus pneumoniae	1999	Egypt
+GCA_901311295.1	-	LAM	Streptococcus pneumoniae	2008	Brazil
+GCA_901311715.1	-	LAM	Streptococcus pneumoniae	2008	Brazil
+GCA_901312005.1	PDS000224977	MENA	Streptococcus pneumoniae	2007	Israel
+GCA_901312025.1	-	MENA	Streptococcus pneumoniae	2001	Egypt
+GCA_901313255.1	PDS000087636	MENA	Streptococcus pneumoniae	2006	Israel
+GCA_901313605.1	-	LAM	Streptococcus pneumoniae	2008	Brazil
+GCA_901314295.1	-	LAM	Streptococcus pneumoniae	2008	Brazil
+GCA_901314705.1	-	LAM	Streptococcus pneumoniae	2008	Brazil
+GCA_901314925.1	-	LAM	Streptococcus pneumoniae	2008	Brazil
+GCA_901316075.1	-	SSA	Streptococcus pneumoniae	2011	South Africa
+GCA_901316835.1	-	SSA	Streptococcus pneumoniae	2010-09	Gambia
+GCA_901317155.1	-	LAM	Streptococcus pneumoniae	2009	Brazil
+GCA_901317575.1	-	MENA	Streptococcus pneumoniae	2005	Israel
+GCA_901318845.1	-	SSA	Streptococcus pneumoniae	2011	South Africa
+GCA_901321185.1	-	SSA	Streptococcus pneumoniae	2011	South Africa
+GCA_901322065.1	-	EAS	Streptococcus pneumoniae	2002-07	Malaysia
+GCA_901322155.1	-	SSA	Streptococcus pneumoniae	2009-06	South Africa
+GCA_901323365.1	-	SAS	Streptococcus pneumoniae	2011-11	Nepal
+GCA_901324625.1	PDS000087578	SAS	Streptococcus pneumoniae	2005	Bangladesh
+GCA_901328375.1	PDS000224992	MENA	Streptococcus pneumoniae	2007	Israel
+GCA_901328635.1	-	EAS	Streptococcus pneumoniae	2000	China
+GCA_901329735.1	-	MENA	Streptococcus pneumoniae	2009	Israel
+GCA_901329995.1	-	MENA	Streptococcus pneumoniae	2007	Israel
+GCA_901330465.1	-	LAM	Streptococcus pneumoniae	2012	Brazil
+GCA_901331435.1	-	SSA	Streptococcus pneumoniae	2014-06	Malawi
+GCA_901331635.1	-	LAM	Streptococcus pneumoniae	2012	Brazil
+GCA_901332245.1	-	LAM	Streptococcus pneumoniae	2013	Brazil
+GCA_901332445.1	-	LAM	Streptococcus pneumoniae	2013	Brazil
+GCA_901333125.1	PDS000224756	MENA	Streptococcus pneumoniae	2005	Israel
+GCA_901334135.1	-	SSA	Streptococcus pneumoniae	2014-07	Malawi
+GCA_901334555.1	PDS000187559	MENA	Streptococcus pneumoniae	2013	Israel
+GCA_901337135.1	-	MENA	Streptococcus pneumoniae	2006	Israel
+GCA_901337485.1	-	LAM	Streptococcus pneumoniae	2008	Peru
+GCA_901340065.1	-	NAM	Streptococcus pneumoniae	2000	USA
+GCA_901342355.1	-	SSA	Streptococcus pneumoniae	2009-06	Malawi
+GCA_907167505.1	-	MENA	Streptococcus pneumoniae	2006	Turkey
+GCA_907167775.1	-	LAM	Streptococcus pneumoniae	2007	Peru
+GCA_907170235.1	-	EUR	Streptococcus pneumoniae	2006	Germany
+GCA_907170515.1	PDS000090033	EUR	Streptococcus pneumoniae	2004	Germany
+GCA_907171295.1	-	EUR	Streptococcus pneumoniae	2006	Germany
+GCA_965202425.1	-	EAS	Streptococcus pneumoniae	2006	Taiwan
+GCA_982292035.1	PDS000087012	NAM	Streptococcus pneumoniae	2010	USA

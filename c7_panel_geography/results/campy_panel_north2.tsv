@@ -1,0 +1,401 @@
+asm_acc	pds_acc	region	scientific_name	collection_date	geo_loc_name
+GCA_001228445.1	PDS000022623	EUR	Campylobacter jejuni	2011	United Kingdom
+GCA_001235125.1	-	EUR	Campylobacter jejuni	2011	United Kingdom
+GCA_001870105.1	PDS000022700	NAM	Campylobacter jejuni	2009	USA: Tulsa
+GCA_001878275.1	PDS000009069	NAM	Campylobacter jejuni	2007-12	USA:CA
+GCA_002804785.1	-	NAM	Campylobacter jejuni subsp. jejuni	2009	USA
+GCA_002805915.1	-	NAM	Campylobacter jejuni subsp. jejuni	1997	USA
+GCA_002806285.1	PDS000022686	NAM	Campylobacter jejuni subsp. jejuni	2012	USA
+GCA_003095775.1	-	EUR	Campylobacter jejuni	2008	Denmark: Copenhagen
+GCA_003960735.1	-	EUR	Campylobacter jejuni	2014	Finland
+GCA_003961045.1	-	EUR	Campylobacter jejuni	2014	Finland
+GCA_003961825.1	PDS000039555	EUR	Campylobacter jejuni	2014	Finland
+GCA_003961955.1	-	EUR	Campylobacter jejuni	2015	Finland
+GCA_004280315.1	PDS000020722	NAM	Campylobacter jejuni	2018-09	USA:VA
+GCA_004809215.1	PDS000269937	NAM	Campylobacter jejuni	2018-08	USA:AL
+GCA_004814495.1	PDS000040645	NAM	Campylobacter jejuni	2018-09	USA
+GCA_004817475.1	PDS000091747	NAM	Campylobacter jejuni	2018	USA:MI
+GCA_004828545.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_004829885.1	PDS000039125	NAM	Campylobacter jejuni	NULL	USA
+GCA_004836865.1	-	NAM	Campylobacter jejuni	2018-06	USA
+GCA_004843785.1	-	NAM	Campylobacter jejuni	2018-01	USA
+GCA_004846465.1	PDS000040420	NAM	Campylobacter jejuni	2017-03	USA
+GCA_004847765.1	PDS000039079	NAM	Campylobacter jejuni	2019-01	USA:VA
+GCA_004862125.1	-	NAM	Campylobacter jejuni	2018-03	USA
+GCA_004863575.1	PDS000043041	NAM	Campylobacter jejuni	2019-01	USA:NC
+GCA_004864745.1	PDS000022341	NAM	Campylobacter jejuni	NULL	USA
+GCA_004867265.1	-	NAM	Campylobacter jejuni	2018-12	USA:TX
+GCA_004875905.1	PDS000043602	NAM	Campylobacter jejuni	2018	USA:CA
+GCA_004876485.1	-	NAM	Campylobacter jejuni	2018	USA:LA
+GCA_004876645.1	PDS000040741	NAM	Campylobacter jejuni	2018	USA:MN
+GCA_004881345.1	PDS000021478	NAM	Campylobacter jejuni	2018	USA:GA
+GCA_004888225.1	PDS000180625	NAM	Campylobacter jejuni	NULL	USA
+GCA_004902735.1	-	NAM	Campylobacter jejuni	2018-11	USA:MN
+GCA_004908595.1	PDS000185091	NAM	Campylobacter jejuni	NULL	USA
+GCA_004915855.1	PDS000044293	NAM	Campylobacter jejuni	2019-03	USA:WY
+GCA_004925675.2	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_004926075.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_004936215.1	PDS000021869	NAM	Campylobacter jejuni	2016-05	USA
+GCA_004937025.1	-	NAM	Campylobacter jejuni	2016-08	USA:CA
+GCA_004938435.1	-	NAM	Campylobacter jejuni	2002	USA:MD
+GCA_004948425.1	PDS000021443	NAM	Campylobacter jejuni	2015	USA:NY
+GCA_004966485.1	-	NAM	Campylobacter jejuni	2017-07	USA
+GCA_004977205.1	-	NAM	Campylobacter jejuni	2016	USA:CT
+GCA_004986005.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_004993725.1	PDS000045697	NAM	Campylobacter jejuni	2017-10	USA:NE
+GCA_004997185.1	PDS000165639	NAM	Campylobacter jejuni	2017	USA:TX
+GCA_004999405.1	-	NAM	Campylobacter jejuni	2018-01	USA
+GCA_005002215.1	-	NAM	Campylobacter jejuni	2016-11	USA:VA
+GCA_005006605.1	-	NAM	Campylobacter jejuni	2017-03	USA:VA
+GCA_005006875.1	-	NAM	Campylobacter jejuni	2015	USA:GA
+GCA_005010895.1	-	NAM	Campylobacter jejuni	2015	USA:NY
+GCA_005011135.1	-	NAM	Campylobacter jejuni	2017-01	USA:MS
+GCA_005014635.1	-	NAM	Campylobacter jejuni	2017-07	USA
+GCA_005016695.1	-	NAM	Campylobacter jejuni	2017-08	USA
+GCA_005019415.1	-	NAM	Campylobacter jejuni	2017-08	USA:NE
+GCA_005031515.1	-	NAM	Campylobacter jejuni	2017-12	USA:PA
+GCA_005032605.1	PDS000020960	NAM	Campylobacter jejuni	2017-09	USA:KS
+GCA_005034055.1	-	NAM	Campylobacter jejuni	2018-02	USA
+GCA_005060185.1	-	NAM	Campylobacter jejuni	2018-03	USA
+GCA_005066205.1	PDS000020823	NAM	Campylobacter jejuni	2018-01	USA
+GCA_005066565.1	PDS000022301	NAM	Campylobacter jejuni	2018-03	USA
+GCA_005075965.1	-	NAM	Campylobacter jejuni	2017-12	USA:WA
+GCA_005098665.1	-	NAM	Campylobacter jejuni	2015-12	USA:NC
+GCA_005107975.1	-	NAM	Campylobacter jejuni	2002	USA:MD
+GCA_005129045.1	PDS000044336	NAM	Campylobacter jejuni	2019-02	USA:PA
+GCA_005132005.1	-	NAM	Campylobacter jejuni	2018-05	USA
+GCA_005134885.1	-	NAM	Campylobacter jejuni	2015-05	USA:TX
+GCA_005136765.1	PDS000022155	NAM	Campylobacter jejuni	2009-02-13	USA:AK
+GCA_005141565.1	-	NAM	Campylobacter jejuni	2016-03	USA
+GCA_005152725.1	-	NAM	Campylobacter jejuni	2017-10-17	USA
+GCA_005177645.1	-	NAM	Campylobacter jejuni	2016-01	USA
+GCA_005192275.1	-	NAM	Campylobacter jejuni	2016-12	USA
+GCA_005194875.1	-	NAM	Campylobacter jejuni	2017-02	USA:SD
+GCA_005200275.1	-	NAM	Campylobacter jejuni	2011-05	USA
+GCA_005213135.1	-	NAM	Campylobacter jejuni	2018-04	USA
+GCA_005216145.1	-	NAM	Campylobacter jejuni	2016	USA:CA
+GCA_005216285.1	-	NAM	Campylobacter jejuni	2019-04	USA:AR
+GCA_005216485.1	PDS000022699	NAM	Campylobacter jejuni	NULL	USA
+GCA_005267605.1	-	NAM	Campylobacter jejuni	2016-10	USA
+GCA_005272095.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_005274955.1	PDS000022297	NAM	Campylobacter jejuni	2017	USA:CA
+GCA_005282865.1	PDS000049330	NAM	Campylobacter jejuni	2016-01	USA:PA
+GCA_005285845.1	-	NAM	Campylobacter jejuni	2016-02	USA:CA
+GCA_005288245.1	PDS000164881	NAM	Campylobacter jejuni	2016	USA:WA
+GCA_005291885.1	-	NAM	Campylobacter jejuni	2016-04	USA:OR
+GCA_005300245.1	PDS000056350	NAM	Campylobacter jejuni	2016-08	USA
+GCA_005302085.1	PDS000049155	NAM	Campylobacter jejuni	NULL	USA
+GCA_005308295.1	-	NAM	Campylobacter jejuni	2018-05	USA
+GCA_005315145.1	-	NAM	Campylobacter jejuni	2015-04	USA
+GCA_005315945.1	-	NAM	Campylobacter jejuni	2018-05	USA
+GCA_005320505.1	-	NAM	Campylobacter jejuni	2018-05	USA:KY
+GCA_005325575.1	PDS000023998	NAM	Campylobacter jejuni	2018	USA:GA
+GCA_005338725.1	-	NAM	Campylobacter jejuni	2018-06	USA:OH
+GCA_005346545.1	PDS000026155	NAM	Campylobacter jejuni	2018-06	USA:KS
+GCA_005351055.1	PDS000037513	NAM	Campylobacter jejuni	2018-07	USA
+GCA_005359345.1	-	NAM	Campylobacter jejuni	2017	USA:NY
+GCA_005367645.1	-	NAM	Campylobacter jejuni	2018-07	USA
+GCA_005521775.1	-	NAM	Campylobacter jejuni	2019-04	USA:NJ
+GCA_005522455.1	PDS000043227	NAM	Campylobacter jejuni	2019-04	USA:ID
+GCA_005871835.1	-	NAM	Campylobacter jejuni	2012	USA:MI
+GCA_006222665.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_006356995.1	PDS000158149	NAM	Campylobacter jejuni	2019-05	USA:NE
+GCA_006359255.1	-	NAM	Campylobacter jejuni	2018	USA:IA
+GCA_006543805.1	PDS000046891	NAM	Campylobacter jejuni	2019-06	USA:AR
+GCA_007459265.1	PDS000053452	NAM	Campylobacter jejuni	2019-06	USA:CA
+GCA_007719405.1	PDS000038108	NAM	Campylobacter jejuni	NULL	USA
+GCA_007921495.1	PDS000048857	EUR	Campylobacter jejuni	2018-08	United Kingdom: United Kingdom
+GCA_007921715.1	-	EUR	Campylobacter jejuni	2018-08	United Kingdom: United Kingdom
+GCA_007936085.1	PDS000049507	EUR	Campylobacter jejuni	2018-10	United Kingdom: United Kingdom
+GCA_007937365.1	PDS000060291	EUR	Campylobacter jejuni	2018-09	United Kingdom: United Kingdom
+GCA_007940495.1	PDS000048800	EUR	Campylobacter jejuni	2018-08	United Kingdom: United Kingdom
+GCA_007942785.1	PDS000048836	EUR	Campylobacter jejuni	2018-09	United Kingdom: United Kingdom
+GCA_007946865.1	-	EUR	Campylobacter jejuni	2018-08	United Kingdom: United Kingdom
+GCA_007949705.1	PDS000048768	EUR	Campylobacter jejuni	2018-08	United Kingdom: United Kingdom
+GCA_007952705.1	PDS000049508	EUR	Campylobacter jejuni	2018-06	United Kingdom: United Kingdom
+GCA_007964025.1	-	EUR	Campylobacter jejuni	2018-08	United Kingdom: United Kingdom
+GCA_007985725.1	-	EUR	Campylobacter jejuni	2018-05	United Kingdom: United Kingdom
+GCA_008014155.1	-	NAM	Campylobacter jejuni	NULL	USA: MN
+GCA_008142185.1	-	EUR	Campylobacter jejuni	2016-10	United Kingdom: United Kingdom
+GCA_008160565.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_008160685.1	PDS000049237	EUR	Campylobacter jejuni	2016-09	United Kingdom: United Kingdom
+GCA_008164485.1	PDS000049714	EUR	Campylobacter jejuni	2016-09	United Kingdom: United Kingdom
+GCA_008218145.1	-	EUR	Campylobacter jejuni	2018-02	United Kingdom: United Kingdom
+GCA_008220005.1	PDS000049588	EUR	Campylobacter jejuni	2018-01	United Kingdom: United Kingdom
+GCA_008234165.1	-	EUR	Campylobacter jejuni	2017-10	United Kingdom: United Kingdom
+GCA_008248885.1	PDS000049952	EUR	Campylobacter jejuni	2016-10	United Kingdom: United Kingdom
+GCA_008285355.1	PDS000048796	EUR	Campylobacter jejuni	2016-04	United Kingdom: United Kingdom
+GCA_008287995.1	-	EUR	Campylobacter jejuni	2016-04	United Kingdom: United Kingdom
+GCA_008289775.1	-	EUR	Campylobacter jejuni	2016-03	United Kingdom: United Kingdom
+GCA_008290835.1	-	EUR	Campylobacter jejuni	2016-06	United Kingdom: United Kingdom
+GCA_008295935.1	-	EUR	Campylobacter jejuni	2016-03	United Kingdom: United Kingdom
+GCA_008312095.1	PDS000050247	EUR	Campylobacter jejuni	2015-12	United Kingdom: United Kingdom
+GCA_008335925.1	-	EUR	Campylobacter jejuni	2016-01	United Kingdom: United Kingdom
+GCA_008340005.1	PDS000146199	EUR	Campylobacter jejuni	2016-02	United Kingdom: United Kingdom
+GCA_008888815.1	PDS000039462	NAM	Campylobacter jejuni	2019	USA:PA
+GCA_008898225.1	-	NAM	Campylobacter jejuni	2019-09	USA:NY
+GCA_008953165.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_009147615.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_009236965.1	-	NAM	Campylobacter jejuni	2019-09	USA:MI
+GCA_009268585.1	-	NAM	Campylobacter jejuni	2008-07-01	Canada: Alberta
+GCA_009268785.1	-	NAM	Campylobacter jejuni	2008-07-13	Canada: Alberta
+GCA_009269215.1	-	NAM	Campylobacter jejuni	2007-08-20	Canada: Alberta
+GCA_009269935.1	-	NAM	Campylobacter jejuni	2007-07-09	Canada: Alberta
+GCA_009272085.1	-	NAM	Campylobacter jejuni	2006-07-07	Canada: Alberta
+GCA_009479045.1	PDS000052861	NAM	Campylobacter jejuni	NULL	USA
+GCA_010304295.1	PDS000146974	EUR	Campylobacter jejuni	2016-09	United Kingdom: United Kingdom
+GCA_010308165.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_010308645.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_010310605.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_010314275.1	PDS000049415	NAM	Campylobacter jejuni	NULL	USA
+GCA_010322245.1	-	EUR	Campylobacter jejuni	2017-05	United Kingdom: United Kingdom
+GCA_010323065.1	PDS000147471	EUR	Campylobacter jejuni	2017-03	United Kingdom: United Kingdom
+GCA_010324225.1	-	EUR	Campylobacter jejuni	2016-09	United Kingdom: United Kingdom
+GCA_010327725.1	-	EUR	Campylobacter jejuni	2016-11	United Kingdom: United Kingdom
+GCA_010333095.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_010334405.1	-	EUR	Campylobacter jejuni	2017-06	United Kingdom: United Kingdom
+GCA_010335425.1	PDS000236965	EUR	Campylobacter jejuni	2017-09	United Kingdom: United Kingdom
+GCA_010337825.1	PDS000049501	EUR	Campylobacter jejuni	2017-06	United Kingdom: United Kingdom
+GCA_010340705.1	-	EUR	Campylobacter jejuni	2017-04	United Kingdom: United Kingdom
+GCA_010358455.1	PDS000180869	EUR	Campylobacter jejuni	2016-08	United Kingdom: United Kingdom
+GCA_010903595.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_010994875.1	-	EUR	Campylobacter jejuni	2016	France: Morbihan,Vannes
+GCA_010996775.1	-	EUR	Campylobacter jejuni	2014	France: Cantal,Aurillac
+GCA_010997735.1	-	EUR	Campylobacter jejuni	2013	France: Loiret,Orleans
+GCA_011072385.1	PDS000038591	NAM	Campylobacter jejuni	NULL	USA
+GCA_011499925.1	PDS000059300	NAM	Campylobacter jejuni	NULL	USA
+GCA_011715275.1	PDS000022774	NAM	Campylobacter jejuni	NULL	USA
+GCA_011724595.1	PDS000060205	EUR	Campylobacter jejuni	2018-01	United Kingdom: United Kingdom
+GCA_011982605.1	PDS000060719	NAM	Campylobacter jejuni	2013	USA:CA
+GCA_011991905.1	PDS000185102	NAM	Campylobacter jejuni	2013	USA:WA
+GCA_011992185.1	-	NAM	Campylobacter jejuni	2013	USA:PA
+GCA_011994065.1	-	NAM	Campylobacter jejuni	2013	USA:SD
+GCA_011995445.1	PDS000100579	NAM	Campylobacter jejuni	2013	USA:WI
+GCA_012284445.1	-	NAM	Campylobacter jejuni	2020-03	USA:TN
+GCA_012966985.1	PDS000059887	NAM	Campylobacter jejuni	2020-01	USA:MS
+GCA_013142345.1	PDS000022194	NAM	Campylobacter jejuni	NULL	USA
+GCA_013393015.1	-	EUR	Campylobacter jejuni subsp. jejuni	2008	Slovenia
+GCA_013509415.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_014340595.1	PDS000070255	NAM	Campylobacter jejuni	2020-07	USA:WV
+GCA_014388325.1	PDS000070964	NAM	Campylobacter jejuni	2020-07	USA:MN
+GCA_014722395.1	-	NAM	Campylobacter jejuni	2019	USA:NY
+GCA_014791065.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_014825275.1	-	NAM	Campylobacter jejuni	2019	USA
+GCA_014890575.1	PDS000073572	NAM	Campylobacter jejuni	NULL	USA
+GCA_014969635.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_014973645.1	-	NAM	Campylobacter jejuni	NULL	USA:WY
+GCA_015140775.1	-	EUR	Campylobacter jejuni	2015-10	United Kingdom: United Kingdom
+GCA_015236695.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_015687675.1	PDS000158370	EUR	Campylobacter jejuni	2016-03	Austria
+GCA_015866585.1	-	NAM	Campylobacter jejuni	2020-11	USA:GA
+GCA_016122035.1	PDS000077686	NAM	Campylobacter jejuni	2020-11	USA:MS
+GCA_016145255.1	PDS000077688	NAM	Campylobacter jejuni	NULL	USA
+GCA_016346565.1	PDS000021224	NAM	Campylobacter jejuni	NULL	USA
+GCA_016346685.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_017104005.1	-	NAM	Campylobacter jejuni	2021-01	USA:MO
+GCA_017104505.1	PDS000236099	NAM	Campylobacter jejuni	2021-01	USA:AL
+GCA_017129155.1	-	NAM	Campylobacter jejuni	2018	USA
+GCA_017225975.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_017324865.1	-	NAM	Campylobacter jejuni	2021-02	USA:MN
+GCA_017574725.1	-	NAM	Campylobacter jejuni	2021-02	USA:MS
+GCA_017819195.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_017933535.1	-	NAM	Campylobacter jejuni	2021-03	USA:CA
+GCA_018096365.1	PDS000084903	NAM	Campylobacter jejuni	NULL	USA
+GCA_018413725.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_018512845.1	-	EUR	Campylobacter jejuni	1998	Finland
+GCA_018513105.1	-	EUR	Campylobacter jejuni	1999	Finland
+GCA_018513485.1	-	EUR	Campylobacter jejuni	2002	Finland
+GCA_018513985.1	-	EUR	Campylobacter jejuni	2007	Finland
+GCA_018514025.1	PDS000090418	EUR	Campylobacter jejuni	2006	Finland
+GCA_018516185.1	PDS000090422	EUR	Campylobacter jejuni	1996	Finland
+GCA_018517505.1	-	EUR	Campylobacter jejuni	2009	Austria
+GCA_018968345.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_018977525.1	PDS000063078	NAM	Campylobacter jejuni	NULL	USA
+GCA_019806325.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_019943015.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_019998385.1	-	NAM	Campylobacter jejuni	2021-08	USA:KS
+GCA_020143025.1	-	NAM	Campylobacter jejuni subsp. jejuni	2011-04	USA
+GCA_020213405.1	-	NAM	Campylobacter jejuni	2021	USA
+GCA_020214465.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_020223795.1	PDS000133301	NAM	Campylobacter jejuni	NULL	USA
+GCA_020267105.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_020535005.2	PDS000120231	NAM	Campylobacter jejuni	2021-09	USA:WA
+GCA_021049725.1	PDS000022901	NAM	Campylobacter jejuni	2021	USA
+GCA_021173205.1	PDS000101213	NAM	Campylobacter jejuni	NULL	USA
+GCA_021471025.1	PDS000271214	NAM	Campylobacter jejuni	2021-12	USA:CA
+GCA_021483445.1	PDS000102865	EUR	Campylobacter jejuni subsp. jejuni	2013-03-19	Sweden: Uppsala
+GCA_022890455.1	PDS000140218	NAM	Campylobacter jejuni	2022-03	USA:UT
+GCA_023193155.1	-	NAM	Campylobacter jejuni	2022	USA
+GCA_023376715.1	-	NAM	Campylobacter jejuni	2021	USA
+GCA_023620695.1	-	NAM	Campylobacter jejuni	2022-05	USA:MO
+GCA_024070475.1	PDS000112607	NAM	Campylobacter jejuni	2022-06	USA:MO
+GCA_024195895.1	PDS000252978	NAM	Campylobacter jejuni	2022	USA
+GCA_024279195.1	-	NAM	Campylobacter jejuni	2022	USA
+GCA_024615225.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_024763875.1	-	NAM	Campylobacter jejuni	2022	USA
+GCA_024862815.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_024868645.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_024908475.1	-	NAM	Campylobacter jejuni	2022	USA
+GCA_024996965.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_025020325.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_025576525.1	PDS000120173	NAM	Campylobacter jejuni	2022-09	Canada
+GCA_025587445.1	PDS000120230	NAM	Campylobacter jejuni	NULL	USA
+GCA_025892355.1	PDS000121618	NAM	Campylobacter jejuni	2022-07	Canada
+GCA_026403625.1	-	NAM	Campylobacter jejuni	2022	USA:IN
+GCA_026610895.1	PDS000109913	NAM	Campylobacter jejuni	2022	USA:VA
+GCA_027092035.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_027951885.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_027996945.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_028137625.1	PDS000039225	NAM	Campylobacter jejuni	2023-01	USA:AR
+GCA_029322455.1	PDS000055029	NAM	Campylobacter jejuni	2023	USA
+GCA_029325755.1	PDS000139834	NAM	Campylobacter jejuni	2023	USA
+GCA_029599355.1	-	NAM	Campylobacter jejuni	2023	USA
+GCA_030767705.1	PDS000156031	EUR	Campylobacter jejuni	2023	Switzerland: Zurich
+GCA_030892465.1	-	NAM	Campylobacter jejuni	2023	USA
+GCA_031638455.1	PDS000021290	NAM	Campylobacter jejuni	2023	USA
+GCA_031893665.1	-	NAM	Campylobacter jejuni	2023	USA
+GCA_032298875.1	-	NAM	Campylobacter jejuni	2023-07	USA:NJ
+GCA_032414265.1	-	NAM	Campylobacter jejuni	2023-06	USA:LA
+GCA_032447415.1	PDS000093880	NAM	Campylobacter jejuni	NULL	USA
+GCA_032687885.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_032707385.1	PDS000150717	EUR	Campylobacter jejuni	2019-01-19	Italy
+GCA_032712975.1	-	NAM	Campylobacter jejuni	1979	USA: New York
+GCA_032724015.1	PDS000150721	NAM	Campylobacter jejuni	2016-10-04	USA:Washington
+GCA_032726595.1	-	NAM	Campylobacter jejuni	2013-08-14	USA
+GCA_032755275.1	-	EUR	Campylobacter jejuni	2015-03-04	Spain: Basque Country
+GCA_032799705.1	-	EUR	Campylobacter jejuni	2004	Finland
+GCA_032801405.1	-	NAM	Campylobacter jejuni	2013	USA
+GCA_032810325.1	-	NAM	Campylobacter jejuni	2023-05	USA:AL
+GCA_032816905.1	PDS000115095	NAM	Campylobacter jejuni	2019-03-01	USA:OH
+GCA_032818395.1	PDS000216985	NAM	Campylobacter jejuni	NULL	USA
+GCA_032826275.1	-	EUR	Campylobacter jejuni	2016	Denmark
+GCA_033001485.1	-	EUR	Campylobacter jejuni	2014	Luxembourg
+GCA_033002185.1	-	EUR	Campylobacter jejuni	2014	Germany
+GCA_033006365.1	-	EUR	Campylobacter jejuni	2014	Poland
+GCA_033011155.1	PDS000148072	EUR	Campylobacter jejuni	2014	Finland
+GCA_033014575.1	-	EUR	Campylobacter jejuni	2014	Belgium
+GCA_033053155.1	-	EUR	Campylobacter jejuni	2012	Spain
+GCA_033054005.1	PDS000146873	EUR	Campylobacter jejuni	2010	Spain
+GCA_033138305.2	PDS000046582	EUR	Campylobacter jejuni subsp. jejuni	2015	Spain
+GCA_033209195.1	PDS000249195	EUR	Campylobacter jejuni	2015-08-29	Switzerland
+GCA_033212095.1	-	NAM	Campylobacter jejuni	2018-01-04	USA: Pennsylvania
+GCA_033214115.1	-	NAM	Campylobacter jejuni	NULL	USA: Minnesota
+GCA_033225045.1	-	EUR	Campylobacter jejuni	2019	Denmark
+GCA_033230185.1	-	EUR	Campylobacter jejuni	2019	Denmark
+GCA_033233405.1	-	EUR	Campylobacter jejuni	2019	Denmark
+GCA_033243285.1	-	EUR	Campylobacter jejuni	2014	Finland
+GCA_033289085.1	-	EUR	Campylobacter jejuni	2017	Denmark
+GCA_033289825.1	-	EUR	Campylobacter jejuni	2017	Denmark
+GCA_033289985.1	-	EUR	Campylobacter jejuni	2017	Denmark
+GCA_033290225.1	-	EUR	Campylobacter jejuni	2017	Denmark
+GCA_033291705.1	PDS000146695	EUR	Campylobacter jejuni	2017	Denmark
+GCA_033291925.1	PDS000053524	EUR	Campylobacter jejuni	2017	Denmark
+GCA_033298015.1	PDS000146698	EUR	Campylobacter jejuni	2016	Denmark
+GCA_033298475.1	PDS000147249	EUR	Campylobacter jejuni	2016	Denmark
+GCA_033298675.1	-	EUR	Campylobacter jejuni	2016	Denmark
+GCA_033313545.1	PDS000146720	EUR	Campylobacter jejuni	2016	Denmark
+GCA_033322605.1	-	EUR	Campylobacter jejuni	2015	Denmark
+GCA_033386115.1	PDS000147222	EUR	Campylobacter jejuni	missing	Sweden
+GCA_033403975.1	-	EUR	Campylobacter jejuni	2019-10-01	Ireland
+GCA_033574275.1	-	EUR	Campylobacter jejuni	2010	Switzerland
+GCA_033576015.1	PDS000049582	EUR	Campylobacter jejuni	2017	Switzerland
+GCA_033607975.1	PDS000146203	EUR	Campylobacter jejuni	2015	Italy
+GCA_033668005.1	-	NAM	Campylobacter jejuni	NULL	USA
+GCA_034072365.1	PDS000180623	NAM	Campylobacter jejuni	2023	USA:SC
+GCA_036712035.1	-	NAM	Campylobacter jejuni	2024	USA
+GCA_037173425.1	PDS000022776	NAM	Campylobacter jejuni	2024	USA:TX
+GCA_037269385.1	-	NAM	Campylobacter jejuni	2024	USA:SC
+GCA_037660645.1	PDS000179930	EUR	Campylobacter jejuni	2015	United Kingdom
+GCA_037977125.1	-	NAM	Campylobacter jejuni	2022-07-11	USA:IN
+GCA_037979135.1	-	NAM	Campylobacter jejuni	2024	USA
+GCA_040360535.1	-	NAM	Campylobacter jejuni	2024	USA
+GCA_040897925.1	-	NAM	Campylobacter jejuni	2024	USA:SC
+GCA_040939575.1	PDS000236954	NAM	Campylobacter jejuni	2024	USA:CA
+GCA_041769965.1	-	NAM	Campylobacter jejuni	2024	USA:AL
+GCA_042202485.1	-	NAM	Campylobacter jejuni	2024	USA:TX
+GCA_043064515.1	PDS000201169	NAM	Campylobacter jejuni	2024	USA:AR
+GCA_044063795.1	-	EUR	Campylobacter jejuni	2020	Sweden
+GCA_044362885.1	-	EUR	Campylobacter jejuni	2020-01-01	Belgium: Brussels
+GCA_045070475.1	PDS000207531	EUR	Campylobacter jejuni	2021-08-13	United Kingdom
+GCA_045501025.1	-	NAM	Campylobacter jejuni	2024	USA
+GCA_046353525.1	-	NAM	Campylobacter jejuni	2024	USA
+GCA_046585475.1	-	NAM	Campylobacter jejuni	2024	USA:TX
+GCA_046610215.1	PDS000131320	NAM	Campylobacter jejuni	2022-07	USA:SC
+GCA_046998265.1	-	NAM	Campylobacter jejuni	2025	USA
+GCA_047040405.1	PDS000215682	EUR	Campylobacter jejuni	2021-08	United Kingdom: United Kingdom
+GCA_047050745.1	PDS000215072	EUR	Campylobacter jejuni	2022-07	United Kingdom: United Kingdom
+GCA_047052035.1	-	EUR	Campylobacter jejuni	2022-08	United Kingdom: United Kingdom
+GCA_047052375.1	PDS000021950	EUR	Campylobacter jejuni	2022-09	United Kingdom: United Kingdom
+GCA_047096395.1	PDS000231470	NAM	Campylobacter jejuni	2025	USA
+GCA_047105475.1	PDS000164508	EUR	Campylobacter jejuni	2024-09	United Kingdom: United Kingdom
+GCA_047110425.1	-	EUR	Campylobacter jejuni	2024-09	United Kingdom: United Kingdom
+GCA_047227485.1	PDS000215662	EUR	Campylobacter jejuni	2021-07	United Kingdom: United Kingdom
+GCA_047299085.1	-	EUR	Campylobacter jejuni	2021-06	United Kingdom: United Kingdom
+GCA_047320645.1	-	EUR	Campylobacter jejuni	2021-07	United Kingdom: United Kingdom
+GCA_047335465.1	PDS000216980	NAM	Campylobacter jejuni	2025	USA
+GCA_047456505.1	PDS000146394	NAM	Campylobacter jejuni	2024	USA
+GCA_047490135.1	-	EUR	Campylobacter jejuni	2021-06	United Kingdom: United Kingdom
+GCA_047549385.1	PDS000148117	EUR	Campylobacter jejuni	2023-05	United Kingdom: United Kingdom
+GCA_049001895.1	-	NAM	Campylobacter jejuni	2025	USA
+GCA_049838675.1	PDS000208522	NAM	Campylobacter jejuni	2025	USA:NJ
+GCA_050619195.1	PDS000252975	EUR	Campylobacter jejuni	2025-05	United Kingdom: United Kingdom
+GCA_050669275.1	-	NAM	Campylobacter jejuni	2025	USA
+GCA_050784285.1	-	EUR	Campylobacter jejuni	2014	Finland
+GCA_050856715.1	-	NAM	Campylobacter jejuni	2025	USA
+GCA_051176785.1	PDS000234764	NAM	Campylobacter jejuni	2025	USA:MS
+GCA_051202935.1	-	NAM	Campylobacter jejuni	2025-01	USA
+GCA_051261675.1	-	EUR	Campylobacter jejuni	2023-04-17	Italy
+GCA_051316865.1	-	NAM	Campylobacter jejuni	2025-01	USA
+GCA_051328105.1	PDS000234765	NAM	Campylobacter jejuni	2025-06	USA
+GCA_051462185.1	-	NAM	Campylobacter jejuni	2025	USA
+GCA_051466165.1	PDS000236100	NAM	Campylobacter jejuni	2025	USA
+GCA_051573285.1	-	NAM	Campylobacter jejuni	2025	USA
+GCA_052015435.1	PDS000238953	EUR	Campylobacter jejuni	2013	Germany
+GCA_052017465.1	-	EUR	Campylobacter jejuni	2016	Germany
+GCA_052409195.1	-	NAM	Campylobacter jejuni	2025	USA
+GCA_053437455.1	-	NAM	Campylobacter jejuni	2025	USA
+GCA_053909265.1	PDS000273177	EUR	Campylobacter jejuni	2024-03-18	Estonia
+GCA_054229745.1	PDS000168526	NAM	Campylobacter jejuni	2025	USA
+GCA_054348795.1	-	NAM	Campylobacter jejuni	2025	USA
+GCA_054372505.1	PDS000022407	NAM	Campylobacter jejuni	2025	USA
+GCA_054582835.1	-	NAM	Campylobacter jejuni	2026	USA
+GCA_054897205.1	-	EUR	Campylobacter jejuni	2026-01	United Kingdom: United Kingdom
+GCA_054910045.1	-	NAM	Campylobacter jejuni	2026	USA
+GCA_054939755.1	PDS000260870	NAM	Campylobacter jejuni	2026	USA
+GCA_055061565.1	-	NAM	Campylobacter jejuni	2026	USA:NJ
+GCA_055629635.1	-	NAM	Campylobacter jejuni	2026	USA
+GCA_055735905.1	-	NAM	Campylobacter jejuni	2026-02-03	USA
+GCA_056474425.1	-	EUR	Campylobacter jejuni	2024	Switzerland: Zurich
+GCA_056599395.1	PDS000260774	EUR	Campylobacter jejuni	2006	Switzerland
+GCA_056625955.1	-	NAM	Campylobacter jejuni	2026	USA
+GCA_056919435.1	PDS000262056	NAM	Campylobacter jejuni	2026	USA
+GCA_057156165.1	PDS000172724	NAM	Campylobacter jejuni	2026	USA
+GCA_058384355.1	PDS000267192	NAM	Campylobacter jejuni	2026-06-10	USA
+GCA_059539195.1	PDS000021304	NAM	Campylobacter jejuni	2026	USA
+GCA_060092655.1	PDS000187930	NAM	Campylobacter jejuni	2026	USA
+GCA_060319085.1	-	NAM	Campylobacter jejuni	2026	USA
+GCA_060401095.1	PDS000272501	EUR	Campylobacter jejuni	2018	Finland
+GCA_060401595.1	-	EUR	Campylobacter jejuni	2016	Finland
+GCA_060403315.1	PDS000272517	EUR	Campylobacter jejuni	2014	Finland
+GCA_060544925.1	PDS000272983	NAM	Campylobacter jejuni	2026	USA
+GCA_060779075.1	-	NAM	Campylobacter jejuni	2020-03-05	Canada
+GCA_060782725.1	PDS000096965	NAM	Campylobacter jejuni	2021-03-08	Canada
+GCA_061391025.1	-	NAM	Campylobacter jejuni	2026-06-12	USA:IA
+GCA_062046514.1	-	NAM	Campylobacter jejuni	2026	USA
+GCA_062046843.1	-	NAM	Campylobacter jejuni	2026	USA
+GCA_062078401.1	PDS000046627	NAM	Campylobacter jejuni	2026	USA
+GCA_062091444.1	-	NAM	Campylobacter jejuni	2026	USA
+GCA_062122947.1	-	NAM	Campylobacter jejuni	2026	USA:WA
+GCA_977908265.1	-	EUR	Campylobacter jejuni	2024-08-21	France
+GCA_977910915.1	-	EUR	Campylobacter jejuni	2024-05-10	France
+GCA_977914125.1	PDS000254443	EUR	Campylobacter jejuni	2024-08-09	France
+GCA_977914915.1	-	EUR	Campylobacter jejuni	2024-06-07	France
+GCA_977915085.1	-	EUR	Campylobacter jejuni	2024-11-15	France
+GCA_977915795.1	PDS000220329	EUR	Campylobacter jejuni	2024-11-13	France
+GCA_977918485.1	-	EUR	Campylobacter jejuni	2024-05-31	France
+GCA_990133922.1	PDS000048779	EUR	Campylobacter jejuni	2022-01-01	Portugal
+GCA_990134010.1	PDS000049267	EUR	Campylobacter jejuni	2023-01-01	Portugal
+GCA_990134024.1	PDS000146324	EUR	Campylobacter jejuni	2023-01-01	Portugal
+GCA_990134341.1	PDS000281821	EUR	Campylobacter jejuni	2022-01-01	Portugal
+GCA_990134524.1	-	EUR	Campylobacter jejuni	2020-01-01	France
+GCA_990134710.1	-	EUR	Campylobacter jejuni	2020-01-01	France

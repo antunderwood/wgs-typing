@@ -1,0 +1,13 @@
+x	y	shared_sites	poly_x	poly_y	poly_x_mono_y	share_of_poly_x_mono_in_y	poly_x_absent_y
+pneu_north.cassite	pneu_north2.cassite	6769520	150074	143225	44919	0.2993	2701
+pneu_north.cassite	pneu_world.cassite	6672096	150754	187046	43305	0.2873	2021
+pneu_north.cassite	pneu_south.cassite	6639665	150894	202216	43844	0.2906	1881
+pneu_north2.cassite	pneu_north.cassite	6769520	143225	150074	38070	0.2658	2724
+pneu_north2.cassite	pneu_world.cassite	6722112	143803	187006	39520	0.2748	2146
+pneu_north2.cassite	pneu_south.cassite	6674673	143815	202028	39020	0.2713	2134
+pneu_world.cassite	pneu_north.cassite	6672096	187046	150754	79597	0.4255	9075
+pneu_world.cassite	pneu_north2.cassite	6722112	187006	143803	82723	0.4424	9115
+pneu_world.cassite	pneu_south.cassite	7725102	192864	209616	46944	0.2434	3257
+pneu_south.cassite	pneu_north.cassite	6639665	202216	150894	95166	0.4706	16569
+pneu_south.cassite	pneu_north2.cassite	6674673	202028	143815	97233	0.4813	16757
+pneu_south.cassite	pneu_world.cassite	7725102	209616	192864	63696	0.3039	9169

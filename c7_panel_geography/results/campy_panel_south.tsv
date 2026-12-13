@@ -1,0 +1,401 @@
+asm_acc	pds_acc	region	scientific_name	collection_date	geo_loc_name
+GCA_000686305.1	-	EAS	Campylobacter jejuni 30318	NULL	Viet Nam
+GCA_000686405.1	-	SAS	Campylobacter jejuni K1	NULL	Pakistan
+GCA_001299595.1	PDS000000149	SSA	Campylobacter jejuni subsp. jejuni	1994	South Africa: Cape Town
+GCA_001420485.1	-	EAS	Campylobacter jejuni	2011-06-01	Malaysia: Selangor
+GCA_001547605.1	-	EAS	Campylobacter jejuni	2003-07	China: Beijing
+GCA_003048115.1	PDS000161674	SAS	Campylobacter jejuni	2007	Bangladesh: Bhola
+GCA_003048165.1	PDS000083256	SAS	Campylobacter jejuni	2006	Bangladesh: Dhaka
+GCA_005076585.1	PDS000022302	MENA	Campylobacter jejuni	NULL	Lebanon
+GCA_009267805.1	-	MENA	Campylobacter jejuni	2007-02-22	Israel
+GCA_010361405.2	PDS000055187	LAM	Campylobacter jejuni	2019-05-07	Chile
+GCA_012923665.1	-	LAM	Campylobacter jejuni	2019-04-09	Chile
+GCA_012975045.1	PDS000257621	LAM	Campylobacter jejuni	2018-09-10	Chile
+GCA_013290205.1	-	SAS	Campylobacter jejuni	NULL	Pakistan
+GCA_013290225.1	PDS000064208	SAS	Campylobacter jejuni	NULL	Pakistan
+GCA_013290325.1	PDS000146365	SAS	Campylobacter jejuni	NULL	Bangladesh
+GCA_013290515.1	-	SAS	Campylobacter jejuni	NULL	Pakistan
+GCA_013290685.1	PDS000064217	SAS	Campylobacter jejuni	NULL	Pakistan
+GCA_013290825.1	-	SAS	Campylobacter jejuni	NULL	Pakistan
+GCA_013290835.1	-	SAS	Campylobacter jejuni	NULL	Pakistan
+GCA_013290875.1	-	SAS	Campylobacter jejuni	NULL	Bangladesh
+GCA_013290935.1	-	SAS	Campylobacter jejuni	NULL	Bangladesh
+GCA_013290945.1	-	SAS	Campylobacter jejuni	NULL	Bangladesh
+GCA_013290975.1	-	SAS	Campylobacter jejuni	NULL	Bangladesh
+GCA_013290985.1	-	SAS	Campylobacter jejuni	NULL	Bangladesh
+GCA_013290995.1	-	SAS	Campylobacter jejuni	NULL	Bangladesh
+GCA_013291075.1	-	SAS	Campylobacter jejuni	NULL	India
+GCA_013291145.1	-	SAS	Campylobacter jejuni	NULL	India
+GCA_013291175.1	-	SAS	Campylobacter jejuni	NULL	India
+GCA_013291225.1	-	SAS	Campylobacter jejuni	NULL	India
+GCA_013291395.1	-	SAS	Campylobacter jejuni	NULL	India
+GCA_013291405.1	-	SAS	Campylobacter jejuni	NULL	India
+GCA_013291605.1	PDS000234027	SSA	Campylobacter jejuni	NULL	Kenya
+GCA_013291635.1	-	SSA	Campylobacter jejuni	NULL	Kenya
+GCA_013291705.1	-	SSA	Campylobacter jejuni	NULL	Kenya
+GCA_013291775.1	-	SSA	Campylobacter jejuni	NULL	Kenya
+GCA_013291885.1	-	SSA	Campylobacter jejuni	NULL	Kenya
+GCA_013292175.1	-	SSA	Campylobacter jejuni	NULL	Mali
+GCA_013292325.1	-	SSA	Campylobacter jejuni	NULL	Mali
+GCA_013292355.1	-	SSA	Campylobacter jejuni	NULL	Mali
+GCA_013292375.1	-	SSA	Campylobacter jejuni	NULL	Mali
+GCA_013292405.1	-	SSA	Campylobacter jejuni	NULL	Mali
+GCA_013292485.1	-	SSA	Campylobacter jejuni	NULL	Mali
+GCA_013292555.1	PDS000064224	SSA	Campylobacter jejuni	NULL	Mali
+GCA_013292655.1	-	SSA	Campylobacter jejuni	NULL	Gambia
+GCA_013292675.1	-	SSA	Campylobacter jejuni	NULL	Gambia
+GCA_013292905.1	PDS000064214	SSA	Campylobacter jejuni	NULL	Gambia
+GCA_013292995.1	-	SSA	Campylobacter jejuni	NULL	Gambia
+GCA_013293005.1	-	SSA	Campylobacter jejuni	NULL	Gambia
+GCA_013293075.1	-	SSA	Campylobacter jejuni	NULL	Gambia
+GCA_013293115.1	-	SSA	Campylobacter jejuni	NULL	Gambia
+GCA_013293175.1	-	SSA	Campylobacter jejuni	NULL	Gambia
+GCA_013293195.1	-	SSA	Campylobacter jejuni	NULL	Gambia
+GCA_013293595.1	-	SAS	Campylobacter jejuni	NULL	India
+GCA_014617815.1	-	OCE	Campylobacter jejuni	2018	Australia: VIC
+GCA_014618395.1	-	OCE	Campylobacter jejuni	2018	Australia: WA
+GCA_014618715.1	PDS000153799	OCE	Campylobacter jejuni	2018	Australia: TAS
+GCA_014618795.1	-	OCE	Campylobacter jejuni	2018	Australia: NSW
+GCA_014620315.1	-	OCE	Campylobacter jejuni	2018	Australia: WA
+GCA_019603655.1	-	OCE	Campylobacter jejuni	2018-03-23	New Zealand
+GCA_019606675.1	PDS000094786	OCE	Campylobacter jejuni	2019-02-22	New Zealand
+GCA_019610575.1	PDS000254187	OCE	Campylobacter jejuni	2018-04-20	New Zealand
+GCA_019611055.1	-	OCE	Campylobacter jejuni	2018-04-13	New Zealand
+GCA_019611535.1	-	OCE	Campylobacter jejuni	2019-01-18	New Zealand
+GCA_019611835.1	PDS000094688	OCE	Campylobacter jejuni	2019-01-04	New Zealand
+GCA_019612115.1	-	OCE	Campylobacter jejuni	2018-12-28	New Zealand
+GCA_019612275.1	-	OCE	Campylobacter jejuni	2018-12-21	New Zealand
+GCA_019612535.1	PDS000094845	OCE	Campylobacter jejuni	2018-12-21	New Zealand
+GCA_019613915.1	-	OCE	Campylobacter jejuni	2018-12-04	New Zealand
+GCA_019615275.1	-	OCE	Campylobacter jejuni	2018-12-14	New Zealand
+GCA_019615405.1	-	OCE	Campylobacter jejuni	2018-12-13	New Zealand
+GCA_019616585.1	-	OCE	Campylobacter jejuni	2018-12-28	New Zealand
+GCA_019617265.1	PDS000094832	OCE	Campylobacter jejuni	2018-11-21	New Zealand
+GCA_019619045.1	PDS000094801	OCE	Campylobacter jejuni	2018-11-02	New Zealand
+GCA_019619665.1	-	OCE	Campylobacter jejuni	2018-10-26	New Zealand
+GCA_019620295.1	-	OCE	Campylobacter jejuni	2018-10-19	New Zealand
+GCA_019620615.1	-	OCE	Campylobacter jejuni	2018-10-19	New Zealand
+GCA_019621285.1	-	OCE	Campylobacter jejuni	2018-10-12	New Zealand
+GCA_019624025.1	-	OCE	Campylobacter jejuni	2018-08-08	New Zealand
+GCA_019624565.1	-	OCE	Campylobacter jejuni	2018-07-13	New Zealand
+GCA_019625175.1	-	OCE	Campylobacter jejuni	2018-06-15	New Zealand
+GCA_019625665.1	PDS000094794	OCE	Campylobacter jejuni	2018-05-18	New Zealand
+GCA_019625725.1	-	OCE	Campylobacter jejuni	2018-05-18	New Zealand
+GCA_019626045.1	-	OCE	Campylobacter jejuni	2018-05-14	New Zealand
+GCA_019626085.1	-	OCE	Campylobacter jejuni	2018-05-11	New Zealand
+GCA_019626665.1	-	OCE	Campylobacter jejuni	2018-09-14	New Zealand
+GCA_019627355.1	PDS000094748	OCE	Campylobacter jejuni	2018-08-31	New Zealand
+GCA_019629125.1	PDS000094837	OCE	Campylobacter jejuni	2018-07-18	New Zealand
+GCA_019629885.1	-	OCE	Campylobacter jejuni	2018-07-06	New Zealand
+GCA_019631005.1	PDS000150515	OCE	Campylobacter jejuni	2018-06-15	New Zealand
+GCA_019631795.1	PDS000094812	OCE	Campylobacter jejuni	2018-06-01	New Zealand
+GCA_020707595.1	PDS000104398	LAM	Campylobacter jejuni	2019	Peru: Lima
+GCA_020710585.1	PDS000098208	LAM	Campylobacter jejuni	2011	Peru: Lima
+GCA_020711155.1	PDS000104397	LAM	Campylobacter jejuni	2014	Peru: Lima
+GCA_021660275.1	-	LAM	Campylobacter jejuni	NULL	Ecuador:Pichincha
+GCA_021661115.1	PDS000103445	LAM	Campylobacter jejuni	NULL	Ecuador:Pichincha
+GCA_021664005.1	-	LAM	Campylobacter jejuni	NULL	Ecuador:Pichincha
+GCA_021664275.1	-	LAM	Campylobacter jejuni	NULL	Ecuador:Pichincha
+GCA_021889855.1	PDS000104067	LAM	Campylobacter jejuni	2019	Peru:Junin
+GCA_022128205.1	PDS000104402	LAM	Campylobacter jejuni	2017	Peru:Lima
+GCA_022134035.1	PDS000104382	LAM	Campylobacter jejuni	2011	Peru:Lima
+GCA_023503105.1	-	SAS	Campylobacter jejuni	2013	Bhutan
+GCA_023503125.1	PDS000052401	SAS	Campylobacter jejuni	2001	Nepal: Ciwec
+GCA_024073305.1	PDS000152202	MENA	Campylobacter jejuni	2019-01-13	Israel: Chaim Sheba Medical Center, Tal Hashomer, Ramat Gan
+GCA_024181005.1	PDS000150551	EAS	Campylobacter jejuni	2017-08-04	South Korea
+GCA_024345145.1	-	EAS	Campylobacter jejuni	2019-12-06	Japan:Toyama
+GCA_026200075.1	PDS000123478	EAS	Campylobacter jejuni	2017-07-17	South Korea
+GCA_029222985.1	PDS000162132	MENA	Campylobacter jejuni	2019	Turkey: Kayseri
+GCA_030076545.1	PDS000147568	EAS	Campylobacter jejuni	2017-06-29	China: Jiangsu
+GCA_030129625.1	-	LAM	Campylobacter jejuni	2021-10-13	Chile: Valdivia
+GCA_030129715.1	-	LAM	Campylobacter jejuni	2021-09-28	Chile: Valdivia
+GCA_030339055.1	PDS000017654	LAM	Campylobacter jejuni	NULL	Brazil
+GCA_030930595.1	PDS000157047	SAS	Campylobacter jejuni	2010	Bangladesh: Dhaka
+GCA_030930695.1	-	SAS	Campylobacter jejuni	2007	Bangladesh: Dhaka
+GCA_030930735.1	PDS000157046	SAS	Campylobacter jejuni	2006	Bangladesh: Dhaka
+GCA_031791515.1	-	OCE	Campylobacter jejuni	2018	Australia: QLD
+GCA_032219005.1	-	EAS	Campylobacter jejuni	2017	Taiwan
+GCA_032402085.1	-	OCE	Campylobacter jejuni	2018	Australia: VIC
+GCA_032404705.1	PDS000153784	OCE	Campylobacter jejuni	2018	Australia: NSW
+GCA_032405005.1	PDS000071686	OCE	Campylobacter jejuni	2018	Australia: NSW
+GCA_032405085.1	-	OCE	Campylobacter jejuni	2018	Australia: NSW
+GCA_032406125.1	-	OCE	Campylobacter jejuni	2018	Australia: QLD
+GCA_032407805.1	PDS000071657	OCE	Campylobacter jejuni	2018	Australia: NSW
+GCA_032408185.1	PDS000153793	OCE	Campylobacter jejuni	2019	Australia: NSW
+GCA_032408305.1	-	OCE	Campylobacter jejuni	2018	Australia: VIC
+GCA_032409015.1	PDS000071661	OCE	Campylobacter jejuni	2018	Australia: QLD
+GCA_032652605.1	-	SSA	Campylobacter jejuni	2013-11-14	Kenya: Western Kenya
+GCA_032652885.1	-	SSA	Campylobacter jejuni	2007-05-24	Kenya: Nairobi
+GCA_032652925.1	-	SSA	Campylobacter jejuni	NULL	Kenya: Nairobi
+GCA_032716485.1	PDS000162164	SSA	Campylobacter jejuni	2008-05-07	Kenya: Nairobi
+GCA_032716505.1	PDS000162174	SSA	Campylobacter jejuni	2013-12-09	Kenya: Nairobi
+GCA_032716585.1	PDS000064222	SSA	Campylobacter jejuni	2007-07-03	Kenya: Nairobi
+GCA_032716655.1	-	SSA	Campylobacter jejuni	NULL	Kenya: Nairobi
+GCA_032716905.1	PDS000162163	SSA	Campylobacter jejuni	2009-03-18	Kenya: Nairobi
+GCA_032717325.1	PDS000162146	SSA	Campylobacter jejuni	2017-05-15	Tanzania: Moshi
+GCA_032717385.1	PDS000162147	SSA	Campylobacter jejuni	2017-05-15	Tanzania: Moshi
+GCA_032717475.1	-	SSA	Campylobacter jejuni	2016-01-27	Kenya: Western Kenya
+GCA_032717585.1	PDS000162144	SSA	Campylobacter jejuni	2017-05-22	Tanzania: Moshi
+GCA_032718005.1	PDS000162137	SSA	Campylobacter jejuni	2017-06-28	Tanzania: Moshi
+GCA_032718385.1	-	SSA	Campylobacter jejuni	2014-03-10	Kenya: Western Kenya
+GCA_032718435.1	-	SSA	Campylobacter jejuni	2010-06-08	Kenya: Western Kenya
+GCA_032718505.1	-	SSA	Campylobacter jejuni	2009-03-13	Kenya: Nairobi
+GCA_032718715.1	PDS000162168	SSA	Campylobacter jejuni	2016-10-10	Tanzania: Arusha
+GCA_032718825.1	PDS000162134	SSA	Campylobacter jejuni	2017-06-28	Tanzania: Moshi
+GCA_032718975.1	PDS000162178	SSA	Campylobacter jejuni	2017-07-03	Tanzania: Moshi
+GCA_032719035.1	PDS000162176	SSA	Campylobacter jejuni	2017-07-03	Tanzania: Moshi
+GCA_032719505.1	-	SSA	Campylobacter jejuni	2016-10-17	Tanzania: Arusha
+GCA_032719635.1	-	SSA	Campylobacter jejuni	2016-10-24	Tanzania: Arusha
+GCA_032719715.1	-	SSA	Campylobacter jejuni	2016-11-14	Tanzania: Arusha
+GCA_032724495.1	-	MENA	Campylobacter jejuni	2017-01-08	Turkey
+GCA_032724695.1	-	MENA	Campylobacter jejuni	2017-01-08	Turkey
+GCA_032725555.1	-	MENA	Campylobacter jejuni	2017-01-08	Turkey
+GCA_032756435.1	PDS000153585	LAM	Campylobacter jejuni	2022-03-10	Peru:Loreto
+GCA_032797225.1	PDS000147994	CAS	Campylobacter jejuni	2020-07-06	Georgia: Tbilisi
+GCA_032797265.1	-	CAS	Campylobacter jejuni	2021-05-13	Georgia: Tbilisi
+GCA_032797285.1	-	CAS	Campylobacter jejuni	2021-03-05	Georgia: Tbilisi
+GCA_032797325.1	PDS000258598	CAS	Campylobacter jejuni	2020-07-03	Georgia: Tbilisi
+GCA_032797345.1	-	CAS	Campylobacter jejuni	2020-08-20	Georgia: Tbilisi
+GCA_032797365.1	-	CAS	Campylobacter jejuni	2021-02-11	Georgia: Tbilisi
+GCA_032797405.1	-	CAS	Campylobacter jejuni	2021-01-11	Georgia: Tbilisi
+GCA_032797425.1	-	CAS	Campylobacter jejuni	2020-07-17	Georgia: Tbilisi
+GCA_032797435.1	-	CAS	Campylobacter jejuni	2021-02-23	Georgia: Tbilisi
+GCA_032797465.1	-	CAS	Campylobacter jejuni	2021-06-08	Georgia: Tbilisi
+GCA_032797485.1	-	CAS	Campylobacter jejuni	2020-07-08	Georgia: Tbilisi
+GCA_032797505.1	-	CAS	Campylobacter jejuni	2021-06-16	Georgia: Tbilisi
+GCA_032797565.1	PDS000150439	CAS	Campylobacter jejuni	2021-07-30	Georgia: Tbilisi
+GCA_032797625.1	-	CAS	Campylobacter jejuni	2021-02-26	Georgia: Tbilisi
+GCA_032797705.1	-	CAS	Campylobacter jejuni	2021-04-01	Georgia: Tbilisi
+GCA_032797925.1	-	CAS	Campylobacter jejuni	2021-04-07	Georgia: Tbilisi
+GCA_032797945.1	-	CAS	Campylobacter jejuni	2021-04-15	Georgia: Tbilisi
+GCA_032798045.1	PDS000150426	CAS	Campylobacter jejuni	2021-06-17	Georgia: Tbilisi
+GCA_032798185.1	PDS000150418	CAS	Campylobacter jejuni	2020-09-29	Georgia: Tbilisi
+GCA_032823415.1	PDS000146823	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032823435.1	PDS000044797	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032823455.1	PDS000149948	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032823655.1	PDS000149952	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032823675.1	PDS000147070	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032823755.1	PDS000044794	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032823795.1	PDS000044759	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032823815.1	-	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032823855.1	-	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032823895.1	-	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032823975.1	PDS000044767	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032823995.1	PDS000021527	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824035.1	-	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824075.1	PDS000227813	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824095.1	PDS000147596	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824115.1	PDS000146322	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824175.1	PDS000049523	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824225.1	PDS000022711	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824245.1	PDS000049228	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824255.1	PDS000281761	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824285.1	PDS000048785	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824305.1	-	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824375.1	PDS000048712	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824415.1	PDS000146995	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824435.1	PDS000270185	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824455.1	PDS000254447	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824475.1	-	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824495.1	PDS000046580	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824515.1	-	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824535.1	PDS000039046	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824575.1	PDS000021968	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824595.1	PDS000149915	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824635.1	PDS000281813	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824655.1	PDS000036878	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824735.1	PDS000022594	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824815.1	PDS000048796	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824855.1	PDS000149913	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824875.1	-	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824915.1	PDS000044741	MENA	Campylobacter jejuni	2017	Egypt: Cairo
+GCA_032824935.1	PDS000146956	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032824975.1	PDS000046577	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032825235.1	PDS000149949	MENA	Campylobacter jejuni	2018	Egypt: Cairo
+GCA_032956695.1	PDS000146402	EAS	Campylobacter jejuni	2022	Taiwan
+GCA_032959105.1	-	EAS	Campylobacter jejuni	2022	Taiwan
+GCA_032959805.1	-	EAS	Campylobacter jejuni	2022	Taiwan
+GCA_033041395.1	PDS000164266	LAM	Campylobacter jejuni	2021	Chile
+GCA_033041535.1	-	LAM	Campylobacter jejuni	2020	Chile
+GCA_033041705.1	PDS000164279	LAM	Campylobacter jejuni	2020	Chile
+GCA_033041875.1	-	LAM	Campylobacter jejuni	2020	Chile
+GCA_033042915.1	-	LAM	Campylobacter jejuni	2021	Chile
+GCA_033043075.1	-	LAM	Campylobacter jejuni	2020	Chile
+GCA_033062275.1	PDS000147483	OCE	Campylobacter jejuni	2016	Australia
+GCA_033062615.1	-	OCE	Campylobacter jejuni	2016	Australia
+GCA_033063775.1	-	OCE	Campylobacter jejuni	2016	Australia
+GCA_033064835.1	PDS000147646	OCE	Campylobacter jejuni	2016	Australia
+GCA_033096705.1	-	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033096905.1	-	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033097025.1	PDS000049959	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033097065.1	-	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033097185.1	-	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033097265.1	-	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033128465.1	PDS000049335	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033128825.1	-	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033129365.1	-	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033129685.1	-	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033129965.1	-	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033129985.1	PDS000147422	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033130005.1	-	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033171185.1	PDS000149938	LAM	Campylobacter jejuni	2013	Peru:Iquitos
+GCA_033173445.1	PDS000149935	SSA	Campylobacter jejuni	2016-07-16	Botswana
+GCA_033173665.1	PDS000149946	SSA	Campylobacter jejuni	2015-01-06	Botswana
+GCA_033173765.1	PDS000149907	SSA	Campylobacter jejuni	2015-01-06	Botswana
+GCA_033174105.1	PDS000149953	SSA	Campylobacter jejuni	2016-04-06	Botswana
+GCA_033218935.1	-	LAM	Campylobacter jejuni	2013	Peru:Iquitos
+GCA_033240425.1	PDS000151038	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033240795.1	PDS000151044	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033241295.1	PDS000151031	SAS	Campylobacter jejuni	2019	India:Kolkata
+GCA_033241335.1	PDS000147514	OCE	Campylobacter jejuni	2019	Australia: NSW
+GCA_033510775.1	PDS000152536	EAS	Campylobacter jejuni	2018	Taiwan
+GCA_033510995.1	PDS000152547	EAS	Campylobacter jejuni	2018	Taiwan
+GCA_033511535.1	-	EAS	Campylobacter jejuni	2018	Taiwan
+GCA_033512835.1	PDS000146463	EAS	Campylobacter jejuni	2019	Taiwan
+GCA_033586275.1	-	OCE	Campylobacter jejuni	2017	Australia: QLD
+GCA_033587195.1	-	OCE	Campylobacter jejuni	2018	Australia: QLD
+GCA_033589355.1	-	OCE	Campylobacter jejuni	2018	Australia: VIC
+GCA_033595635.1	PDS000147583	OCE	Campylobacter jejuni	2017	Australia: NSW
+GCA_033597495.1	-	OCE	Campylobacter jejuni	2017	Australia: NSW
+GCA_033601535.1	PDS000153779	OCE	Campylobacter jejuni	2017	Australia: QLD
+GCA_033603235.1	PDS000146429	OCE	Campylobacter jejuni	2017	Australia: QLD
+GCA_033603715.1	PDS000146342	OCE	Campylobacter jejuni	2017	Australia: QLD
+GCA_033737155.1	PDS000145443	SSA	Campylobacter jejuni	2021	Ethiopia
+GCA_034673945.1	-	OCE	Campylobacter jejuni	2017	Australia: NSW
+GCA_034869905.1	-	LAM	Campylobacter jejuni	2022-12-15	Peru:Loreto
+GCA_036578185.1	PDS000164872	SAS	Campylobacter jejuni	2021	Bangladesh: Dhaka
+GCA_036578265.1	PDS000162143	SAS	Campylobacter jejuni	2021	Bangladesh: Dhaka
+GCA_037006245.1	PDS000238694	EAS	Campylobacter jejuni	2022	Thailand: Nakhon Si Thamarat
+GCA_037084465.1	-	EAS	Campylobacter jejuni	2017-11-02	Viet Nam
+GCA_037084605.1	-	EAS	Campylobacter jejuni	2017-10-09	Viet Nam
+GCA_037084765.1	-	EAS	Campylobacter jejuni	2017-10-09	Viet Nam
+GCA_037086945.1	-	EAS	Campylobacter jejuni	2017-01-12	Viet Nam
+GCA_037592355.1	PDS000179793	EAS	Campylobacter jejuni	2023-02-16	South Korea
+GCA_038181295.1	PDS000180953	LAM	Campylobacter jejuni	2017	Colombia: Cundinamarca
+GCA_038440915.1	PDS000181257	EAS	Campylobacter jejuni	2022-06	China: Jingzhou
+GCA_040188235.1	-	EAS	Campylobacter jejuni	2022	China
+GCA_042688065.1	-	SAS	Campylobacter jejuni	2023-09	Bangladesh: Chattogram
+GCA_042989875.1	PDS000180885	LAM	Campylobacter jejuni	2017	Brazil
+GCA_042990475.1	PDS000049099	LAM	Campylobacter jejuni	2017	Brazil
+GCA_042991575.1	-	LAM	Campylobacter jejuni	2018	Brazil
+GCA_042992135.1	PDS000180884	LAM	Campylobacter jejuni	2018	Brazil
+GCA_042992355.1	PDS000180859	LAM	Campylobacter jejuni	2017	Brazil
+GCA_042998355.1	PDS000180860	LAM	Campylobacter jejuni	2018	Brazil
+GCA_043196295.1	PDS000252043	MENA	Campylobacter jejuni	2023	United Arab Emirates
+GCA_043206335.1	PDS000188640	MENA	Campylobacter jejuni	2023	United Arab Emirates
+GCA_043206395.1	PDS000188652	MENA	Campylobacter jejuni	2023	United Arab Emirates
+GCA_043659015.1	-	LAM	Campylobacter jejuni	2022-02-21	Peru:Lima
+GCA_043946515.1	-	LAM	Campylobacter jejuni	2011-03-01	Peru:Loreto
+GCA_044771385.1	-	LAM	Campylobacter jejuni	2013-09-27	Peru:Loreto
+GCA_044771465.1	-	LAM	Campylobacter jejuni	2013-01-14	Peru:Loreto
+GCA_044771565.1	-	LAM	Campylobacter jejuni	2012-10-26	Peru:Loreto
+GCA_044771585.1	-	LAM	Campylobacter jejuni	2012-12-03	Peru:Loreto
+GCA_044771605.1	-	LAM	Campylobacter jejuni	2012-10-23	Peru:Loreto
+GCA_044771625.1	-	LAM	Campylobacter jejuni	2012-10-22	Peru:Loreto
+GCA_044771685.1	-	LAM	Campylobacter jejuni	2012-09-18	Peru:Loreto
+GCA_044771725.1	-	LAM	Campylobacter jejuni	2012-08-07	Peru:Loreto
+GCA_044771765.1	-	LAM	Campylobacter jejuni	2012-06-01	Peru:Loreto
+GCA_044771845.1	-	LAM	Campylobacter jejuni	2012-04-24	Peru:Loreto
+GCA_044772065.1	-	LAM	Campylobacter jejuni	2011-03-21	Peru:Loreto
+GCA_044772075.1	-	LAM	Campylobacter jejuni	2011-04-29	Peru:Loreto
+GCA_045172125.1	-	LAM	Campylobacter jejuni	2011	Brazil
+GCA_045172305.1	PDS000180866	LAM	Campylobacter jejuni	2017	Brazil
+GCA_047175105.1	-	EAS	Campylobacter jejuni	2016	China:Beijing
+GCA_047175805.1	-	EAS	Campylobacter jejuni	2017	China:Beijing
+GCA_047176285.1	-	EAS	Campylobacter jejuni	2017	China:Beijing
+GCA_047177265.1	-	EAS	Campylobacter jejuni	2017	China:Beijing
+GCA_047177645.1	-	EAS	Campylobacter jejuni	2019	China:Beijing
+GCA_047178245.1	-	EAS	Campylobacter jejuni	2019	China:Beijing
+GCA_047178345.1	-	EAS	Campylobacter jejuni	2019	China:Beijing
+GCA_047178485.1	PDS000216470	EAS	Campylobacter jejuni	2019	China:Beijing
+GCA_047182085.1	-	EAS	Campylobacter jejuni	2018	China:Beijing
+GCA_047182485.1	-	EAS	Campylobacter jejuni	2018	China:Beijing
+GCA_047182945.1	-	EAS	Campylobacter jejuni	2021	China:Beijing
+GCA_047185265.1	PDS000216572	EAS	Campylobacter jejuni	2020	China:Beijing
+GCA_047185625.1	-	EAS	Campylobacter jejuni	2020	China:Beijing
+GCA_047185705.1	PDS000216531	EAS	Campylobacter jejuni	2020	China:Beijing
+GCA_047186665.1	PDS000216544	EAS	Campylobacter jejuni	2020	China:Beijing
+GCA_047186925.1	-	EAS	Campylobacter jejuni	2019	China:Beijing
+GCA_047190345.1	-	EAS	Campylobacter jejuni	2023	China:Beijing
+GCA_047192905.1	-	EAS	Campylobacter jejuni	2023	China:Beijing
+GCA_047194305.1	-	EAS	Campylobacter jejuni	2022	China:Beijing
+GCA_047195245.1	-	EAS	Campylobacter jejuni	2022	China:Beijing
+GCA_047196125.1	-	EAS	Campylobacter jejuni	2022	China:Beijing
+GCA_049083115.1	-	OCE	Campylobacter jejuni	2022-05-31	Australia
+GCA_050958085.1	-	SAS	Campylobacter jejuni	2024-01-09	Sri Lanka:Western Province
+GCA_050958385.1	-	SAS	Campylobacter jejuni	2023-12-14	Sri Lanka:Western Province
+GCA_050958425.1	PDS000233930	SAS	Campylobacter jejuni	2024-01-17	Sri Lanka:North Western Province
+GCA_050959065.1	-	SAS	Campylobacter jejuni	2023-11-28	Sri Lanka:North Western Province
+GCA_050959145.1	-	SAS	Campylobacter jejuni	2022-03-16	India:Vadodara
+GCA_050959985.1	-	SAS	Campylobacter jejuni	2022-01-31	India:Surat
+GCA_050960465.1	-	SAS	Campylobacter jejuni	2022-01-18	India:Morbi
+GCA_050961595.1	-	SAS	Campylobacter jejuni	2021-09-18	Bangladesh:Dhaka
+GCA_050962045.1	PDS000233878	SAS	Campylobacter jejuni	2023-02-28	Bangladesh:Chattogram
+GCA_050962085.1	PDS000233898	SAS	Campylobacter jejuni	2023-02-23	Bangladesh:Chattogram
+GCA_050962525.1	-	SAS	Campylobacter jejuni	2023-07-06	Bangladesh:Chattogram
+GCA_050962765.1	PDS000233957	SAS	Campylobacter jejuni	2023-05-31	Bangladesh:Chattogram
+GCA_050964085.1	-	SAS	Campylobacter jejuni	2021-11-22	Bangladesh:Chattogram
+GCA_050965885.1	-	EAS	Campylobacter jejuni	2022-03-04	Viet Nam: Quang Ninh
+GCA_050968125.1	-	EAS	Campylobacter jejuni	2021-11-23	Viet Nam: Ha Noi
+GCA_050970435.1	-	EAS	Campylobacter jejuni	2022-02-18	Viet Nam: Bac Giang
+GCA_050971205.1	-	EAS	Campylobacter jejuni	2022-03-10	Viet Nam: Bac Giang
+GCA_051854025.1	-	OCE	Campylobacter jejuni	2019-12-15	New Zealand: North Island
+GCA_053374355.1	PDS000021278	SAS	Campylobacter jejuni	2015-06-17	India: Hyderabad
+GCA_053374395.1	PDS000246750	SAS	Campylobacter jejuni	2015-06-19	India: Hyderabad
+GCA_053856665.1	-	EAS	Campylobacter jejuni	2020	Japan
+GCA_053870365.1	PDS000153795	EAS	Campylobacter jejuni	2022	Japan:Tokyo
+GCA_053870965.1	-	EAS	Campylobacter jejuni	2018	Japan:Tokyo
+GCA_053902185.1	-	EAS	Campylobacter jejuni	2019	China: Jiangsu
+GCA_054515515.1	-	SAS	Campylobacter jejuni	2024-08-26	India: East Khasi Hills, Meghalaya
+GCA_054515995.1	PDS000039560	SAS	Campylobacter jejuni	2023-12-05	India: East Khasi Hills, Meghalaya
+GCA_054516035.1	PDS000252429	SAS	Campylobacter jejuni	2024-02-27	India: East Khasi Hills, Meghalaya
+GCA_054644795.1	PDS000094839	OCE	Campylobacter jejuni	2023-10-05	New Zealand: Palmerston North
+GCA_054647035.1	-	SSA	Campylobacter jejuni	2022	Uganda
+GCA_054648325.1	PDS000252953	SSA	Campylobacter jejuni	2022	Uganda
+GCA_054648415.1	PDS000189001	SSA	Campylobacter jejuni	2022	Uganda
+GCA_054649035.1	PDS000252951	SSA	Campylobacter jejuni	2022	Uganda
+GCA_054649335.1	PDS000252962	SSA	Campylobacter jejuni	2022	Uganda
+GCA_055663525.1	-	EAS	Campylobacter jejuni	2006	China: Jiangsu
+GCA_056171935.1	-	SAS	Campylobacter jejuni	2022-09-15	Bangladesh: Chattogram
+GCA_058253595.1	PDS000234010	SSA	Campylobacter jejuni	2021-10-16	Ethiopia: Eastern Hararghe Zone
+GCA_058253855.1	PDS000234025	SSA	Campylobacter jejuni	2021-10-15	Ethiopia: Eastern Hararghe Zone
+GCA_058254655.1	-	SSA	Campylobacter jejuni	2022-05-31	Ethiopia: Eastern Hararghe Zone
+GCA_058254815.1	PDS000233941	SSA	Campylobacter jejuni	2022-05-31	Ethiopia: Eastern Hararghe Zone
+GCA_058254995.1	PDS000233992	SSA	Campylobacter jejuni	2022-01-19	Ethiopia: Eastern Hararghe Zone
+GCA_058255035.1	PDS000234014	SSA	Campylobacter jejuni	2021-12-12	Ethiopia: Eastern Hararghe Zone
+GCA_058255055.1	PDS000233996	SSA	Campylobacter jejuni	2022-01-14	Ethiopia: Eastern Hararghe Zone
+GCA_058255495.1	PDS000233995	SSA	Campylobacter jejuni	2021-08-25	Ethiopia: Eastern Hararghe Zone
+GCA_058258395.1	PDS000234013	SSA	Campylobacter jejuni	2022-02-12	Ethiopia: Eastern Hararghe Zone
+GCA_058258565.1	PDS000233988	SSA	Campylobacter jejuni	2022-05-06	Ethiopia: Eastern Hararghe Zone
+GCA_058259245.1	-	LAM	Campylobacter jejuni	2021	Chile
+GCA_058259295.1	PDS000164280	LAM	Campylobacter jejuni	2021	Chile
+GCA_058260355.1	-	LAM	Campylobacter jejuni	2021	Chile
+GCA_058260655.1	-	LAM	Campylobacter jejuni	2021	Chile
+GCA_058260735.1	PDS000164278	LAM	Campylobacter jejuni	2021	Chile
+GCA_058889135.1	PDS000266019	OCE	Campylobacter jejuni	2023-09-21	New Zealand: Palmerston North
+GCA_058987835.1	-	EAS	Campylobacter jejuni	2018	Japan
+GCA_059014045.1	PDS000249191	EAS	Campylobacter jejuni	2023	Japan:Tokyo
+GCA_059014705.1	PDS000249204	EAS	Campylobacter jejuni	2021	Japan:Tokyo
+GCA_059729355.1	PDS000269815	EAS	Campylobacter jejuni	2013	Japan
+GCA_059855185.2	-	LAM	Campylobacter jejuni	2022-01	Chile:Valdivia
+GCA_059855365.2	-	LAM	Campylobacter jejuni	2022-01	Chile:Valdivia
+GCA_059855455.2	PDS000277103	LAM	Campylobacter jejuni	2020-06	Chile:Valdivia
+GCA_059855525.2	-	LAM	Campylobacter jejuni	2020-09	Chile:Valdivia
+GCA_059855585.2	-	LAM	Campylobacter jejuni	2020-09	Chile:Valdivia
+GCA_059855645.2	-	LAM	Campylobacter jejuni	2020-10	Chile:Valdivia
+GCA_059855685.2	PDS000270155	LAM	Campylobacter jejuni	2020-10	Chile:Valdivia
+GCA_059855705.2	-	LAM	Campylobacter jejuni	2020-10	Chile:Valdivia
+GCA_059856705.2	PDS000270153	LAM	Campylobacter jejuni	2021-10	Chile:Valdivia
+GCA_059856965.2	-	LAM	Campylobacter jejuni	2025-08	Chile:Valdivia
+GCA_061258115.1	-	EAS	Campylobacter jejuni	1998	Japan
+GCA_061316575.1	-	EAS	Campylobacter jejuni	2018	China
+GCA_061316675.1	-	EAS	Campylobacter jejuni	2017	China
+GCA_061317555.1	-	EAS	Campylobacter jejuni	2018	China
+GCA_061317715.1	-	EAS	Campylobacter jejuni	2017	China
+GCA_061317855.1	-	EAS	Campylobacter jejuni	2021	China
+GCA_062052426.1	-	LAM	Campylobacter jejuni subsp. jejuni	NULL	Mexico
+GCA_062068046.1	PDS000280977	LAM	Campylobacter jejuni	2015	Brazil
+GCA_062100971.1	-	EAS	Campylobacter jejuni	2025-02-04	China: Guangdong, Zhuhai
+GCA_062101443.1	PDS000280212	OCE	Campylobacter jejuni	2015-09-22	New Zealand
+GCA_978011925.1	-	EAS	Campylobacter jejuni	2017	China
+GCA_978011965.1	-	EAS	Campylobacter jejuni	2017	China
