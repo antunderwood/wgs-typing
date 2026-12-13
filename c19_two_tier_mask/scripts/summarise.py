@@ -14,10 +14,15 @@ arms = list(csv.DictReader(open(f"{D}/arms.tsv"), delimiter="\t"))
 pairs = list(csv.DictReader(open(f"{D}/pairs.tsv"), delimiter="\t"))
 cp = f"{D}/collisions.tsv"
 coll = list(csv.DictReader(open(cp) if os.path.exists(cp) else gzip.open(cp + ".gz", "rt"), delimiter="\t"))
-RULES = ["0", "1", "2", "1s"]
 NAMES = {"0": "current (strict flanks)", "1": "majority flanks (pre-registered)",
-         "2": "no flank mask (ceiling)", "1s": "majority, substitution-strict (post hoc)"}
+         "2": "no flank mask (ceiling)", "1s": "majority, substitution-strict (post hoc)",
+         "1c": "guard C only (diagnostic)", "1w": "guard W only (diagnostic)",
+         "1g": "guards C and W (pre-registered primary)", "1g2": "1g, cluster threshold 2 (sensitivity)",
+         "1g4": "1g, cluster threshold 4 (sensitivity)",
+         "1t15": "substitution threshold 0.15 (post hoc)", "1t20": "substitution threshold 0.20 (post hoc)"}
 
+
+RULES = [r for r in NAMES if any(x["flank_rule"] == r for x in arms)]
 ev = defaultdict(lambda: [0, 0, 0])  # (iso, arm, order, rule) -> sites, events, distant events
 groups = defaultdict(list)
 for r in coll:

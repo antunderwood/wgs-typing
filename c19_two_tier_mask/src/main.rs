@@ -44,11 +44,12 @@ enum Cmd {
 
 /// Flank rules: label, tier set, largest flank tier kept, wildcard copy guard.
 /// Tier sets: 0 tiers.fa, 1 tiers_sub.fa, 2/3/4 tiers_c2/c3/c4.fa (guard C at that
-/// cluster threshold, scripts/tiers_guard.py).
+/// cluster threshold, scripts/tiers_guard.py), 5/6 tiers_s15/s20.fa (substitution threshold
+/// 0.15 or 0.20, scripts/tiers_sub.py; post hoc rules 1t15 and 1t20, guard/README.md).
 /// "0" is the current rule, "1" the pre-registered majority rule, "2" no flank mask,
 /// "1s" the post-hoc substitution-strict majority rule. The guard rules ("1c", "1w",
 /// "1g", "1g2", "1g4") are defined in guard/PREREG.md; "1g" is the primary one.
-const FLANKS: [(&str, usize, u8, bool); 9] = [
+const FLANKS: [(&str, usize, u8, bool); 11] = [
     ("0", 0, 0, false),
     ("1", 0, 1, false),
     ("2", 0, 2, false),
@@ -58,8 +59,10 @@ const FLANKS: [(&str, usize, u8, bool); 9] = [
     ("1g", 3, 1, true),
     ("1g2", 2, 1, true),
     ("1g4", 4, 1, true),
+    ("1t15", 5, 1, false),
+    ("1t20", 6, 1, false),
 ];
-const TIER_FILES: [&str; 5] = ["tiers", "tiers_sub", "tiers_c2", "tiers_c3", "tiers_c4"];
+const TIER_FILES: [&str; 7] = ["tiers", "tiers_sub", "tiers_c2", "tiers_c3", "tiers_c4", "tiers_s15", "tiers_s20"];
 const ORDERS: [(Order, &str); 2] = [(Order::R0007, "r0007"), (Order::Masked, "masked")];
 
 struct Arm {
