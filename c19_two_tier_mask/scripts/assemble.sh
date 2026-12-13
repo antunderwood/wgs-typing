@@ -22,7 +22,7 @@ c=30
 [ -s ont$c.fq.gz ] || asm rasusa reads -c $c -g $G -s 42 -o ont$c.fq.gz ont.filt.fq.gz
 if [ ! -s ont$c.asm.fa ]; then
   [ -s flye$c/assembly.fasta ] || { log "flye $c start"; asm flye --nano-hq ont$c.fq.gz -o flye$c -t $T > /dev/null 2>&1; }
-  log "medaka $c start"; med medaka_consensus -i ont$c.fq.gz -d flye$c/assembly.fasta -o medaka$c -t $T -m r1041_e82_400bps_sup_v4.3.0 > medaka$c.log 2>&1
+  log "medaka $c start"; med medaka_consensus -i ont$c.fq.gz -d flye$c/assembly.fasta -o medaka$c -t $T -m ${MEDAKA_MODEL:-r1041_e82_400bps_sup_v4.3.0} > medaka$c.log 2>&1
   cp medaka$c/consensus.fasta ont$c.asm.fa; log "ont$c done"
 fi
 if [ ! -s ont$c.tiers.fa ]; then

@@ -5,11 +5,13 @@ deletions: depth >= 10, >= 50% of reads carry the assembly base, and < 10% of re
 different base (A, C, G or T). Any other tier-1 base becomes tier 2. Read-level substitution
 disagreement is the signature of collapsed repeats, which the strict flank mask was catching;
 deletion disagreement is the signature of ONT homopolymer noise.
-Usage: python3 -I tiers_sub.py tiers.fa masked.tsv.gz out.fa
+Usage: python3 -I tiers_sub.py tiers.fa masked.tsv.gz out.fa [THRESHOLD, default 0.10]
+Threshold variants 0.15 and 0.20 (rules 1t15, 1t20) were added after the guard result; see guard/README.md.
 """
 import gzip, sys
 
-def main(tiers, tsv, out):
+def main(tiers, tsv, out, th="0.10"):
+    th = float(th)
     order, seqs, cur = [], {}, None
     for line in open(tiers):
         if line.startswith(">"):
@@ -25,7 +27,7 @@ def main(tiers, tsv, out):
             if tier.strip() != "1":
                 continue
             depth, ref, dele = int(depth), int(ref), int(dele)
-            if (depth - ref - dele) / depth >= 0.10:
+            if (depth - ref - dele) / depth >= th:
                 seqs[ctg][int(pos) - 1] = ord("2"); demoted += 1
     with open(out, "w") as fh:
         for k in order:
@@ -36,4 +38,4 @@ def main(tiers, tsv, out):
     sys.stderr.write(f"demoted\t{demoted}\n")
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])

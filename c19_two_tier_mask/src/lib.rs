@@ -88,6 +88,102 @@ pub fn two_tier_profile(
     Ok(out)
 }
 
+/// Counts of flank identifiers over every window of an assembly whose 31 bases are all
+/// A, C, G or T (any middle base), canonical over strands. The packing is local to this
+/// crate (it need not equal cast's identifier); it is used only to count copies.
+pub struct WindowIndex {
+    counts: HashMap<u64, u32>,
+}
+
+fn base2(b: u8) -> Option<u8> {
+    match b {
+        b'A' | b'a' => Some(0),
+        b'C' | b'c' => Some(1),
+        b'G' | b'g' => Some(2),
+        b'T' | b't' => Some(3),
+        _ => None,
+    }
+}
+
+/// Canonical code of 30 flank bases (left 15, then right 15, codes 0..=3).
+pub fn flank_code(f: &[u8; 2 * F]) -> u64 {
+    let fwd = f.iter().fold(0u64, |c, &x| (c << 2) | x as u64);
+    let rev = f.iter().rev().fold(0u64, |c, &x| (c << 2) | (3 - x) as u64);
+    fwd.min(rev)
+}
+
+fn flanks_at(seq: &[u8], o: usize) -> Option<[u8; 2 * F]> {
+    let mut f = [0u8; 2 * F];
+    for i in 0..F {
+        f[i] = base2(seq[o - F + i])?;
+        f[F + i] = base2(seq[o + 1 + i])?;
+    }
+    base2(seq[o])?;
+    Some(f)
+}
+
+impl WindowIndex {
+    pub fn new(raw: &[Vec<u8>]) -> Self {
+        let mut counts = HashMap::new();
+        for s in raw {
+            if s.len() < K {
+                continue;
+            }
+            for o in F..s.len() - F {
+                if let Some(f) = flanks_at(s, o) {
+                    *counts.entry(flank_code(&f)).or_insert(0) += 1;
+                }
+            }
+        }
+        WindowIndex { counts }
+    }
+    pub fn count(&self, code: u64) -> u32 {
+        self.counts.get(&code).copied().unwrap_or(0)
+    }
+}
+
+/// Guard W (pre-registered, guard/PREREG.md): treat every tier 1 flank base as
+/// ambiguous when counting copies. A site with more than 4 tier 1 flank bases is
+/// dropped; otherwise it is kept only if, over all spellings of those bases, exactly
+/// one window of the unmasked assembly (its own) carries one of the identifiers.
+pub fn wildcard_guard(
+    sites: &[SiteRec],
+    raw: &[Vec<u8>],
+    tiers: &[Vec<u8>],
+    idx: &WindowIndex,
+) -> Vec<SiteRec> {
+    let mut out = Vec::with_capacity(sites.len());
+    for s in sites {
+        let (c, o) = (s.contig as usize, s.offset as usize);
+        let t = &tiers[c];
+        let pos: Vec<usize> = (0..2 * F)
+            .filter(|&i| t[if i < F { o - F + i } else { o + 1 + i - F }] == 1)
+            .collect();
+        if pos.is_empty() {
+            out.push(*s);
+            continue;
+        }
+        if pos.len() > 4 {
+            continue;
+        }
+        let Some(mut f) = flanks_at(&raw[c], o) else { continue };
+        let mut codes = Vec::with_capacity(1 << (2 * pos.len()));
+        for combo in 0..(1u32 << (2 * pos.len())) {
+            for (j, &p) in pos.iter().enumerate() {
+                f[p] = ((combo >> (2 * j)) & 3) as u8;
+            }
+            codes.push(flank_code(&f));
+        }
+        codes.sort_unstable();
+        codes.dedup();
+        let total: u32 = codes.iter().map(|&c| idx.count(c)).sum();
+        if total == 1 {
+            out.push(*s);
+        }
+    }
+    out
+}
+
 /// Shared sites, allele differences and the identifier symmetric difference.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
 pub struct Cmp {
