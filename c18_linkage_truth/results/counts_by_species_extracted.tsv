@@ -1,0 +1,8 @@
+species	linked_isolates	epi_groups	linked_pairs	strict_epi_groups	strict_linked_pairs	strict_pre_wgs_groups	strict_pre_wgs_pairs	control_isolates	hard_negative_pairs
+Campylobacter coli	5	1	10	1	10	1	10	4	20
+Campylobacter jejuni	237	15	4126	10	518	8	453	69	1163
+Escherichia coli	254	12	4012	12	4012	6	2807	52	1141
+Mycobacterium tuberculosis	63	25	57	25	57	25	57	0	0
+Salmonella enterica	70	12	344	6	308	6	308	93	854
+Staphylococcus aureus	25	1	300	1	66	1	66	12	0
+Streptococcus pneumoniae	3	1	3	1	3	1	3	19	57
