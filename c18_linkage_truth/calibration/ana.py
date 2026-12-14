@@ -21,8 +21,22 @@ def tier(m):
     return 1 if m <= 0.01 else 2 if m <= 0.05 else 3 if m <= 0.20 else 4
 rows = []
 for f in sorted(glob.glob(f"{work}/dist/*.tsv")):
-    for r in csv.DictReader(open(f), delimiter="\t"):
-        a = os.path.basename(r[list(r)[0]]).replace(".castp", ""); b = os.path.basename(r[list(r)[1]]).replace(".castp", "")
+    # cast dist reports content hashes, pairs (i, j) with i < j in input order (pairs.sh writes GROUP.list)
+    L = [os.path.basename(x).replace(".castp", "") for x in open(f[:-4] + ".list").read().split()]
+    R = list(csv.DictReader(open(f), delimiter="\t"))
+    assert len(R) == len(L) * (len(L) - 1) // 2, f
+    h = {}
+    k = 0
+    for i in range(len(L)):
+        for j in range(i + 1, len(L)):
+            for x, y in ((L[i], R[k]["a_hash"]), (L[j], R[k]["b_hash"])):
+                assert h.setdefault(x, y) == y, (f, x)
+            k += 1
+    k = 0
+    for i in range(len(L)):
+      for j in range(i + 1, len(L)):
+        r = R[k]; k += 1
+        a, b = L[i], L[j]
         A, B = S[a], S[b]
         if A["group_id"] != B["group_id"]: continue
         roles = {A["role"], B["role"]}
