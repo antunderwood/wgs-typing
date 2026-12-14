@@ -1,0 +1,11 @@
+[package]
+name = "cast-uniqfirst"
+version = "0.1.0"
+edition = "2021"
+description = "Record 0007 order for CAST profiles: single-copy filter on the unmasked assembly, then drop masked windows"
+publish = false
+
+[dependencies]
+cast = { git = "https://github.com/antunderwood/cast", rev = "9c69617c26087e7976c8870f55f610e441fec200" }
+sha2 = "0.11"
+anyhow = "1.0"

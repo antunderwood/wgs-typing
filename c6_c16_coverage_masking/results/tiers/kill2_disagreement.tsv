@@ -1,0 +1,9 @@
+scope	pairs	wide_disagree	wide_agree	narrow_disagree	narrow_agree	fisher_p_enriched
+campy	45	22	0	10	13	1.57e-05
+ecoli	48	4	18	1	25	0.126
+kleb	45	13	9	10	13	0.227
+pneu	45	21	0	6	18	7.84e-08
+salm	45	6	16	6	17	0.597
+saur	45	0	20	0	25	1
+tb	45	0	10	0	35	1
+pooled (species-wise median)	318	66	73	33	146	2.66e-08
