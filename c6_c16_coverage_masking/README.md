@@ -1,6 +1,6 @@
 # C6 + C16: how coverage and the read mask move d and n
 
-Brief: `wave-briefs.md`, Thread 2. Can the read mask's effect on the distance be captured by an
+Question: can the read mask's effect on the distance be captured by an
 interval [d_low, d_high] and by quality tiers fitted from the mask alone? Kill criterion: no
 systematic downward shift in d as coverage falls AND no enrichment of disagreement with a
 mapping pipeline among pairs with wide intervals.
