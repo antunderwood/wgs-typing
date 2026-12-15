@@ -68,6 +68,10 @@ def boot(prs, t, key="d_f", B=2000, seed=20261214):
         v.append(rate(pick, t, key))
     v.sort(); return v[int(0.025 * B)], v[int(0.975 * B) - 1]
 def fmt(x): return "NA" if x != x else f"{x:.3f}"
+# The operating characteristic uses Illumina pairs only (both isolates Illumina); pairs.tsv keeps every pair,
+# and single-end Ion Torrent pairs are reported as their own platform stratum in the write-up.
+ALL = rows
+rows = [r for r in ALL if all(x.startswith("Illumina") for x in r["platform"].split("|"))]
 with open(f"{outd}/oc.tsv", "w") as fh:
     fh.write("species\tstratum\tlinked_set\tt\tlinked_pairs\tlinked_groups\tsensitivity\tsens_lo\tsens_hi\tneg_pairs\tneg_groups\tfalse_inclusion\tfi_lo\tfi_hi\n")
     for sp in sorted({r["sp"] for r in rows}):
@@ -84,4 +88,4 @@ with open(f"{outd}/oc.tsv", "w") as fh:
                     fl_, fh_ = boot(N, t) if N else (float("nan"),) * 2
                     fh.write("\t".join(map(str, [sp, stratum, lset, t, len(L), len({r['group'] for r in L}), fmt(s), fmt(sl), fmt(sh),
                                                  len(N), len({r['group'] for r in N}), fmt(f), fmt(fl_), fmt(fh_)])) + "\n")
-print(len(rows), "pairs", collections.Counter((r["sp"], r["kind"]) for r in rows), file=sys.stderr)
+print(len(ALL), "pairs,", len(rows), "Illumina", collections.Counter((r["sp"], r["kind"]) for r in rows), file=sys.stderr)
