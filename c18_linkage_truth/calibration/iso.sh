@@ -25,16 +25,23 @@ else
   rm -f *.fastq; reads="a1.fq"; mapr="a1.fq"; layout=SINGLE
 fi
 bases=$(awk 'NR%4==2{n+=length($0)} END{print n+0}' a1.fq ${mapr#a1.fq})
-"$B/skesa" --reads "$reads" --cores "$T" --memory 12 --contigs_out asm.fa > /dev/null 2> skesa.log
+# SKESA's mate-pair connection step can run for hours on some libraries. After SKESA_TIMEOUT (default 25 min)
+# (paired runs only) the paired run is stopped and the two read files are assembled as unpaired libraries instead (asm_mode).
+asm_mode=default
+if ! timeout "$([[ $layout == PAIRED ]] && echo "${SKESA_TIMEOUT:-1500}" || echo 0)" "$B/skesa" --reads "$reads" --cores "$T" --memory 12 --contigs_out asm.fa > /dev/null 2> skesa.log; then
+  [[ $layout == PAIRED ]] || exit 1
+  asm_mode=unpaired_after_timeout; rm -f asm.fa
+  "$B/skesa" --reads a1.fq --reads a2.fq --cores "$T" --memory 12 --contigs_out asm.fa > /dev/null 2> skesa.log
+fi
 "$B/bwa" index asm.fa 2> /dev/null
 "$B/bwa" mem -t "$T" asm.fa $mapr 2> /dev/null | "$B/samtools" sort -@1 -o a.bam - 2> /dev/null
 "$B/samtools" index a.bam; "$B/samtools" faidx asm.fa
 "$B/samtools" mpileup -a -B -q 1 -Q 0 -d 0 -f asm.fa a.bam 2> /dev/null \
   | python3 -I "$c17/pileup_stats.py" asm.fa masked.fa alleles.tsv 2> mask.txt
 python3 -I "$c17/profile7.py" asm.fa masked.fa alleles.tsv "$cast" "$o/$run.castp" amb.tsv 2>> mask.txt
-python3 -I - "$o/$run.stats" asm.fa mask.txt "$bases" "${G[$sp]}" "$layout" "$sp" <<'PY'
+python3 -I - "$o/$run.stats" asm.fa mask.txt "$bases" "${G[$sp]}" "$layout" "$sp" "$asm_mode" <<'PY'
 import sys
-out, asm, mask, bases, g, layout, sp = sys.argv[1:]
+out, asm, mask, bases, g, layout, sp, asm_mode = sys.argv[1:]
 L = []; cur = 0
 for l in open(asm):
     if l.startswith(">"):
@@ -47,7 +54,7 @@ for x in L:
     acc += x
     if acc >= tot / 2: n50 = x; break
 kv = {"sp": sp, "layout": layout, "bases_used": bases, "depth_used": round(int(bases) / int(g), 1),
-      "contigs": len(L), "asm_length": tot, "n50": n50}
+      "contigs": len(L), "asm_length": tot, "n50": n50, "asm_mode": asm_mode}
 for l in open(mask):
     p = l.strip().split()
     if len(p) == 2 and p[0] in ("positions", "masked", "masked_depth", "masked_agreement"): kv[p[0]] = p[1]
