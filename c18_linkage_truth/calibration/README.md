@@ -8,8 +8,9 @@ S. aureus, pneumococcus and Klebsiella have no usable epidemiology-first truth.
 
 ## Status
 
-Illumina pairs of all four species are complete. The single-end Ion Torrent Salmonella isolates (one study,
-2 of 6 Salmonella outbreaks) are still running and will be reported as a separate platform stratum.
+Complete for Illumina pairs of all four species (443 isolates). The single-end Ion Torrent Salmonella stratum
+(one study, 2 of 6 Salmonella outbreaks) stopped at 9 of 60 isolates. SKESA took between 35 minutes and over 6
+hours per isolate on these reads, so the remaining 51 were not run. The 9 are reported as a platform pilot below.
 
 ## Method
 
@@ -85,6 +86,17 @@ Distance quantiles (`quantiles.tsv`, tier 3 or better):
    because tier is confounded with outbreak. Tier 3 has too few pairs to read, and only one isolate reached
    tier 4.
 
+## Ion Torrent pilot (Salmonella, single-end, 9 isolates)
+
+- SKESA recovers 0.87 to 3.97 Mb of a roughly 4.8 Mb genome (n50 283 to 844 bases). The masked fraction stays
+  low (0.5 to 0.8%), so the mask tier does not flag these isolates. The loss shows up in n instead.
+- 28 linked pairs, all from the Beef outbreak; there are no controls. Filtered d is 0 for 21 pairs, 1 for 4, 2 for
+  2 and 3 for 1, so sensitivity is 0.96 at 2 SNPs and 1.00 at 3. n is 0.36 to 2.42 million shared sites
+  (median 0.82 million), against a median of 4.2 million for Illumina Salmonella linked pairs.
+- Reading: on this platform the measurement stays accurate on the sites it keeps, but it compares 5 to 10 times
+  fewer of them. A tier rule based only on masked fraction would miss this. A minimum n, or n relative to the
+  species' usual n, is the guard that catches it.
+
 ## Limits
 
 - Hard negatives at 5 to 10 SNPs may be unrecognised cases (PFGE-matched sporadic isolates), so false inclusion
@@ -92,7 +104,7 @@ Distance quantiles (`quantiles.tsv`, tier 3 or better):
 - Salmonella rests on 4 outbreaks, 28 of its 35 pairs from one. TB has no controls, so it gives sensitivity only.
 - The E. coli outbreaks from 2019 on could have used WGS in their case definition. The `strict_pre_wgs` rows
   exclude them (6 outbreaks, 143 pairs; sensitivity at 2 SNPs 0.92, at 5 SNPs 1.00).
-- Within-species only, and Illumina only, until the Ion Torrent stratum is in. This says nothing about
+- Within-species only. The thresholds are calibrated on Illumina; Ion Torrent is a 9-isolate pilot. This says nothing about
   recombination beyond what the SPEC 4 filter removes.
 - 1 of 143 E. coli isolates (SRR7620590) ran out of memory on the first attempt and was retried. 9 of 143 E. coli
   isolates used the unpaired SKESA fallback (`asm_mode` in `results/isolate_stats.tsv`).

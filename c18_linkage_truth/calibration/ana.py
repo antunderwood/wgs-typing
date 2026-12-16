@@ -98,3 +98,10 @@ with open(f"{outd}/quantiles.tsv", "w") as fh:
         L = [r["d_f"] for r in rows if r["sp"] == sp and r["kind"] == "linked" and r["strict"] and r["tier"] <= 3]
         N = [r["d_f"] for r in rows if r["sp"] == sp and r["kind"] == "hard_negative" and r["tier"] <= 3]
         fh.write("\t".join(map(str, [sp, len(L)] + [q(L, p) for p in (.5, .8, .9, .95)] + [len(N)] + [q(N, p) for p in (0, .01, .05, .10)])) + "\n")
+# Per-isolate assembly and mask statistics for the selected isolates that finished.
+K = ["sp", "layout", "bases_used", "depth_used", "contigs", "asm_length", "n50", "positions", "masked", "masked_depth",
+     "masked_agreement", "masked_fraction", "asm_mode"]
+with open(f"{outd}/isolate_stats.tsv", "w") as fh:
+    fh.write("run_accession\t" + "\t".join(K) + "\n")
+    for r in sorted(st):
+        if r in S: fh.write(r + "\t" + "\t".join(st[r].get(k, "default" if k == "asm_mode" else "NA") for k in K) + "\n")
