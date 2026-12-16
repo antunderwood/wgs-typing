@@ -1,0 +1,15 @@
+level               250   100    50    25    10     5
+50x TD rename indep   10.8  15.7  15.9  16.9  20.9  30.9
+50x TD rename shared  11.0  15.7  16.0  17.3  20.2  28.0
+50x BU rename indep    0.0   0.0   0.1   0.1   0.5   2.7
+50x BU rename shared   0.0   0.0   0.0   0.0   0.1   1.7
+30x TD rename indep   25.5  48.1  52.0  55.6  58.1  66.8
+30x TD rename shared  23.7  45.7  48.7  51.1  53.3  59.8
+30x BU rename indep    0.0   0.0   0.1   0.6   2.2  14.4
+30x BU rename shared   0.0   0.0   0.0   0.3   1.5  10.9
+20x TD rename indep   42.0  72.6  78.9  82.5  84.4  89.6
+20x TD rename shared  42.3  69.6  75.9  79.6  80.9  87.1
+20x BU rename indep    0.0   0.0   0.1   0.7   2.3  14.2
+20x BU rename shared   0.0   0.0   0.0   0.3   1.5  14.1
+TD false split, outbreak pairs d<=t      1.8   3.9   6.3  10.2  14.8  28.2
+BU false split, outbreak pairs d<=t      0.0   0.0   0.1   2.5   5.9  22.6
