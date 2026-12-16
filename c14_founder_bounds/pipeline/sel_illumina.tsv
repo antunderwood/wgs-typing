@@ -1,0 +1,436 @@
+sp	run_accession	species	study_id	group_id	role	isolate_or_host	flags	platform	layout	base_count
+campy	SRR3215211	Campylobacter jejuni	CJ_Joseph2023	CJUS_0810PADBR-1	linked	D7327		Illumina HiSeq 2500	PAIRED	766078104
+campy	SRR3215107	Campylobacter jejuni	CJ_Joseph2023	CJUS_0810PADBR-1	linked	D7329		Illumina HiSeq 2500	PAIRED	760944652
+campy	SRR3216366	Campylobacter jejuni	CJ_Joseph2023	CJUS_0810PADBR-1	linked	D7334		Illumina HiSeq 2500	PAIRED	968132100
+campy	SRR3216133	Campylobacter jejuni	CJ_Joseph2023	CJUS_0810PADBR-1	linked	D7316		Illumina HiSeq 2500	PAIRED	383119372
+campy	SRR3215209	Campylobacter jejuni	CJ_Joseph2023	CJUS_0810PADBR-1	linked	D7322		Illumina HiSeq 2500	PAIRED	942528594
+campy	SRR3216186	Campylobacter jejuni	CJ_Joseph2023	CJUS_0810PADBR-1	linked	D7320		Illumina HiSeq 2500	PAIRED	765323096
+campy	SRR3215108	Campylobacter jejuni	CJ_Joseph2023	CJUS_0810PADBR-1	linked	D7328		Illumina HiSeq 2500	PAIRED	706367714
+campy	SRR3658065	Campylobacter jejuni	CJ_Joseph2023	CJUS_0810PADBR-1	linked	D7332		Illumina HiSeq 2500	PAIRED	887195142
+campy	SRR3214556	Campylobacter jejuni	CJ_Joseph2023	CJUS_0810PADBR-1	unlinked_matched_control	2014D-0207		Illumina HiSeq 2500	PAIRED	855721750
+campy	SRR8428233	Campylobacter jejuni	CJ_Joseph2023	CJUS_0810PADBR-1	unlinked_matched_control	PNUSAC007697		Illumina MiSeq	PAIRED	191558490
+campy	SRR8511717	Campylobacter jejuni	CJ_Joseph2023	CJUS_0810PADBR-1	unlinked_matched_control	PNUSAC007883		Illumina MiSeq	PAIRED	311503492
+campy	SRR8511718	Campylobacter jejuni	CJ_Joseph2023	CJUS_0810PADBR-1	unlinked_matched_control	PNUSAC007884		Illumina MiSeq	PAIRED	303421013
+campy	SRR3658078	Campylobacter jejuni	CJ_Joseph2023	CJUS_1008MTDBR-1	linked	2010D-8291		Illumina HiSeq 2500	PAIRED	721238962
+campy	SRR3657900	Campylobacter jejuni	CJ_Joseph2023	CJUS_1008MTDBR-1	linked	2010D-8346		Illumina HiSeq 2500	PAIRED	816760024
+campy	SRR3657951	Campylobacter jejuni	CJ_Joseph2023	CJUS_1008MTDBR-1	linked	2010D-8217		Illumina HiSeq 2500	PAIRED	652068884
+campy	SRR3657947	Campylobacter jejuni	CJ_Joseph2023	CJUS_1008MTDBR-1	linked	2010D-8214		Illumina HiSeq 2500	PAIRED	269256736
+campy	SRR3657952	Campylobacter jejuni	CJ_Joseph2023	CJUS_1008MTDBR-1	linked	2010D-8219		Illumina HiSeq 2500	PAIRED	801530850
+campy	SRR3657948	Campylobacter jejuni	CJ_Joseph2023	CJUS_1008MTDBR-1	linked	2010D-8215		Illumina HiSeq 2500	PAIRED	751690784
+campy	SRR1993248	Campylobacter jejuni	CJ_Joseph2023	CJUS_1008MTDBR-1	linked	2010D-8347		Illumina HiSeq 2500	PAIRED	303391800
+campy	SRR3657959	Campylobacter jejuni	CJ_Joseph2023	CJUS_1008MTDBR-1	linked	2010D-8221		Illumina HiSeq 2500	PAIRED	1043825166
+campy	SRR3215145	Campylobacter jejuni	CJ_Joseph2023	CJUS_1506UTDBR-1	linked	2015D-0165	polyclonal_outbreak	Illumina HiSeq 2500	PAIRED	913497934
+campy	SRR3215141	Campylobacter jejuni	CJ_Joseph2023	CJUS_1506UTDBR-1	linked	2015D-0169	polyclonal_outbreak	Illumina HiSeq 2500	PAIRED	655027672
+campy	SRR3215146	Campylobacter jejuni	CJ_Joseph2023	CJUS_1506UTDBR-1	linked	2015D-0163	polyclonal_outbreak	Illumina HiSeq 2500	PAIRED	797804002
+campy	SRR3215151	Campylobacter jejuni	CJ_Joseph2023	CJUS_1506UTDBR-1	linked	2015D-0159	polyclonal_outbreak	Illumina HiSeq 2500	PAIRED	974970846
+campy	SRR3214563	Campylobacter jejuni	CJ_Joseph2023	CJUS_1506UTDBR-1	linked	2015D-0164	polyclonal_outbreak	Illumina HiSeq 2500	PAIRED	886270458
+campy	SRR3215142	Campylobacter jejuni	CJ_Joseph2023	CJUS_1506UTDBR-1	linked	2015D-0168	polyclonal_outbreak	Illumina HiSeq 2500	PAIRED	708136260
+campy	SRR3215148	Campylobacter jejuni	CJ_Joseph2023	CJUS_1506UTDBR-1	linked	2015D-0161	polyclonal_outbreak	Illumina HiSeq 2500	PAIRED	694898018
+campy	SRR3215147	Campylobacter jejuni	CJ_Joseph2023	CJUS_1506UTDBR-1	linked	2015D-0162	polyclonal_outbreak	Illumina HiSeq 2500	PAIRED	647436930
+campy	SRR16102703	Campylobacter jejuni	CJ_Joseph2023	CJUS_1506UTDBR-1	unlinked_matched_control	PNUSAC021383		Illumina MiSeq	PAIRED	79913932
+campy	SRR2218500	Campylobacter jejuni	CJ_Joseph2023	CJUS_1506UTDBR-1	unlinked_matched_control	PNUSAC000126		Illumina MiSeq	PAIRED	241081180
+campy	SRR2561787	Campylobacter jejuni	CJ_Joseph2023	CJUS_1509VTDBR-1	linked	2015D-0147		Illumina MiSeq	PAIRED	57566277
+campy	SRR2561786	Campylobacter jejuni	CJ_Joseph2023	CJUS_1509VTDBR-1	linked	2015D-0146		Illumina MiSeq	PAIRED	87984075
+campy	SRR2561782	Campylobacter jejuni	CJ_Joseph2023	CJUS_1509VTDBR-1	linked	2015D-0148		Illumina MiSeq	PAIRED	122437776
+campy	SRR2561784	Campylobacter jejuni	CJ_Joseph2023	CJUS_1509VTDBR-1	linked	2015D-0143		Illumina MiSeq	PAIRED	92648046
+campy	SRR2561783	Campylobacter jejuni	CJ_Joseph2023	CJUS_1509VTDBR-1	linked	2015D-0145		Illumina MiSeq	PAIRED	58881342
+campy	SRR2561785	Campylobacter jejuni	CJ_Joseph2023	CJUS_1509VTDBR-1	linked	2015D-0144		Illumina MiSeq	PAIRED	96871791
+campy	SRR13282474	Campylobacter jejuni	CJ_Joseph2023	CJUS_1509VTDBR-1	unlinked_matched_control	PNUSAC019716		Illumina MiSeq	PAIRED	137760290
+campy	SRR2727656	Campylobacter jejuni	CJ_Joseph2023	CJUS_1509VTDBR-1	unlinked_matched_control	CFSAN039433		Illumina MiSeq	PAIRED	377417045
+campy	SRR3092138	Campylobacter jejuni	CJ_Joseph2023	CJUS_1509VTDBR-1	unlinked_matched_control	PNUSAC000209		Illumina MiSeq	PAIRED	387453624
+campy	SRR5195477	Campylobacter jejuni	CJ_Joseph2023	CJUS_1509VTDBR-1	unlinked_matched_control	PNUSAC001409		Illumina MiSeq	PAIRED	224747797
+campy	SRR5663534	Campylobacter jejuni	CJ_Joseph2023	CJUS_1509VTDBR-1	unlinked_matched_control	PNUSAC002098		Illumina MiSeq	PAIRED	49015078
+campy	SRR2916006	Campylobacter jejuni	CJ_Joseph2023	CJUS_1510WIDBR-1	linked	PNUSAC000141		Illumina MiSeq	PAIRED	223072691
+campy	SRR2916012	Campylobacter jejuni	CJ_Joseph2023	CJUS_1510WIDBR-1	linked	PNUSAC000149		Illumina MiSeq	PAIRED	212099568
+campy	SRR2916003	Campylobacter jejuni	CJ_Joseph2023	CJUS_1510WIDBR-1	linked	PNUSAC000138		Illumina MiSeq	PAIRED	292993460
+campy	SRR2916007	Campylobacter jejuni	CJ_Joseph2023	CJUS_1510WIDBR-1	linked	PNUSAC000142		Illumina MiSeq	PAIRED	203618164
+campy	SRR2916009	Campylobacter jejuni	CJ_Joseph2023	CJUS_1510WIDBR-1	linked	PNUSAC000145		Illumina MiSeq	PAIRED	149345489
+campy	SRR2968333	Campylobacter jejuni	CJ_Joseph2023	CJUS_1510WIDBR-1	linked	PNUSAC000144		Illumina MiSeq	PAIRED	248368919
+campy	SRR2916013	Campylobacter jejuni	CJ_Joseph2023	CJUS_1510WIDBR-1	linked	PNUSAC000150		Illumina MiSeq	PAIRED	178550534
+campy	SRR2916008	Campylobacter jejuni	CJ_Joseph2023	CJUS_1510WIDBR-1	linked	PNUSAC000143		Illumina MiSeq	PAIRED	241948094
+campy	SRR13204905	Campylobacter jejuni	CJ_Joseph2023	CJUS_1510WIDBR-1	unlinked_matched_control	PNUSAC019548		Illumina MiSeq	PAIRED	158556395
+campy	SRR2423693	Campylobacter jejuni	CJ_Joseph2023	CJUS_1510WIDBR-1	unlinked_matched_control	FSIS1501343		Illumina MiSeq	PAIRED	255792072
+campy	SRR2968574	Campylobacter jejuni	CJ_Joseph2023	CJUS_1510WIDBR-1	unlinked_matched_control	CFSAN038918		Illumina MiSeq	PAIRED	760049738
+campy	SRR2970498	Campylobacter jejuni	CJ_Joseph2023	CJUS_1510WIDBR-1	unlinked_matched_control	PNUSAC000171		Illumina MiSeq	PAIRED	216202614
+campy	SRR3291012	Campylobacter jejuni	CJ_Joseph2023	CJUS_1602VTDBR-1	linked	2016D-0046		Illumina MiSeq	PAIRED	135310470
+campy	SRR3291011	Campylobacter jejuni	CJ_Joseph2023	CJUS_1602VTDBR-1	linked	2016D-0045		Illumina MiSeq	PAIRED	135110027
+campy	SRR3291013	Campylobacter jejuni	CJ_Joseph2023	CJUS_1602VTDBR-1	linked	2016D-0047		Illumina MiSeq	PAIRED	168543009
+campy	SRR3291014	Campylobacter jejuni	CJ_Joseph2023	CJUS_1602VTDBR-1	linked	2016D-0048		Illumina MiSeq	PAIRED	111424551
+campy	SRR2954848	Campylobacter jejuni	CJ_Joseph2023	CJUS_1602VTDBR-1	unlinked_matched_control	PNUSAC000170		Illumina MiSeq	PAIRED	403255450
+campy	SRR3029057	Campylobacter jejuni	CJ_Joseph2023	CJUS_1602VTDBR-1	unlinked_matched_control	PNUSAC000208		Illumina MiSeq	PAIRED	425273028
+campy	SRR3029130	Campylobacter jejuni	CJ_Joseph2023	CJUS_1602VTDBR-1	unlinked_matched_control	PNUSAC000214		Illumina MiSeq	PAIRED	542125870
+campy	SRR5091875	Campylobacter jejuni	CJ_Joseph2023	CJUS_1602VTDBR-1	unlinked_matched_control	FSIS1608657		Illumina MiSeq	PAIRED	187471590
+campy	SRR5222011	Campylobacter jejuni	CJ_Joseph2023	CJUS_1602VTDBR-1	unlinked_matched_control	PNUSAC001057		Illumina MiSeq	PAIRED	205875080
+campy	SRR3930054	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	linked	PNUSAC000625	polyclonal_outbreak	Illumina MiSeq	PAIRED	323739175
+campy	SRR3930056	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	linked	PNUSAC000629	polyclonal_outbreak	Illumina MiSeq	PAIRED	328206720
+campy	SRR3930062	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	linked	PNUSAC000631	polyclonal_outbreak	Illumina MiSeq	PAIRED	368510345
+campy	SRR3930057	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	linked	PNUSAC000627	polyclonal_outbreak	Illumina MiSeq	PAIRED	391202722
+campy	SRR3930060	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	linked	PNUSAC000632	polyclonal_outbreak	Illumina MiSeq	PAIRED	358464922
+campy	SRR3930058	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	linked	PNUSAC000630	polyclonal_outbreak	Illumina MiSeq	PAIRED	353873839
+campy	SRR3930061	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	linked	PNUSAC000626	polyclonal_outbreak	Illumina MiSeq	PAIRED	350998664
+campy	SRR3930063	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	linked	PNUSAC000633	polyclonal_outbreak	Illumina MiSeq	PAIRED	327061361
+campy	SRR3710086	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	unlinked_matched_control	PNUSAC000489		Illumina MiSeq	PAIRED	170064954
+campy	SRR3745099	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	unlinked_matched_control	PNUSAC000553		Illumina MiSeq	PAIRED	172637054
+campy	SRR3758780	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	unlinked_matched_control	PNUSAC000575		Illumina MiSeq	PAIRED	150138724
+campy	SRR3758941	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	unlinked_matched_control	PNUSAC000584		Illumina MiSeq	PAIRED	112689807
+campy	SRR3922126	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	unlinked_matched_control	PNUSAC000534		Illumina MiSeq	PAIRED	289870898
+campy	SRR3922129	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	unlinked_matched_control	PNUSAC000586		Illumina MiSeq	PAIRED	74788831
+campy	SRR3969347	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	unlinked_matched_control	PNUSAC000665		Illumina MiSeq	PAIRED	175274968
+campy	SRR3993655	Campylobacter jejuni	CJ_Joseph2023	CJUS_1607CADBR-1	unlinked_matched_control	2016D-0168		Illumina MiSeq	PAIRED	144112059
+campy	SRR4417842	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	linked	PNUSAC000957		Illumina MiSeq	PAIRED	188663761
+campy	SRR4280278	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	linked	PNUSAC000912		Illumina MiSeq	PAIRED	139676268
+campy	SRR4339886	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	linked	PNUSAC000934		Illumina MiSeq	PAIRED	158976510
+campy	SRR4280276	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	linked	PNUSAC000911		Illumina MiSeq	PAIRED	182069624
+campy	SRR4417838	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	linked	PNUSAC000953		Illumina MiSeq	PAIRED	180403656
+campy	SRR4280279	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	linked	PNUSAC000913		Illumina MiSeq	PAIRED	174422519
+campy	SRR4280282	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	linked	PNUSAC000916		Illumina MiSeq	PAIRED	159242748
+campy	SRR4280283	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	linked	PNUSAC000917		Illumina MiSeq	PAIRED	155421518
+campy	SRR3993650	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	unlinked_matched_control	PNUSAC000649		Illumina MiSeq	PAIRED	55600688
+campy	SRR4106546	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	unlinked_matched_control	PNUSAC000792		Illumina MiSeq	PAIRED	151805326
+campy	SRR4292042	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	unlinked_matched_control	PNUSAC000900		Illumina MiSeq	PAIRED	626646057
+campy	SRR4297644	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	unlinked_matched_control	PNUSAC000924		Illumina MiSeq	PAIRED	263750149
+campy	SRR5043978	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	unlinked_matched_control	FSIS1608397		Illumina MiSeq	PAIRED	133442233
+campy	SRR5060305	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	unlinked_matched_control	PNUSAC001052		Illumina MiSeq	PAIRED	223175678
+campy	SRR5508065	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	unlinked_matched_control	PNUSAC001125		Illumina MiSeq	PAIRED	210350419
+campy	SRR5508068	Campylobacter jejuni	CJ_Joseph2023	CJUS_1609CODBR-1	unlinked_matched_control	PNUSAC001126		Illumina MiSeq	PAIRED	261543792
+campy	SRR5097313	Campylobacter jejuni	CJ_Joseph2023	CJUS_1612OHDBR-1	linked	PNUSAC001218		Illumina MiSeq	PAIRED	155851639
+campy	SRR5045308	Campylobacter jejuni	CJ_Joseph2023	CJUS_1612OHDBR-1	linked	PNUSAC001092		Illumina MiSeq	PAIRED	151848078
+campy	SRR5076583	Campylobacter jejuni	CJ_Joseph2023	CJUS_1612OHDBR-1	linked	B16-25748		Illumina MiSeq	PAIRED	524902149
+campy	SRR5097301	Campylobacter jejuni	CJ_Joseph2023	CJUS_1612OHDBR-1	unlinked_matched_control	PNUSAC001001		Illumina MiSeq	PAIRED	277262738
+campy	SRR5178023	Campylobacter jejuni	CJ_Joseph2023	CJUS_1612OHDBR-1	unlinked_matched_control	PNUSAC001386		Illumina MiSeq	PAIRED	223991595
+campy	SRR5230115	Campylobacter jejuni	CJ_Joseph2023	CJUS_1612OHDBR-1	unlinked_matched_control	PNUSAC001414		Illumina MiSeq	PAIRED	414808680
+campy	SRR6014980	Campylobacter jejuni	CJ_Joseph2023	CJUS_1707MADBR-1	linked	2017D-0143	polyclonal_outbreak	Illumina MiSeq	PAIRED	151992845
+campy	SRR5918218	Campylobacter jejuni	CJ_Joseph2023	CJUS_1707MADBR-1	linked	PNUSAC002402	polyclonal_outbreak	Illumina MiSeq	PAIRED	139921685
+campy	SRR5918210	Campylobacter jejuni	CJ_Joseph2023	CJUS_1707MADBR-1	linked	PNUSAC002399	polyclonal_outbreak	Illumina MiSeq	PAIRED	198488177
+campy	SRR5918206	Campylobacter jejuni	CJ_Joseph2023	CJUS_1707MADBR-1	linked	PNUSAC002400	polyclonal_outbreak	Illumina MiSeq	PAIRED	118355587
+campy	SRR6014984	Campylobacter jejuni	CJ_Joseph2023	CJUS_1707MADBR-1	linked	2017D-0142	polyclonal_outbreak	Illumina MiSeq	PAIRED	148526502
+campy	SRR6014982	Campylobacter jejuni	CJ_Joseph2023	CJUS_1707MADBR-1	linked	2017D-0144	polyclonal_outbreak	Illumina MiSeq	PAIRED	191303398
+campy	SRR5918208	Campylobacter jejuni	CJ_Joseph2023	CJUS_1707MADBR-1	linked	PNUSAC002401	polyclonal_outbreak	Illumina MiSeq	PAIRED	144049073
+campy	SRR5838540	Campylobacter jejuni	CJ_Joseph2023	CJUS_1707MADBR-1	unlinked_matched_control	PNUSAC002234		Illumina MiSeq	PAIRED	145844085
+campy	SRR7984977	Campylobacter jejuni	CJ_Joseph2023	CJUS_1707MADBR-1	unlinked_matched_control	PNUSAC006471		Illumina MiSeq	PAIRED	328984420
+campy	SRR8306551	Campylobacter jejuni	CJ_Joseph2023	CJUS_1707MADBR-1	unlinked_matched_control	PNUSAC007205		Illumina MiSeq	PAIRED	299498868
+campy	SRR6297976	Campylobacter jejuni	CJ_Joseph2023	CJUS_1708FLDBR-1	linked	CFSAN071607	polyclonal_outbreak;zoonotic_multi_animal	Illumina MiSeq	PAIRED	478473968
+campy	SRR6814032	Campylobacter jejuni	CJ_Joseph2023	CJUS_1708FLDBR-1	linked	CFSAN076605	polyclonal_outbreak;zoonotic_multi_animal	Illumina MiSeq	PAIRED	96827561
+campy	SRR6785781	Campylobacter jejuni	CJ_Joseph2023	CJUS_1708FLDBR-1	linked	PNUSAC003810	polyclonal_outbreak;zoonotic_multi_animal	Illumina MiSeq	PAIRED	665452521
+campy	SRR5337178	Campylobacter jejuni	CJ_Joseph2023	CJUS_1708FLDBR-1	linked	PNUSAC001449	polyclonal_outbreak;zoonotic_multi_animal	Illumina MiSeq	PAIRED	117659113
+campy	SRR6171584	Campylobacter jejuni	CJ_Joseph2023	CJUS_1708FLDBR-1	linked	2017D-0138	polyclonal_outbreak;zoonotic_multi_animal	Illumina MiSeq	PAIRED	310660718
+campy	SRR6353935	Campylobacter jejuni	CJ_Joseph2023	CJUS_1708FLDBR-1	linked	PNUSAC003228	polyclonal_outbreak;zoonotic_multi_animal	Illumina MiSeq	PAIRED	203724892
+campy	SRR6313161	Campylobacter jejuni	CJ_Joseph2023	CJUS_1708FLDBR-1	linked	PNUSAC003081	polyclonal_outbreak;zoonotic_multi_animal	Illumina MiSeq	PAIRED	189429291
+campy	SRR3710099	Campylobacter jejuni	CJ_Joseph2023	CJUS_1708FLDBR-1	linked	PNUSAC000260	polyclonal_outbreak;zoonotic_multi_animal	Illumina MiSeq	PAIRED	162007031
+campy	SRR5710040	Campylobacter jejuni	CJ_Joseph2023	CJUS_1708FLDBR-1	unlinked_matched_control	PNUSAC002077		Illumina MiSeq	PAIRED	186878354
+campy	SRR5710201	Campylobacter jejuni	CJ_Joseph2023	CJUS_1708FLDBR-1	unlinked_matched_control	PNUSAC002131		Illumina MiSeq	PAIRED	229051783
+campy	SRR6282658	Campylobacter jejuni	CJ_Joseph2023	CJUS_1708FLDBR-1	unlinked_matched_control	PNUSAC002999		Illumina MiSeq	PAIRED	137255179
+campy	SRR6445056	Campylobacter jejuni	CJ_Joseph2023	CJUS_1708FLDBR-1	unlinked_matched_control	PNUSAC003464		Illumina MiSeq	PAIRED	127941811
+campy	SRR6741491	Campylobacter jejuni	CJ_Joseph2023	CJUS_1802VADBR-1	linked	PNUSAC003738		Illumina MiSeq	PAIRED	419665062
+campy	SRR6741492	Campylobacter jejuni	CJ_Joseph2023	CJUS_1802VADBR-1	linked	PNUSAC003736		Illumina MiSeq	PAIRED	277572214
+campy	SRR6741487	Campylobacter jejuni	CJ_Joseph2023	CJUS_1802VADBR-1	linked	PNUSAC003735		Illumina MiSeq	PAIRED	387070496
+campy	SRR13633256	Campylobacter jejuni	CJ_Joseph2023	CJUS_1802VADBR-1	unlinked_matched_control	2018AY-0523		Illumina HiSeq 2500	PAIRED	117687876
+campy	SRR6467807	Campylobacter jejuni	CJ_Joseph2023	CJUS_1802VADBR-1	unlinked_matched_control	PNUSAC003568		Illumina MiSeq	PAIRED	193484012
+campy	SRR7007262	Campylobacter jejuni	CJ_Joseph2023	CJUS_1802VADBR-1	unlinked_matched_control	PNUSAC004144		Illumina MiSeq	PAIRED	434874532
+campy	SRR7013034	Campylobacter jejuni	CJ_Joseph2023	CJUS_1802VADBR-1	unlinked_matched_control	PNUSAC004114		Illumina MiSeq	PAIRED	172061676
+campy	SRR7590078	Campylobacter jejuni	CJ_Joseph2023	CJUS_1802VADBR-1	unlinked_matched_control	PNUSAC005436		Illumina MiSeq	PAIRED	103657769
+campy	SRR8103401	Campylobacter jejuni	CJ_Joseph2023	CJUS_1802VADBR-1	unlinked_matched_control	PNUSAC006498		Illumina MiSeq	PAIRED	175113731
+campy	SRR8103776	Campylobacter jejuni	CJ_Joseph2023	CJUS_1802VADBR-1	unlinked_matched_control	PNUSAC006496		Illumina MiSeq	PAIRED	176937019
+campy	SRR8382714	Campylobacter jejuni	CJ_Joseph2023	CJUS_1802VADBR-1	unlinked_matched_control	PNUSAC007327		Illumina MiSeq	PAIRED	114021246
+campy	SRR8382729	Campylobacter jejuni	CJ_Joseph2023	CJUS_1802VADBR-1	unlinked_matched_control	PNUSAC007324		Illumina MiSeq	PAIRED	96865135
+campy	SRR10103059	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	linked	PNUSAC011593	polyclonal_outbreak;zoonotic_multi_animal;wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	143192217
+campy	SRR10348600	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	linked	PNUSAC012931	polyclonal_outbreak;zoonotic_multi_animal;wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	141063100
+campy	SRR11342509	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	linked	PNUSAC009268	polyclonal_outbreak;zoonotic_multi_animal;wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	119667882
+campy	SRR9901717	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	linked	PNUSAC010799	polyclonal_outbreak;zoonotic_multi_animal;wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	111383757
+campy	SRR10281749	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	linked	PNUSAC012595	polyclonal_outbreak;zoonotic_multi_animal;wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	191834231
+campy	SRR12101074	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	linked	PNUSAC017003	polyclonal_outbreak;zoonotic_multi_animal;wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	102957555
+campy	SRR12265851	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	linked	PNUSAC017331	polyclonal_outbreak;zoonotic_multi_animal;wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	149655474
+campy	SRR11342510	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	linked	PNUSAC009357	polyclonal_outbreak;zoonotic_multi_animal;wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	117637816
+campy	SRR10442265	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	unlinked_matched_control	PNUSAC013325		Illumina MiSeq	PAIRED	140753954
+campy	SRR10442267	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	unlinked_matched_control	PNUSAC013324		Illumina MiSeq	PAIRED	141056762
+campy	SRR11038182	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	unlinked_matched_control	PNUSAC015558		Illumina MiSeq	PAIRED	97075504
+campy	SRR12316524	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	unlinked_matched_control	PNUSAC017469		Illumina MiSeq	PAIRED	210080584
+campy	SRR12393623	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	unlinked_matched_control	PNUSAC017672		Illumina MiSeq	PAIRED	115105491
+campy	SRR13708323	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	unlinked_matched_control	PNUSAC020352		Illumina MiSeq	PAIRED	181555166
+campy	SRR9675986	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	unlinked_matched_control	PNUSAC010005		Illumina MiSeq	PAIRED	136097771
+campy	SRR9901376	Campylobacter jejuni	CJ_Joseph2023	CJUS_1906NVDBR-1	unlinked_matched_control	PNUSAC010739		Illumina MiSeq	PAIRED	204682548
+campy	SRR12212833	Campylobacter jejuni	CJ_Joseph2023	CJUS_1907VTDBR-1	linked	PNUSAC009682	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	299777957
+campy	SRR12212841	Campylobacter jejuni	CJ_Joseph2023	CJUS_1907VTDBR-1	linked	PNUSAC010072	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	211751986
+campy	SRR12817698	Campylobacter jejuni	CJ_Joseph2023	CJUS_1907VTDBR-1	linked	PNUSAC010073	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	75589373
+campy	SRR12212840	Campylobacter jejuni	CJ_Joseph2023	CJUS_1907VTDBR-1	linked	PNUSAC010066	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	214703967
+campy	SRR12212838	Campylobacter jejuni	CJ_Joseph2023	CJUS_1907VTDBR-1	linked	PNUSAC010069	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	234091989
+campy	SRR11554688	Campylobacter jejuni	CJ_Joseph2023	CJUS_1907VTDBR-1	unlinked_matched_control	PNUSAC013040		Illumina MiSeq	PAIRED	254998228
+campy	SRR12005812	Campylobacter jejuni	CJ_Joseph2023	CJUS_1907VTDBR-1	unlinked_matched_control	FSIS22028273		Illumina MiSeq	PAIRED	224893450
+campy	SRR12282301	Campylobacter jejuni	CJ_Joseph2023	CJUS_1907VTDBR-1	unlinked_matched_control	FSIS12031892		Illumina MiSeq	PAIRED	205798116
+campy	SRR13776830	Campylobacter jejuni	CJ_Joseph2023	CJUS_2102NHDBR-1	linked	PNUSAC020470	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	225173983
+campy	SRR13776834	Campylobacter jejuni	CJ_Joseph2023	CJUS_2102NHDBR-1	linked	PNUSAC020468	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	297349675
+campy	SRR13776832	Campylobacter jejuni	CJ_Joseph2023	CJUS_2102NHDBR-1	linked	PNUSAC020473	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	261910309
+campy	SRR13776826	Campylobacter jejuni	CJ_Joseph2023	CJUS_2102NHDBR-1	linked	PNUSAC020471	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	395207967
+campy	SRR13776827	Campylobacter jejuni	CJ_Joseph2023	CJUS_2102NHDBR-1	linked	PNUSAC020469	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	348792964
+campy	SRR13777142	Campylobacter jejuni	CJ_Joseph2023	CJUS_2102NHDBR-1	linked	PNUSAC020476	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	261025952
+campy	SRR13719211	Campylobacter jejuni	CJ_Joseph2023	CJUS_2102NHDBR-1	linked	PNUSAC020370	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	133823910
+campy	SRR13815805	Campylobacter jejuni	CJ_Joseph2023	CJUS_2102NHDBR-1	linked	PNUSAC020491	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	323999431
+campy	SRR13998349	Campylobacter jejuni	CJ_Joseph2023	CJUS_2102NHDBR-1	unlinked_matched_control	PNUSAC020623		Illumina MiSeq	PAIRED	240033996
+campy	SRR14240508	Campylobacter jejuni	CJ_Joseph2023	CJUS_2102NHDBR-1	unlinked_matched_control	PNUSAC020837		Illumina MiSeq	PAIRED	156836548
+campy	SRR14274510	Campylobacter jejuni	CJ_Joseph2023	CJUS_2102NHDBR-1	unlinked_matched_control	PNUSAC020915		Illumina MiSeq	PAIRED	113161485
+ecoli	SRR3713433	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	linked	FDA00010303		Illumina MiSeq	PAIRED	475079877
+ecoli	SRR3991783	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	linked	PNUSAE002758		Illumina MiSeq	PAIRED	430781287
+ecoli	SRR3957000	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	linked	PNUSAE003551		Illumina MiSeq	PAIRED	538951718
+ecoli	SRR3657302	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	linked	FDA00010259		Illumina MiSeq	PAIRED	578728798
+ecoli	SRR3146220	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	linked	PNUSAE002161		Illumina MiSeq	PAIRED	303203610
+ecoli	SRR3205842	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	linked	PNUSAE002383		Illumina MiSeq	PAIRED	440194984
+ecoli	SRR3743154	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	linked	FDA00010369		Illumina MiSeq	PAIRED	547633792
+ecoli	SRR3657299	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	linked	FDA00010256		Illumina MiSeq	PAIRED	481601487
+ecoli	SRR13209845	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	unlinked_matched_control	2017C-3778		Illumina MiSeq	PAIRED	286242898
+ecoli	SRR4228457	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	unlinked_matched_control	PNUSAE002162		Illumina MiSeq	PAIRED	645697070
+ecoli	SRR5054429	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	unlinked_matched_control	PNUSAE004920		Illumina MiSeq	PAIRED	404874507
+ecoli	SRR5076568	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	unlinked_matched_control	PNUSAE005275		Illumina MiSeq	PAIRED	643720127
+ecoli	SRR5104395	Escherichia coli	EC_Leeper2025	ECPN_1601MLEXK-1	unlinked_matched_control	PNUSAE005274		Illumina MiSeq	PAIRED	408055999
+ecoli	SRR3394634	Escherichia coli	EC_Leeper2025	ECPN_1603VAEXH-1	linked	PNUSAE002769		Illumina MiSeq	PAIRED	477685977
+ecoli	SRR3394638	Escherichia coli	EC_Leeper2025	ECPN_1603VAEXH-1	linked	PNUSAE002773		Illumina MiSeq	PAIRED	355211765
+ecoli	SRR3394767	Escherichia coli	EC_Leeper2025	ECPN_1603VAEXH-1	linked	PNUSAE002774		Illumina MiSeq	PAIRED	320847662
+ecoli	SRR3394764	Escherichia coli	EC_Leeper2025	ECPN_1603VAEXH-1	linked	PNUSAE002767		Illumina MiSeq	PAIRED	442575938
+ecoli	SRR3394635	Escherichia coli	EC_Leeper2025	ECPN_1603VAEXH-1	linked	PNUSAE002770		Illumina MiSeq	PAIRED	299844352
+ecoli	SRR3394633	Escherichia coli	EC_Leeper2025	ECPN_1603VAEXH-1	linked	PNUSAE002768		Illumina MiSeq	PAIRED	394424825
+ecoli	SRR3394637	Escherichia coli	EC_Leeper2025	ECPN_1603VAEXH-1	linked	PNUSAE002772		Illumina MiSeq	PAIRED	522339619
+ecoli	SRR3394762	Escherichia coli	EC_Leeper2025	ECPN_1603VAEXH-1	linked	PNUSAE002766		Illumina MiSeq	PAIRED	391394054
+ecoli	SRR5042871	Escherichia coli	EC_Leeper2025	ECPN_1603VAEXH-1	unlinked_matched_control	PNUSAE005058		Illumina MiSeq	PAIRED	451022888
+ecoli	SRR8650421	Escherichia coli	EC_Leeper2025	ECPN_1603VAEXH-1	unlinked_matched_control	2016AM-3420		Illumina MiSeq	PAIRED	827461158
+ecoli	SRR4054763	Escherichia coli	EC_Leeper2025	ECPN_1608MIEC5-1	linked	PNUSAE003993		Illumina MiSeq	PAIRED	546796470
+ecoli	SRR5306590	Escherichia coli	EC_Leeper2025	ECPN_1608MIEC5-1	linked	PNUSAE004171		Illumina MiSeq	PAIRED	313541708
+ecoli	SRR5306537	Escherichia coli	EC_Leeper2025	ECPN_1608MIEC5-1	linked	PNUSAE004169		Illumina MiSeq	PAIRED	368648072
+ecoli	SRR3882960	Escherichia coli	EC_Leeper2025	ECPN_1608MIEC5-1	linked	PNUSAE003566		Illumina MiSeq	PAIRED	700251848
+ecoli	SRR3991331	Escherichia coli	EC_Leeper2025	ECPN_1608MIEC5-1	linked	PNUSAE003733		Illumina MiSeq	PAIRED	336892330
+ecoli	SRR3726688	Escherichia coli	EC_Leeper2025	ECPN_1608MIEC5-1	linked	PNUSAE003420		Illumina MiSeq	PAIRED	458846606
+ecoli	SRR5306591	Escherichia coli	EC_Leeper2025	ECPN_1608MIEC5-1	linked	PNUSAE004173		Illumina MiSeq	PAIRED	536170229
+ecoli	SRR3476341	Escherichia coli	EC_Leeper2025	ECPN_1608MIEC5-1	linked	PNUSAE002970		Illumina MiSeq	PAIRED	446420155
+ecoli	SRR3372053	Escherichia coli	EC_Leeper2025	ECPN_1608MIEC5-1	unlinked_matched_control	PNUSAE002595		Illumina MiSeq	PAIRED	870372492
+ecoli	SRR3657571	Escherichia coli	EC_Leeper2025	ECPN_1608MIEC5-1	unlinked_matched_control	PNUSAE002964		Illumina MiSeq	PAIRED	689827664
+ecoli	SRR4293152	Escherichia coli	EC_Leeper2025	ECPN_1608MIEC5-1	unlinked_matched_control	PNUSAE004491		Illumina MiSeq	PAIRED	356332776
+ecoli	SRR5054522	Escherichia coli	EC_Leeper2025	ECPN_1608MIEC5-1	unlinked_matched_control	PNUSAE004614		Illumina MiSeq	PAIRED	262232723
+ecoli	SRR6484745	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	linked	PNUSAE011728		Illumina MiSeq	PAIRED	366939909
+ecoli	SRR6366151	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	linked	PNUSAE011243		Illumina MiSeq	PAIRED	1004505256
+ecoli	SRR6484741	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	linked	PNUSAE011663		Illumina MiSeq	PAIRED	431282035
+ecoli	SRR6456426	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	linked	PNUSAE011511		Illumina MiSeq	PAIRED	257847924
+ecoli	SRR6410625	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	linked	PNUSAE011462		Illumina MiSeq	PAIRED	710870071
+ecoli	SRR6439840	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	linked	PNUSAE011549		Illumina MiSeq	PAIRED	538429531
+ecoli	SRR6388665	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	linked	PNUSAE011388		Illumina MiSeq	PAIRED	694832371
+ecoli	SRR6690721	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	linked	PNUSAE011952		Illumina MiSeq	PAIRED	759423791
+ecoli	SRR5864656	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	unlinked_matched_control	PNUSAE008230		Illumina MiSeq	PAIRED	384856629
+ecoli	SRR5864667	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	unlinked_matched_control	PNUSAE008405		Illumina MiSeq	PAIRED	630761754
+ecoli	SRR6039453	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	unlinked_matched_control	PNUSAE009453		Illumina MiSeq	PAIRED	553598128
+ecoli	SRR6060699	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	unlinked_matched_control	PNUSAE009656		Illumina MiSeq	PAIRED	382048805
+ecoli	SRR6060716	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	unlinked_matched_control	PNUSAE009812		Illumina MiSeq	PAIRED	310702822
+ecoli	SRR6508045	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	unlinked_matched_control	PNUSAE011673		Illumina MiSeq	PAIRED	402196540
+ecoli	SRR6667656	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	unlinked_matched_control	PNUSAE011227		Illumina MiSeq	PAIRED	262218234
+ecoli	SRR6786701	Escherichia coli	EC_Leeper2025	ECPN_1712MLEXH-1	unlinked_matched_control	PNUSAE012347		Illumina MiSeq	PAIRED	299187961
+ecoli	SRR7731430	Escherichia coli	EC_Leeper2025	ECPN_1808MLEVC-1	linked	PNUSAE017410		Illumina MiSeq	PAIRED	432688881
+ecoli	SRR7743805	Escherichia coli	EC_Leeper2025	ECPN_1808MLEVC-1	linked	PNUSAE017414		Illumina MiSeq	PAIRED	331075152
+ecoli	SRR7878397	Escherichia coli	EC_Leeper2025	ECPN_1808MLEVC-1	linked	CFSAN085682		Illumina MiSeq	PAIRED	359656273
+ecoli	SRR7786720	Escherichia coli	EC_Leeper2025	ECPN_1808MLEVC-1	linked	PNUSAE017810		Illumina MiSeq	PAIRED	328973105
+ecoli	SRR7749764	Escherichia coli	EC_Leeper2025	ECPN_1808MLEVC-1	linked	PNUSAE017415		Illumina MiSeq	PAIRED	422289489
+ecoli	SRR7753240	Escherichia coli	EC_Leeper2025	ECPN_1808MLEVC-1	linked	PNUSAE017673		Illumina MiSeq	PAIRED	256962204
+ecoli	SRR7731432	Escherichia coli	EC_Leeper2025	ECPN_1808MLEVC-1	linked	PNUSAE017411		Illumina MiSeq	PAIRED	325442141
+ecoli	SRR7731406	Escherichia coli	EC_Leeper2025	ECPN_1808MLEVC-1	linked	PNUSAE017406		Illumina MiSeq	PAIRED	384694306
+ecoli	SRR7620590	Escherichia coli	EC_Leeper2025	ECPN_1808MLEVC-1	unlinked_matched_control	PNUSAE016135		Illumina MiSeq	PAIRED	685755757
+ecoli	SRR7620614	Escherichia coli	EC_Leeper2025	ECPN_1808MLEVC-1	unlinked_matched_control	PNUSAE015728		Illumina MiSeq	PAIRED	697235842
+ecoli	SRR9132217	Escherichia coli	EC_Leeper2025	ECPN_1902MLEVC-1	linked	PNUSAE024417	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	553101195
+ecoli	SRR8731200	Escherichia coli	EC_Leeper2025	ECPN_1902MLEVC-1	linked	PNUSAE022395	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	563903335
+ecoli	SRR8575576	Escherichia coli	EC_Leeper2025	ECPN_1902MLEVC-1	linked	PNUSAE021687	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	678635583
+ecoli	SRR8478939	Escherichia coli	EC_Leeper2025	ECPN_1902MLEVC-1	linked	PNUSAE021698	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	380946663
+ecoli	SRR9115403	Escherichia coli	EC_Leeper2025	ECPN_1902MLEVC-1	linked	PNUSAE024788	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	449752144
+ecoli	SRR8962224	Escherichia coli	EC_Leeper2025	ECPN_1902MLEVC-1	linked	PNUSAE023874	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	470530179
+ecoli	SRR8763252	Escherichia coli	EC_Leeper2025	ECPN_1902MLEVC-1	linked	PNUSAE022672	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	528990831
+ecoli	SRR10512690	Escherichia coli	EC_Leeper2025	ECPN_1902MLEVC-1	linked	PNUSAE022639	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	449078358
+ecoli	SRR8763216	Escherichia coli	EC_Leeper2025	ECPN_1902MLEVC-1	unlinked_matched_control	PNUSAE022839	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	383578626
+ecoli	SRR9676021	Escherichia coli	EC_Leeper2025	ECPN_1902MLEVC-1	unlinked_matched_control	PNUSAE026537	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	605231370
+ecoli	SRR9822631	Escherichia coli	EC_Leeper2025	ECPN_1902MLEVC-1	unlinked_matched_control	PNUSAE026961	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	745984031
+ecoli	SRR9967810	Escherichia coli	EC_Leeper2025	ECPN_1905MLEXK-1	linked	PNUSAE026777	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	347909040
+ecoli	SRR9653970	Escherichia coli	EC_Leeper2025	ECPN_1905MLEXK-1	linked	PNUSAE026113	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	960175986
+ecoli	SRR9929419	Escherichia coli	EC_Leeper2025	ECPN_1905MLEXK-1	linked	PNUSAE026277	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	374270998
+ecoli	SRR8937184	Escherichia coli	EC_Leeper2025	ECPN_1905MLEXK-1	linked	PNUSAE023741	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	431129464
+ecoli	SRR10218690	Escherichia coli	EC_Leeper2025	ECPN_1905MLEXK-1	linked	PNUSAE025881	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	251357605
+ecoli	SRR9902963	Escherichia coli	EC_Leeper2025	ECPN_1905MLEXK-1	linked	PNUSAE028482	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	489781887
+ecoli	SRR12485881	Escherichia coli	EC_Leeper2025	ECPN_1905MLEXK-1	linked	PNUSAE026377	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	340382092
+ecoli	SRR9912171	Escherichia coli	EC_Leeper2025	ECPN_1905MLEXK-1	linked	PNUSAE027474	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	250044271
+ecoli	SRR10283324	Escherichia coli	EC_Leeper2025	ECPN_1905MLEXK-1	unlinked_matched_control	PNUSAE037225	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	349961920
+ecoli	SRR10751988	Escherichia coli	EC_Leeper2025	ECPN_1905MLEXK-1	unlinked_matched_control	PNUSAE044163	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	710592504
+ecoli	SRR9733870	Escherichia coli	EC_Leeper2025	ECPN_1905MLEXK-1	unlinked_matched_control	PNUSAE027054	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	306732243
+ecoli	SRR9961900	Escherichia coli	EC_Leeper2025	ECPN_1905MLEXK-1	unlinked_matched_control	PNUSAE028524	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	538668349
+ecoli	SRR9974947	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	linked	PNUSAE029893	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	440105699
+ecoli	SRR10089861	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	linked	PNUSAE032931	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	847598125
+ecoli	SRR10312348	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	linked	PNUSAE037443	wgs_era_case_definition_possible	Illumina MiniSeq	PAIRED	391393005
+ecoli	SRR11290115	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	linked	PNUSAE035745	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	270218299
+ecoli	SRR10132387	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	linked	PNUSAE034062	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	274944262
+ecoli	SRR10246771	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	linked	PNUSAE036378	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	426034515
+ecoli	SRR10418741	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	linked	PNUSAE038417	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	301222222
+ecoli	SRR10162488	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	linked	PNUSAE034557	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	457329313
+ecoli	SRR10096821	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	unlinked_matched_control	PNUSAE033271	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	429053648
+ecoli	SRR10207560	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	unlinked_matched_control	PNUSAE035433	wgs_era_case_definition_possible	Illumina MiniSeq	PAIRED	350258594
+ecoli	SRR10276202	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	unlinked_matched_control	PNUSAE037173	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	481120824
+ecoli	SRR10987417	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	unlinked_matched_control	FSIS12028194	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	588526770
+ecoli	SRR9637555	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	unlinked_matched_control	PNUSAE026009	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	406741614
+ecoli	SRR9719533	Escherichia coli	EC_Leeper2025	ECPN_1909CAEXH-1	unlinked_matched_control	PNUSAE026825	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	689379405
+ecoli	SRR10412077	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	linked	PNUSAE039252	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	258988664
+ecoli	SRR10506032	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	linked	PNUSAE041028	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	286054542
+ecoli	SRR10418750	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	linked	PNUSAE039569	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	353383496
+ecoli	SRR10431645	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	linked	PNUSAE039691	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	545162304
+ecoli	SRR10412074	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	linked	PNUSAE039254	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	417164136
+ecoli	SRR10355655	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	linked	PNUSAE038345	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	248687104
+ecoli	SRR10729001	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	linked	PNUSAE043832	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	365589726
+ecoli	SRR10748672	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	linked	PNUSAE043861	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	430155338
+ecoli	SRR10231608	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	unlinked_matched_control	PNUSAE036112	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	327177075
+ecoli	SRR10482804	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	unlinked_matched_control	PNUSAE040447	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	485961699
+ecoli	SRR11542245	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	unlinked_matched_control	PNUSAE051659	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	267986696
+ecoli	SRR14832285	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	unlinked_matched_control	PNUSAE042547	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	491387787
+ecoli	SRR9822804	Escherichia coli	EC_Leeper2025	ECPN_1911MNEXH-1	unlinked_matched_control	PNUSAE026998	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	379095385
+ecoli	SRR10760842	Escherichia coli	EC_Leeper2025	ECPN_1912IAEXW-1	linked	PNUSAE044216	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	429957008
+ecoli	SRR10760865	Escherichia coli	EC_Leeper2025	ECPN_1912IAEXW-1	linked	PNUSAE044269	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	371260357
+ecoli	SRR10765864	Escherichia coli	EC_Leeper2025	ECPN_1912IAEXW-1	linked	PNUSAE044359	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	408314764
+ecoli	SRR10827538	Escherichia coli	EC_Leeper2025	ECPN_1912IAEXW-1	linked	PNUSAE045044	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	390129107
+ecoli	SRR10820349	Escherichia coli	EC_Leeper2025	ECPN_1912IAEXW-1	linked	PNUSAE044812	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	521973914
+ecoli	SRR10760836	Escherichia coli	EC_Leeper2025	ECPN_1912IAEXW-1	linked	PNUSAE044215	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	324286410
+ecoli	SRR10760835	Escherichia coli	EC_Leeper2025	ECPN_1912IAEXW-1	linked	PNUSAE044217	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	354250999
+ecoli	SRR10760828	Escherichia coli	EC_Leeper2025	ECPN_1912IAEXW-1	linked	PNUSAE044214	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	266154541
+ecoli	SRR11903062	Escherichia coli	EC_Leeper2025	ECPN_1912IAEXW-1	unlinked_matched_control	PNUSAE053070	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	379928939
+ecoli	SRR12071722	Escherichia coli	EC_Leeper2025	ECPN_1912IAEXW-1	unlinked_matched_control	PNUSAE054218	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	722598015
+ecoli	SRR13081700	Escherichia coli	EC_Leeper2025	ECPN_1912IAEXW-1	unlinked_matched_control	PNUSAE064422	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	341441343
+ecoli	SRR20313840	Escherichia coli	EC_Leeper2025	ECPN_2206MLEXD-1	linked	PNUSAE107778	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	383976096
+ecoli	SRR19552945	Escherichia coli	EC_Leeper2025	ECPN_2206MLEXD-1	linked	PNUSAE103104	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	573739350
+ecoli	SRR20295864	Escherichia coli	EC_Leeper2025	ECPN_2206MLEXD-1	linked	PNUSAE107677	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	376805992
+ecoli	SRR19546029	Escherichia coli	EC_Leeper2025	ECPN_2206MLEXD-1	linked	PNUSAE103046	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	271867687
+ecoli	SRR20652471	Escherichia coli	EC_Leeper2025	ECPN_2206MLEXD-1	linked	PNUSAE108478	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	322611126
+ecoli	SRR19654099	Escherichia coli	EC_Leeper2025	ECPN_2206MLEXD-1	linked	PNUSAE103946	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	552845127
+ecoli	SRR19638194	Escherichia coli	EC_Leeper2025	ECPN_2206MLEXD-1	linked	PNUSAE103817	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	531752205
+ecoli	SRR19888906	Escherichia coli	EC_Leeper2025	ECPN_2206MLEXD-1	linked	PNUSAE105718	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	679487186
+ecoli	SRR18507538	Escherichia coli	EC_Leeper2025	ECPN_2206MLEXD-1	unlinked_matched_control	PNUSAE097487	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	286876371
+ecoli	SRR19996694	Escherichia coli	EC_Leeper2025	ECPN_2206MLEXD-1	unlinked_matched_control	PNUSAE106397	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	278477668
+ecoli	SRR20334765	Escherichia coli	EC_Leeper2025	ECPN_2206MLEXD-1	unlinked_matched_control	PNUSAE107998	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	328488312
+ecoli	SRR22247241	Escherichia coli	EC_Leeper2025	ECPN_2206MLEXD-1	unlinked_matched_control	PNUSAE119574	wgs_era_case_definition_possible	Illumina MiSeq	PAIRED	272633931
+ecoli	SRR1609871	Escherichia coli	EC_Timme2017	EC_Timme2017_1405WAEXK-1	linked	2014C-3600		Illumina MiSeq	PAIRED	715582937
+ecoli	SRR1609862	Escherichia coli	EC_Timme2017	EC_Timme2017_1405WAEXK-1	linked	2014C-3599		Illumina MiSeq	PAIRED	332928838
+ecoli	SRR1609861	Escherichia coli	EC_Timme2017	EC_Timme2017_1405WAEXK-1	linked	2014C-3598		Illumina MiSeq	PAIRED	247995027
+ecoli	SRR1610028	Escherichia coli	EC_Timme2017	EC_Timme2017_1405WAEXK-1	unlinked_matched_control	2014C-3655	outgroup_selection_criteria_not_documented	Illumina MiSeq	PAIRED	201648104
+ecoli	SRR1610029	Escherichia coli	EC_Timme2017	EC_Timme2017_1405WAEXK-1	unlinked_matched_control	2014C-3656	outgroup_selection_criteria_not_documented	Illumina MiSeq	PAIRED	498764690
+ecoli	SRR1610031	Escherichia coli	EC_Timme2017	EC_Timme2017_1405WAEXK-1	unlinked_matched_control	2014C-3840	outgroup_selection_criteria_not_documented	Illumina MiSeq	PAIRED	321667191
+ecoli	SRR1610032	Escherichia coli	EC_Timme2017	EC_Timme2017_1405WAEXK-1	unlinked_matched_control	2014C-3850	outgroup_selection_criteria_not_documented	Illumina MiSeq	PAIRED	330795483
+ecoli	SRR1610033	Escherichia coli	EC_Timme2017	EC_Timme2017_1405WAEXK-1	unlinked_matched_control	2014C-3857	outgroup_selection_criteria_not_documented	Illumina MiSeq	PAIRED	337807979
+ecoli	SRR1610034	Escherichia coli	EC_Timme2017	EC_Timme2017_1405WAEXK-1	unlinked_matched_control	2014C-3907	outgroup_selection_criteria_not_documented	Illumina MiSeq	PAIRED	222766879
+salm	ERR277244	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Derby_outbreak	linked	0807H16988		Illumina Genome Analyzer IIx	PAIRED	699337332
+salm	ERR277245	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Derby_outbreak	linked	0810W40256		Illumina Genome Analyzer IIx	PAIRED	586649208
+salm	ERR277246	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Derby_outbreak	linked	0903F3864		Illumina Genome Analyzer IIx	PAIRED	637316666
+salm	ERR277247	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Derby_outbreak	unlinked_matched_control	0807T13477	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	666273568
+salm	ERR277248	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Derby_outbreak	unlinked_matched_control	0810F45685	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	739091942
+salm	ERR277236	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Enteritidis_1	linked	0905R11565		Illumina Genome Analyzer IIx	PAIRED	741300408
+salm	ERR277238	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Enteritidis_1	linked	0909R12091		Illumina Genome Analyzer IIx	PAIRED	543737742
+salm	ERR277237	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Enteritidis_1	linked	0905R11609		Illumina Genome Analyzer IIx	PAIRED	635928724
+salm	ERR248795	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Enteritidis_1	unlinked_matched_control	0910R12287	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	4086002592
+salm	ERR277240	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Enteritidis_2	linked	0910R12234		Illumina Genome Analyzer IIx	PAIRED	358423750
+salm	ERR277239	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Enteritidis_2	linked	0909R12018		Illumina Genome Analyzer IIx	PAIRED	613261092
+salm	ERR277242	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Enteritidis_2	unlinked_matched_control	0905R11615	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	600203812
+salm	ERR277243	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Enteritidis_2	unlinked_matched_control	0907R11860	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	566170044
+salm	ERR277220	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_1	linked	0803T57157	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	140455448
+salm	ERR277229	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_1	linked	0902R11254	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	515253116
+salm	ERR277226	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_1	linked	0808S61603	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	706339056
+salm	ERR274480	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_1	unlinked_matched_control	000419417	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	719069500
+salm	ERR277205	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_1	unlinked_matched_control	0207T641	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	660060654
+salm	ERR277223	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_2	linked	0808F31478	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	174440534
+salm	ERR277222	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_2	linked	0903R11327	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	575967044
+salm	ERR277218	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_2	unlinked_matched_control	0508R6811	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	179647488
+salm	ERR277224	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_2	unlinked_matched_control	0811R10987	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	178727984
+salm	ERR277225	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_2	unlinked_matched_control	0808R10031	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	161288516
+salm	ERR277228	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_3	linked	0901M16079	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	594222390
+salm	ERR277230	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_3	linked	0905W16624	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	648148916
+salm	ERR277227	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_3	linked	0810R10649	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	513581768
+salm	ERR277221	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_3	linked	0804R9234	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	140942874
+salm	ERR277203	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_3	unlinked_matched_control	0110T17035	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	739766420
+salm	ERR277213	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_3	unlinked_matched_control	0505F37633	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	335486852
+salm	ERR277214	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_4	linked	0508R6701	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	740746928
+salm	ERR277216	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_4	linked	0508R6707	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	180700918
+salm	ERR277217	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_4	linked	0508R6762	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	142499072
+salm	ERR277206	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_4	unlinked_matched_control	0210H31581	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	165859574
+salm	ERR277219	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_4	unlinked_matched_control	0510R6956	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	170880688
+salm	ERR277210	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_5	linked	0408R5930	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	357744626
+salm	ERR277212	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_5	linked	0409R5985	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	378490834
+salm	ERR277211	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_5	linked	0408R5960	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	686897364
+salm	ERR277204	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_5	unlinked_matched_control	0112F33212	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	569653938
+salm	ERR277207	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_5	unlinked_matched_control	0406R5753	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	158769980
+salm	ERR277208	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_5	unlinked_matched_control	0407M287	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	352219522
+salm	ERR277209	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_5	unlinked_matched_control	0407W47858	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	276648494
+salm	ERR277215	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_5	unlinked_matched_control	0508R6706	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	310551366
+salm	ERR277232	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_6	linked	1004F19825	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	567980368
+salm	ERR277233	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_6	linked	1005R12913	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	674623036
+salm	ERR277234	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_6	linked	1006R12965	cluster_defined_by_MLVA_typing	Illumina Genome Analyzer IIx	PAIRED	347746030
+salm	ERR277231	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_6	unlinked_matched_control	0909R12120	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	153529696
+salm	ERR277235	Salmonella enterica	SE_Leekitcharoenphon2014	SELEEK_Outbreak_6	unlinked_matched_control	1007T38029	control_matched_by_phage_type_not_individually_investigated	Illumina Genome Analyzer IIx	PAIRED	520288774
+salm	SRR498434	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	linked	CFSAN000961		Illumina MiSeq	PAIRED	293694396
+salm	SRR1258442	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	linked	CFSAN001115		Illumina MiSeq	PAIRED	234114048
+salm	SRR498423	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	linked	CFSAN000952		Illumina MiSeq	PAIRED	286975802
+salm	SRR1258439	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	linked	CFSAN001112		Illumina MiSeq	PAIRED	223192700
+salm	SRR498436	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	linked	CFSAN000963		Illumina MiSeq	PAIRED	299949722
+salm	SRR498431	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	linked	CFSAN000958		Illumina MiSeq	PAIRED	257474932
+salm	SRR1258443	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	linked	CFSAN001118		Illumina MiSeq	PAIRED	156000507
+salm	SRR498399	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	linked	CFSAN000669		Illumina MiSeq	PAIRED	271610042
+salm	SRR498276	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	unlinked_matched_control	CFSAN000189	outgroup_selection_criteria_not_documented	Illumina MiSeq	PAIRED	538547504
+salm	SRR498369	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	unlinked_matched_control	CFSAN000191	outgroup_selection_criteria_not_documented	Illumina MiSeq	PAIRED	293469748
+salm	SRR498373	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	unlinked_matched_control	CFSAN000211	outgroup_selection_criteria_not_documented	Illumina MiSeq	PAIRED	373273812
+salm	SRR500493	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	unlinked_matched_control	CFSAN000228	outgroup_selection_criteria_not_documented	Illumina MiSeq	PAIRED	387049240
+salm	SRR500494	Salmonella enterica	SE_Timme2017	SE_Timme2017_1203NYJAP-1	unlinked_matched_control	CFSAN000212	outgroup_selection_criteria_not_documented	Illumina MiSeq	PAIRED	168628948
+tb	ERR039331	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_A	linked	P000087	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	987801300
+tb	ERR039332	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_A	linked	P000086	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	891749400
+tb	ERR039333	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_B	linked	P000116	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	805301700
+tb	ERR039334	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_B	linked	P000117	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1081309200
+tb	ERR039335	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_C	linked	P000068	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	926021400
+tb	ERR039336	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_C	linked	P000245	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1121712600
+tb	ERR039339	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_D	linked	P000007	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	930271500
+tb	ERR046930	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_D	linked	P000111	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	714146400
+tb	ERR039340	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_D	linked	P000108	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1080615300
+tb	ERR039342	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_E	linked	P000218	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1247323350
+tb	ERR039341	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_E	linked	P000112	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	971007300
+tb	ERR039343	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_F	linked	P000185	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	954861900
+tb	ERR038282	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_F	linked	P000102	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1121416200
+tb	ERR046781	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_F	linked	P000022	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	959861250
+tb	ERR046783	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_G	linked	P000035	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	993598650
+tb	ERR046782	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_G	linked	P000231	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	689610150
+tb	ERR038279	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_H	linked	P000135	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1215055800
+tb	ERR038281	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_H	linked	P000134	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1264336350
+tb	ERR046763	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_I	linked	P000140	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	711702750
+tb	ERR038284	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_I	linked	P000132	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1095835650
+tb	ERR038283	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_I	linked	P000133	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1111206600
+tb	ERR046762	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_I	linked	P000131	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	735001500
+tb	ERR038287	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_J	linked	P000107	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	966731550
+tb	ERR038280	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_J	linked	P000110	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1389419100
+tb	ERR038286	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_K	linked	P000137	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1335762750
+tb	ERR038285	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_K	linked	P000136	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1106433150
+tb	ERR038293	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_L	linked	P000197	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	973951050
+tb	ERR038290	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_L	linked	P000157	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1043746500
+tb	ERR038291	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_M	linked	P000166	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1035940050
+tb	ERR038292	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_M	linked	P000188	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1250045100
+tb	ERR038264	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_N	linked	P000004	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1827043650
+tb	ERR038265	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_N	linked	P000003	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1204027350
+tb	ERR038270	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_O	linked	P000073	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1249509000
+tb	ERR038269	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_O	linked	P000074	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1376347200
+tb	ERR038271	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_O	linked	P000016	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1287360150
+tb	ERR038272	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_O	linked	P000017	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1517604600
+tb	ERR038273	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_O	linked	P000015	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1296430800
+tb	ERR038275	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_P	linked	P000115	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1204450800
+tb	ERR038274	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_P	linked	P000125	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	2623375800
+tb	ERR038278	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_Q	linked	P000021	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1009851600
+tb	ERR038277	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_Q	linked	P000114	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1356895950
+tb	ERR046852	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_R	linked	P000095	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	818200650
+tb	ERR046851	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_R	linked	P000096	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	479925900
+tb	ERR046945	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_S	linked	P000209	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	570756900
+tb	ERR046824	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_S	linked	P000208	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	765733500
+tb	ERR046823	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_S	linked	P000207	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	474303900
+tb	ERR046850	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_S	linked	P000210	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	846288000
+tb	ERR038294	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_T	linked	P000225	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	901013100
+tb	ERR046784	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_T	linked	P000226	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	849370500
+tb	ERR038296	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_T	linked	P000165	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	860432250
+tb	ERR046791	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_T	linked	P000227	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	465568050
+tb	ERR072080	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_U	linked	P000315	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	216135150
+tb	ERR072065	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_U	linked	P000299	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	243608850
+tb	ERR072077	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_U	linked	P000312	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	248389650
+tb	ERR040106	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_V	linked	P000240	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	995610300
+tb	ERR046921	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_V	linked	P000023	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	750176700
+tb	ERR040087	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_W	linked	P000026	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1399864050
+tb	ERR038298	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_W	linked	P000027	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1062161550
+tb	ERR046950	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_X	linked	P000039	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	473337300
+tb	ERR039328	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_X	linked	P000040	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	853771200
+tb	ERR046738	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_Y	linked	P000146	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	782494200
+tb	ERR040109	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_Y	linked	P000147	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	1213767600
+tb	ERR046733	Mycobacterium tuberculosis	TB_Walker2013	TBWALKER_HH_Y	linked	P000145	multiple_isolates_per_patient_possible	Illumina HiSeq 2000	PAIRED	718801800
