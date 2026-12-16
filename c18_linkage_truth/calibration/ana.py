@@ -89,3 +89,12 @@ with open(f"{outd}/oc.tsv", "w") as fh:
                     fh.write("\t".join(map(str, [sp, stratum, lset, t, len(L), len({r['group'] for r in L}), fmt(s), fmt(sl), fmt(sh),
                                                  len(N), len({r['group'] for r in N}), fmt(f), fmt(fl_), fmt(fh_)])) + "\n")
 print(len(ALL), "pairs,", len(rows), "Illumina", collections.Counter((r["sp"], r["kind"]) for r in rows), file=sys.stderr)
+# Distance quantiles: strict linked pairs and hard negatives, Illumina pairs of mask tier 3 or better.
+def q(v, p):
+    v = sorted(v); return v[min(len(v) - 1, int(p * len(v)))] if v else "NA"
+with open(f"{outd}/quantiles.tsv", "w") as fh:
+    fh.write("species\tlinked_pairs\tlinked_q50\tlinked_q80\tlinked_q90\tlinked_q95\tneg_pairs\tneg_min\tneg_q01\tneg_q05\tneg_q10\n")
+    for sp in sorted({r["sp"] for r in rows}):
+        L = [r["d_f"] for r in rows if r["sp"] == sp and r["kind"] == "linked" and r["strict"] and r["tier"] <= 3]
+        N = [r["d_f"] for r in rows if r["sp"] == sp and r["kind"] == "hard_negative" and r["tier"] <= 3]
+        fh.write("\t".join(map(str, [sp, len(L)] + [q(L, p) for p in (.5, .8, .9, .95)] + [len(N)] + [q(N, p) for p in (0, .01, .05, .10)])) + "\n")
