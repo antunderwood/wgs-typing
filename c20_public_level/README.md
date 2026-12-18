@@ -22,3 +22,15 @@ Rename = the level-t label differs for the twin. False split = simulated outbrea
 (0 to 5 SNP wide point-source outbreaks) with d at most t and different level-t labels.
 
 Status: simulation only. Real-data step (C18 profiles) not yet run.
+
+## Step 2: real C18 distances, labels only (no twins)
+
+real_levels.py on the C18 all-pairs tables (C. jejuni 169, E. coli 143, Salmonella 60 Illumina,
+TB 63 isolates). Output: results/real_levels.tsv, results/real_summary.txt. Reproduce:
+
+    python3 real_levels.py ALLPAIRS_DIR results
+
+Caveats: d_f is NA above 300 unfiltered, so d is the unfiltered value there and the widths at
+250 to 50 SNPs (e.g. 518 to 637 in C. jejuni) are artefacts of missing filtered d, not
+chaining. Rename was not measured on real data (no twins); only the simulation covers it.
+The n floor (0.5 of the species median n) refused 10 Salmonella isolates at every level.

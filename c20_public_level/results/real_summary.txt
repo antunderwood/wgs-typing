@@ -1,0 +1,16 @@
+BU: false split rate (linked pairs with d<=t) by species and level
+t      250  100  50      25      10      5  
+sp                                          
+campy  0.0  0.0  0.0  0.0099  0.0052  0.0214
+ecoli  0.0  0.0  0.0  0.0000  0.0000  0.0432
+salm   0.0  0.0  0.0  0.0000  0.0000  0.0128
+tb     0.0  0.0  0.0  0.0000  0.0000  0.0185
+
+TD: false split rate (linked pairs with d<=t) by species and level
+t         250     100     50      25      10      5  
+sp                                                   
+campy  0.0000  0.0000  0.0000  0.0788  0.0722  0.0802
+ecoli  0.0000  0.0547  0.0932  0.0932  0.0954  0.0930
+salm   0.0000  0.0000  0.0000  0.0000  0.0000  0.0128
+tb     0.1404  0.1404  0.1404  0.1404  0.1404  0.1852
+
