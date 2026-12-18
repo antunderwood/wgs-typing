@@ -15,7 +15,7 @@ Upper limit = Clopper-Pearson over pairs, which overstates independence.
 | All four | 1,288 (62) | 0 | 0.2% | 50,442 | 0.70 | 1,592, 0.31 | 0.8% |
 
 Verdict against the bar so far:
-1. Safety: no false exclusion in the three species. Note the raw bound (margin 0, no cap) also had zero false
+1. Safety: no false exclusion in any of the four species (1,288 close pairs, 62 groups). Note the raw bound (margin 0, no cap) also had zero false
    exclusions of close pairs (max excess of bound over filtered d was 0), so the calibration was not tested by a failure.
 2. Saving at t = 5 of at least 50% in at least 3 of 4 species: **fails**. C. jejuni (0.73) and E. coli (0.83) reach it, Salmonella (0.22) and TB (0.01) do not: 2 of 4. Matched hard negatives are excluded far less often (0.0 to 0.44).
 3. 0.1% claim: **not demonstrated** (per-species upper limits 0.5% to 2.7% from 10 to 25 independent groups; pooled 0.2% over 62 groups, pairs overstate independence).
