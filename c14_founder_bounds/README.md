@@ -24,3 +24,9 @@ Likely reasons for the low Salmonella and TB saving (not tested): the founder po
 lineage matching, so most isolates are far from all 3 nearest founders and the windowed bound has nothing to
 subtract. Refusal (tier 4, or n below half of F's sites) removes 29% of C. jejuni pairs.
 Not tested: low-n platforms (Ion Torrent), TB controls, founder pools matched to lineage.
+
+## Suggested future step (not started)
+
+An amendment with founders matched to each isolate's lineage for Salmonella and TB, to test whether the low saving
+there comes from unmatched 40-genome pools. It would be reported as a labelled amendment to `PREREG.md`, not as a
+re-run of the bar above.
